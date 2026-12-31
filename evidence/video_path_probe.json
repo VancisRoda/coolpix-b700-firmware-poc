@@ -6,56 +6,64 @@
       "width": 1024,
       "height": 768,
       "recorder_class": 0,
-      "capture_category": 0
+      "capture_category": 0,
+      "height_scale_callback_flag": 0
     },
     {
       "mode_id": 13,
       "width": 1280,
       "height": 720,
       "recorder_class": 0,
-      "capture_category": 2
+      "capture_category": 2,
+      "height_scale_callback_flag": 0
     },
     {
       "mode_id": 14,
       "width": 1280,
       "height": 720,
       "recorder_class": 0,
-      "capture_category": 2
+      "capture_category": 2,
+      "height_scale_callback_flag": 0
     },
     {
       "mode_id": 23,
       "width": 1280,
       "height": 720,
       "recorder_class": 4,
-      "capture_category": 2
+      "capture_category": 2,
+      "height_scale_callback_flag": 0
     },
     {
       "mode_id": 24,
       "width": 1280,
       "height": 720,
       "recorder_class": 4,
-      "capture_category": 2
+      "capture_category": 2,
+      "height_scale_callback_flag": 0
     },
     {
       "mode_id": 29,
       "width": 3840,
       "height": 2160,
       "recorder_class": 6,
-      "capture_category": 9
+      "capture_category": 9,
+      "height_scale_callback_flag": 0
     },
     {
       "mode_id": 30,
       "width": 3840,
       "height": 2160,
       "recorder_class": 6,
-      "capture_category": 9
+      "capture_category": 9,
+      "height_scale_callback_flag": 0
     },
     {
       "mode_id": 31,
       "width": 3840,
       "height": 2160,
       "recorder_class": 6,
-      "capture_category": 9
+      "capture_category": 9,
+      "height_scale_callback_flag": 0
     }
   ],
   "movie_option_menu_entries": [
