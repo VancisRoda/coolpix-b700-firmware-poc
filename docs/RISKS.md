@@ -1,6 +1,6 @@
 # Risk and recovery limits
 
-**Trying this on a camera you rely on is a bad idea.** A modified firmware update can make the entire camera unusable. This project has no proven B700 recovery path, no verified original V1.0 image, and no evidence that the camera accepts reinstalling official V1.6 over the modified V1.6. Participate only if you can accept losing the equipment and its contents.
+**Trying this on a camera you rely on is a bad idea.** A modified firmware update can make the entire camera unusable. One booting B700 accepted an official V1.6 reinstall over modified V1.6, restoring its stock PTP descriptor. This project still has no proven path to recover a camera that cannot boot or reach the updater, and no verified original V1.0 image. Participate only if you can accept losing the equipment and its contents.
 
 The probability of a brick is **unknown**. One B700 completed the update and booted, but a single outcome cannot establish a failure rate. Hash checks, record sums, and successful readback of one patched field do not test every startup path or camera function. A later crash, malfunction, data loss, or unusable update menu remains possible.
 

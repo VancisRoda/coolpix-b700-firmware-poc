@@ -2,7 +2,7 @@
 
 ## Scope
 
-The supplied patch is bound to **official COOLPIX B700 V1.6**. The only physical update documented here started from **B700 V1.0**. A same-version reinstall, downgrade, or recovery after failure has **not** been verified.
+The supplied patch is bound to **official COOLPIX B700 V1.6**. The modified update was installed from **B700 V1.0**. A booting B700 then accepted a same-version reinstall of the exact official V1.6 image, restoring the stock PTP descriptor. Downgrade and recovery after a failed boot remain unverified.
 
 ## Build
 
@@ -27,4 +27,4 @@ Use a fully charged battery or appropriate stable power. Verify the card and out
 
 After reboot, check that the camera starts, reports V1.6, and responds to ordinary controls. Remove the update file from the card before returning it to regular use. On Windows, `python -m b700poc.verify_windows` can read the descriptor if the camera enumerates as a WPD device. In the observed experiment, the camera menu still ended at +2.0 EV despite the changed descriptor.
 
-If the updater rejects the image or the camera behaves abnormally, record the exact message and stop. The camera may refuse to reinstall official V1.6 over V1.6. No verified software or hardware recovery process is provided here.
+If the updater rejects the image or the camera behaves abnormally, record the exact message and stop. A same-version official reinstall worked on one booting B700; it is not a recovery procedure for a camera that cannot start or reach its update menu.

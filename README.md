@@ -14,8 +14,11 @@
 3. I changed the endpoints in both tables to **+2333 and −2333**. Only **8 decoded payload bytes** changed; the output kept the original size and the same main-record byte sum. Its exact SHA-256 is `e624eedc951b9b6664cbd385349aad4f5fdf13be8333ee0e952c0ebabb82f9ef`.
 4. The modified V1.6 file was placed on the camera's SD card and the camera's update menu offered **V1.0 → V1.6**. The update completed, the camera restarted, and Windows WPD independently read **COOLPIX B700 V1.6**.
 5. PTP property `0x5010` then reported `±2333` as advertised options. The camera's P-mode compensation menu still stopped at **+2.0 EV**. Setting `+2333` over PTP returned `0x2007` and left the current value at 0. The same PTP path accepted `+333`, and the setting was restored to 0.
+6. The same booting B700 accepted an **official V1.6 → V1.6 reinstall**. USB then reported the stock `0x5010` endpoints **±2000** again. This verifies reversal of the patched descriptor on that camera; it does not provide unbrick recovery.
 
 **Observed result:** custom data was installed and read back from the running camera. **Unresolved result:** the effective exposure limit did not move. No 4K bitrate patch was flashed. Details: [Findings](docs/FINDINGS.md) and [sanitized observations](evidence/observations.json).
+
+A separate [V1.7 label probe](docs/VERSION_PROBE.md) made the camera's update menu display **“Ver. 1.7”** by changing package headers only. It was **never installed**; the camera stayed on official V1.6. The probe was removed from the SD card afterward. This shows how the menu reads version metadata, not that V1.7 firmware exists.
 
 ## Reproduce the exact file locally
 
@@ -48,6 +51,7 @@ The live USB research used `comtypes` 1.5.0; `requirements-windows.txt` pins tha
 - [Findings and failed tests](docs/FINDINGS.md)
 - [Build and physical update procedure](docs/BUILD_AND_FLASH.md)
 - [Risk and recovery limits](docs/RISKS.md)
+- [V1.7 package-label probe: menu observation only](docs/VERSION_PROBE.md)
 - [Next experiments](docs/NEXT.md)
 - [Sanitized machine-readable evidence](evidence/observations.json)
 - [Exact diff audit](evidence/build_audit.json) and [PTP before/after readback](evidence/ptp_readback.json)

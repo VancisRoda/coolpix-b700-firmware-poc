@@ -47,6 +47,24 @@ The P-mode exposure compensation menu still stopped at **+2.0 EV**. A reversible
 
 Windows WPD briefly hung at `IPortableDevice.Open` during post-update checks. After the camera was put in P mode and reconnected, version and descriptor reads succeeded. This observation does not establish whether the mode change, reconnection, or device timing resolved the hang.
 
+## Same-version official reinstall
+
+The camera's 64 GB SD card was identified by capacity, filesystem, and the SHA-256 of its existing 4K clip; a separate 32 GB SD was left untouched. The modified update file on the correct card was replaced with Nikon's exact official V1.6 `firmware.bin` (SHA-256 `668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6`). A readback from the card matched that hash. The camera offered a **V1.6 → V1.6** update, and its owner reported completion and a normal restart.
+
+After the official reinstall, Windows WPD read `COOLPIX B700 V1.6`; PTP `0x5010` again advertised **+2000 through −2000**, rather than the patched ±2333. This independently verifies that the modified descriptor was replaced by the stock descriptor on this camera. It is not a byte-for-byte dump of internal flash and does not establish recovery from a failed boot.
+
+## Separate setter and visible-menu leads
+
+Static ARM analysis of official V1.6 located a property-value handler at execution address `0x0010bb0c`. It subtracts property-code base `0x5001`; the `0x5010` branch starts around `0x0010bd34`. That branch compares the incoming value with a sequence of 333/334-step values through ±2000 and writes a compact signed code to a camera state byte. A getter at `0x0010b42c` reads that byte, and routines at `0x00140580` and `0x00140590` add it to a base value before writing image state. This is a separate path from the two 13-entry lists changed in the first POC and is consistent with the unchanged practical limit. Whether an out-of-range compact code changes sensor exposure, and the origin of the observed PTP response `0x2007`, still need testing.
+
+Two one-instruction candidates were built **offline only** from official V1.6. One maps the accepted PTP +1666 input to the already supported internal +20 code as a control-path test. The other maps +2000 to untested internal +23. Neither has been placed on the SD card or installed; a camera capture is required before claiming an exposure change.
+
+The English UTF-16LE menu string `Firmware version` is present at main-payload offset `0x6deb60` and is referenced by menu data. A same-length `Firmware POC v16` candidate was built offline from official V1.6, with the other five records unchanged. Its on-camera display has **not yet been tested**.
+
+## V1.7 package-label probe, not flashed
+
+The exact official V1.6 image was rebuilt with only the version fields in all six container headers labelled V1.7. Every payload remained V1.6 and byte-identical to the official input. The resulting probe (SHA-256 `eabe8be687b190895f9cfa223669a6aee0e3df2ddf82d463f50945ac58ef9430`) was placed on the identified camera SD card. The owner reported that the update menu showed **“Ver. 1.7”** and did not confirm the update. The probe was removed from the card and replaced with the exact official V1.6 file, verified by readback. The camera itself remained on official V1.6. See [the version-probe procedure](VERSION_PROBE.md).
+
 ## Video and diagnostic leads — no patch flashed
 
 Three mode-table entries select 3840 × 2160. ARM functions around `0x004f80dc` and `0x004f813c` select dimensions; `0x003fc200` builds recorder parameters; `0x00404a00` recognizes 3840 × 2160. Nearby values `138` and `82` participate in geometry validation but are **not established bitrates**. Words equal to 60,000,000, 100,000,000, and 120,000,000 lack a traced connection to the H.264 rate controller. The literal 75,000,000 was not found in the six decoded sections. No video-rate change was attempted on hardware.

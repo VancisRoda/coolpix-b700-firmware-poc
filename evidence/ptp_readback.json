@@ -17,5 +17,11 @@
     "current_after_restore": 0,
     "p_mode_ui_positive_limit": 2000
   },
+  "post_official_same_version_reinstall": {
+    "version_read_over_usb": "COOLPIX B700 V1.6",
+    "current": 0,
+    "allowed_values": [2000, 1666, 1333, 1000, 666, 333, 0, -333, -666, -1000, -1333, -1666, -2000],
+    "poc_descriptor_detected": false
+  },
   "functional_exposure_extension_demonstrated": false
 }

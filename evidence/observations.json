@@ -1,5 +1,5 @@
 {
-  "scope": "One COOLPIX B700, one V1.0 to modified-V1.6 physical update; identifiers removed",
+  "scope": "One COOLPIX B700, a V1.0 to modified-V1.6 update and an official V1.6 same-version reinstall; identifiers removed",
   "camera_before": {"reported_version": "V1.0", "usb_vid_pid": "04B0:0231"},
   "official_v16": {
     "source": "https://downloadcenter.nikonimglib.com/en/download/fw/440.html",
@@ -39,5 +39,22 @@
     "ptp_current_restored_to": 0,
     "functional_exposure_extension_verified": false,
     "bitrate_change_attempted": false
+  },
+  "official_reinstall": {
+    "input_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6",
+    "same_version_update_offered": true,
+    "owner_reported_completion_and_restart": true,
+    "version_read_over_usb": "COOLPIX B700 V1.6",
+    "advertised_exposure_endpoints_after": [2000, -2000],
+    "failed_boot_recovery_tested": false
+  },
+  "v17_header_probe": {
+    "output_sha256": "eabe8be687b190895f9cfa223669a6aee0e3df2ddf82d463f50945ac58ef9430",
+    "changed_headers": 6,
+    "all_payloads_identical_to_official_v16": true,
+    "update_menu_reported": "Ver. 1.7",
+    "update_confirmed": false,
+    "probe_removed_from_sd_after_test": true,
+    "sd_restored_to_official_v16_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6"
   }
 }

@@ -24,6 +24,8 @@ python -m b700poc.build --stock "C:\ruta\B700Update\firmware\firmware.bin" --out
 
 También podés usar `build-poc.ps1`. El generador verifica los bytes esperados, las seis sumas del contenedor, las cinco secciones no modificadas y el hash exacto del candidato instalado en la prueba física. No descarga archivos ni se conecta a la cámara. [Instrucciones completas](docs/BUILD_AND_FLASH.md).
 
-La instalación en hardware está documentada como experimento de alto riesgo. **Solo se probó el salto V1.0 → V1.6 modificada; no se verificó reinstalar V1.6 sobre V1.6 ni restaurar V1.0.**
+La instalación en hardware está documentada como experimento de alto riesgo. **La misma B700 permitió reinstalar la V1.6 oficial sobre la V1.6 modificada:** tras hacerlo, por USB volvió a anunciar los valores originales ±2000. Esto no equivale a recuperar una cámara que no arranca ni restaura la V1.0.
+
+También se probó, **sin instalarlo**, un [paquete rotulado V1.7](docs/VERSION_PROBE.md). La pantalla de actualización mostró «Ver. 1.7», pero su contenido interno seguía siendo V1.6. Se retiró ese archivo de la SD y se restituyó la V1.6 oficial. La cámara permanece en V1.6 oficial.
 
 Hallazgos: [FINDINGS.md](docs/FINDINGS.md). Próximas pruebas: [NEXT.md](docs/NEXT.md). El proyecto no afirma prioridad ni afiliación con Nikon.
