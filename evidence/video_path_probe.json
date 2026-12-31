@@ -2,6 +2,30 @@
   "scope": "official ARM code and resource data; no on-camera mode mapping",
   "selected_internal_modes": [
     {
+      "mode_id": 1,
+      "width": 640,
+      "height": 480,
+      "recorder_class": 0,
+      "capture_category": 3,
+      "height_scale_callback_flag": 0,
+      "geometry_override_descriptor_flags_0_and_3": [
+        1,
+        0
+      ]
+    },
+    {
+      "mode_id": 5,
+      "width": 640,
+      "height": 480,
+      "recorder_class": 0,
+      "capture_category": 0,
+      "height_scale_callback_flag": 0,
+      "geometry_override_descriptor_flags_0_and_3": [
+        0,
+        1
+      ]
+    },
+    {
       "mode_id": 6,
       "width": 1024,
       "height": 768,
@@ -94,6 +118,18 @@
       "height_scale_callback_flag": 0,
       "geometry_override_descriptor_flags_0_and_3": [
         0,
+        0
+      ]
+    },
+    {
+      "mode_id": 32,
+      "width": 640,
+      "height": 480,
+      "recorder_class": 0,
+      "capture_category": 3,
+      "height_scale_callback_flag": 0,
+      "geometry_override_descriptor_flags_0_and_3": [
+        1,
         0
       ]
     }

@@ -1,0 +1,20 @@
+{
+  "camera": "COOLPIX B700",
+  "firmware": "official V1.6",
+  "still_preview_pixels": [1600, 1201],
+  "movie_pixels": [640, 480],
+  "movie_frame_rate": "30000/1001",
+  "movie_duration_seconds": 25.025,
+  "movie_video_frames": 750,
+  "movie_video_stream_mean_bit_rate_bps": 3142232,
+  "comparison_method": "SIFT features, ratio test 0.7, RANSAC partial affine, frames at 1-4 seconds",
+  "frames": [
+    {"seconds": 1, "inliers": 62, "horizontal_fraction_of_still": 0.9574, "vertical_fraction_of_still": 0.9577},
+    {"seconds": 2, "inliers": 60, "horizontal_fraction_of_still": 0.9609, "vertical_fraction_of_still": 0.9613},
+    {"seconds": 3, "inliers": 73, "horizontal_fraction_of_still": 0.9596, "vertical_fraction_of_still": 0.9594},
+    {"seconds": 4, "inliers": 64, "horizontal_fraction_of_still": 0.9688, "vertical_fraction_of_still": 0.9695}
+  ],
+  "interpretation": "This stock 4:3 movie covers approximately 96% of both dimensions of its immediately preceding 4:3 still. The independently measured stock 720/30p movie covered approximately 73% of its still's height. This supports a wider vertical scene field in the 4:3 movie, but does not prove 1280x960/30p capture or identify an internal mode ID.",
+  "limitations": "Separate pairs were filmed at different scenes and perhaps zooms; fractions are normalized to each pair's own still. Small handheld camera movement, lens processing and fewer feature matches than the 720p pair make the values approximate.",
+  "media_published": false
+}
