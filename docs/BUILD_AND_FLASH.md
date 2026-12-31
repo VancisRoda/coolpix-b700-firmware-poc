@@ -11,7 +11,7 @@ The supplied patch is bound to **official COOLPIX B700 V1.6**. The modified upda
 3. From the repository root, run `python -m b700poc.build --stock <official-firmware.bin> --output build/firmware.bin` or the PowerShell wrapper in the README.
 4. Check that `build/firmware.audit.json` reports eight changed main-payload bytes, six valid record sums, unchanged remaining records, and output SHA-256 `e624eedc951b9b6664cbd385349aad4f5fdf13be8333ee0e952c0ebabb82f9ef`.
 
-The default patcher refuses a wrong input hash, a changed expected byte, overlapping entries, an existing output file, or any candidate that differs from the image used in the physical test. It never sends a command to the camera. Other pinned variants require `--experimental` and are documented separately as [unflashed candidates](EXPERIMENTAL_PATCHES.md); this physical procedure does not establish their behavior.
+The default patcher refuses a wrong input hash, a changed expected byte, overlapping entries, an existing output file, or any candidate that differs from the image used in the first physical test. It never sends a command to the camera. Other pinned variants require `--experimental` and are documented in [Experimental patches](EXPERIMENTAL_PATCHES.md). The `ptp-remap` variant was also installed and tested separately; the remaining variants have only offline evidence.
 
 ## Physical update — experimental, high consequence
 

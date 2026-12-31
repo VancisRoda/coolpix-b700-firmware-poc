@@ -1,6 +1,6 @@
 {
   "target": "COOLPIX B700 official V1.6 firmware.bin",
-  "purpose": "UNFLASHED control-path test: map PTP +1666 input to existing internal +20 code",
+  "purpose": "Camera-tested control-path change: map PTP +1666 input to existing internal +20 code",
   "expected_output_sha256": "8554dde7b9f1d7a64b7cfe1fcbeb3a986cdc2c3eb553970548dfd0ad107063f9",
   "patches": [
     {"offset": "0x4bd7c", "expected": "1100a003", "replacement": "1400a003"}

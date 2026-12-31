@@ -1,0 +1,15 @@
+{
+  "scope": "same B700 after user-reported V1.6 to V1.6 update with the one-byte ptp-remap candidate",
+  "candidate_sha256_on_sd_before_update": "8554dde7b9f1d7a64b7cfe1fcbeb3a986cdc2c3eb553970548dfd0ad107063f9",
+  "firmware_version_reported_over_usb": "COOLPIX B700 V1.6",
+  "property": "0x5010",
+  "before": 0,
+  "requested": 1666,
+  "readback_after_request": 2000,
+  "restored_to": 0,
+  "restoration_verified": true,
+  "official_v16_baseline_readback_for_same_request": 1666,
+  "control_path_change_observed": true,
+  "physical_exposure_measured": false,
+  "exposure_range_extended": false
+}

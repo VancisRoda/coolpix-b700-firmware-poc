@@ -92,19 +92,19 @@ def main() -> None:
     parser.add_argument("--stock", type=Path, required=True, help="Nikon's official B700 V1.6 firmware.bin")
     parser.add_argument("--output", type=Path, required=True, help="Output firmware.bin outside this repository")
     parser.add_argument("--variant", choices=VARIANTS, default="descriptor",
-                        help="Patch variant; only descriptor was installed on a camera")
+                        help="Patch variant; descriptor and ptp-remap were installed on one camera")
     parser.add_argument("--experimental", action="store_true",
-                        help="Required to build an unflashed variant")
+                        help="Required to build a nondefault variant")
     args = parser.parse_args()
     if args.variant != "descriptor" and not args.experimental:
-        parser.error("Unflashed variants require --experimental")
+        parser.error("Nondefault variants require --experimental")
     stock_path = args.stock.resolve(strict=True)
     output = args.output.resolve()
     if stock_path == output or output.exists():
         parser.error("Output must be a new path, distinct from the official input")
     candidate, report = make_candidate(stock_path.read_bytes(), VARIANTS[args.variant])
     report["variant"] = args.variant
-    report["prior_physical_test_on_one_camera"] = args.variant == "descriptor"
+    report["prior_physical_test_on_one_camera"] = args.variant in ("descriptor", "ptp-remap")
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_bytes(candidate)
     if sha256(output.read_bytes()) != report["output_sha256"]:

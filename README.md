@@ -2,10 +2,10 @@
 
 [Leer en español](LEEME.es.md)
 
-**A real B700 accepted a modified V1.6 update from V1.0, booted, and reported patched firmware data over USB. The camera still does not offer more than ±2 EV in its menu or apply +2⅓ EV via PTP. This is a firmware patching POC, not a practical feature unlock.**
+**A real B700 accepted two modified V1.6 updates and booted. The second changed a running PTP control path: a +1⅔ EV USB request now reads back as +2 EV, whereas official V1.6 returned +1⅔ EV. The camera still does not offer more than ±2 EV in its menu; a +2⅓ EV exposure has not been demonstrated. This is a functional firmware-control POC, not a practical feature unlock.**
 
 > [!CAUTION]
-> **Do not try this on a camera you want to keep.** Flashing modified firmware can make it unusable, and there is no verified B700 recovery method. Be prepared to lose the entire camera. Offline checks and one successful boot do not predict the outcome on another unit. There is no reliable numerical brick probability. Use this research at your own risk. See [Risks](docs/RISKS.md).
+> **Do not try this on a camera you want to keep.** Flashing modified firmware can make it unusable, and there is no verified B700 recovery method. Be prepared to lose the entire camera. Offline checks and successful boots on one unit do not predict the outcome on another unit. There is no reliable numerical brick probability. Use this research at your own risk. See [Risks](docs/RISKS.md).
 
 ## What happened
 
@@ -15,12 +15,13 @@
 4. The modified V1.6 file was placed on the camera's SD card and the camera's update menu offered **V1.0 → V1.6**. The update completed, the camera restarted, and Windows WPD independently read **COOLPIX B700 V1.6**.
 5. PTP property `0x5010` then reported `±2333` as advertised options. The camera's P-mode compensation menu still stopped at **+2.0 EV**. Setting `+2333` over PTP returned `0x2007` and left the current value at 0. The same PTP path accepted `+333`, and the setting was restored to 0.
 6. The same booting B700 accepted an **official V1.6 → V1.6 reinstall**. USB then reported the stock `0x5010` endpoints **±2000** again. This verifies reversal of the patched descriptor on that camera; it does not provide unbrick recovery.
+7. A second modified **V1.6 → V1.6** update changed one decoded ARM instruction byte. The owner reported a normal restart; USB reported V1.6. A reversible PTP `+1666` request then read back `+2000`, compared with `+1666` on official V1.6. The setting was restored to zero. This verifies a running control-path change, not a wider exposure range or a measured image difference.
 
-**Observed result:** custom data was installed and read back from the running camera. **Unresolved result:** the effective exposure limit did not move. No 4K bitrate patch was flashed. Details: [Findings](docs/FINDINGS.md) and [sanitized observations](evidence/observations.json).
+**Observed result:** custom data and then a patched control path ran on the B700. **Unresolved result:** the effective exposure limit did not move. No 4K bitrate patch was flashed. Details: [Findings](docs/FINDINGS.md), [first update evidence](evidence/observations.json), and [one-byte control-path evidence](evidence/ptp_remap_postflash.json).
 
 A separate [V1.7 label probe](docs/VERSION_PROBE.md) made the camera's update menu display **“Ver. 1.7”** by changing package headers only. It was **never installed**; the camera stayed on official V1.6. The probe was removed from the SD card afterward. This shows how the menu reads version metadata, not that V1.7 firmware exists.
 
-Six further [offline patch variants](docs/EXPERIMENTAL_PATCHES.md) target an English menu label and exposure controls. They have pinned hashes and source-only journals, but **none was installed or functionally verified**. Building one requires `--variant <name> --experimental`; the default command below still builds only the camera-tested descriptor POC.
+Six further [patch variants](docs/EXPERIMENTAL_PATCHES.md) target an English menu label and exposure controls. One, `ptp-remap`, was installed and its PTP behavior verified; the other five have only offline audits. Building a nondefault variant requires `--variant <name> --experimental`; the default command below builds the camera-tested descriptor POC.
 
 A [reproducible ARM emulation](analysis/ptp_emulate.py) now confirms the setter's enumerated values, identifies a separate 12-byte control-index table, and shows that the experimental +23 code has no matching getter conversion or distinct interface index. It is an incomplete candidate; there is still no verified exposure extension.
 
