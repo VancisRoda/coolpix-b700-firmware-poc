@@ -15,7 +15,7 @@ import json
 from pathlib import Path
 
 from unicorn import Uc, UC_ARCH_ARM, UC_HOOK_CODE, UC_MODE_ARM
-from unicorn.arm_const import UC_ARM_REG_R0, UC_ARM_REG_R4
+from unicorn.arm_const import UC_ARM_REG_PC, UC_ARM_REG_R0, UC_ARM_REG_R1, UC_ARM_REG_R4
 
 from ptp_emulate import MAIN_BASE, MAIN_SHA256, display_index, menu_index_to_code
 
@@ -36,6 +36,8 @@ PATCHES = (
 EXPECTED_CODES = (23, 17, 13, 10, 7, 3, 0, -3, -7, -10, -13, -17, -20)
 STATE_PTR_LITERAL = 0x001405D0
 OUTPUT_PTR_LITERAL = 0x001405EC
+CAPTURE_BUILDER_SLICES = ((0x00155454, 0x00155468), (0x00193004, 0x00193018))
+CAPTURE_BLOCK = 0x20000000
 
 
 def u32(image: bytes, address: int) -> int:
@@ -66,6 +68,26 @@ def image_addition(image: bytes, code: int, base: int = 100) -> int:
     if stopped != [0x000EE0D8]:
         raise RuntimeError("Image-state addition did not reach its expected store")
     return uc.mem_read(output, 1)[0]
+
+
+def capture_param_copies(image: bytes, state_byte: int) -> list[int]:
+    """Follow two local parameter-builder copies, not the sensor pipeline."""
+    results = []
+    for start, end in CAPTURE_BUILDER_SLICES:
+        uc = Uc(UC_ARCH_ARM, UC_MODE_ARM)
+        uc.mem_map(MAIN_BASE, (len(image) + 0xFFF) & ~0xFFF)
+        uc.mem_write(MAIN_BASE, bytes(image))
+        uc.mem_map(0xC1C00000, 0x200000)
+        uc.mem_map(CAPTURE_BLOCK, 0x1000)
+        uc.mem_write(0xC1CECC5C, bytes([state_byte & 0xFF]))
+        uc.reg_write(UC_ARM_REG_R4, CAPTURE_BLOCK)
+        uc.reg_write(UC_ARM_REG_R0, 0)
+        uc.reg_write(UC_ARM_REG_R1, 0)
+        uc.emu_start(start, end, count=10)
+        if uc.reg_read(UC_ARM_REG_PC) != end:
+            raise RuntimeError(f"Parameter builder at {start:#x} did not reach {end:#x}")
+        results.append(uc.mem_read(CAPTURE_BLOCK + 0x71, 1)[0])
+    return results
 
 
 def main() -> None:
@@ -100,6 +122,9 @@ def main() -> None:
         "code_to_index": list(indices),
         "stock_image_state_for_base_100_code_20": image_addition(original, 20),
         "proposed_image_state_for_base_100_code_23": image_addition(original, 23),
+        "parameter_builder_copies_for_proposed_state": capture_param_copies(
+            original, image_addition(original, 23)
+        ),
         "physical_exposure_verified": False,
     }
     print(json.dumps(result, indent=2))

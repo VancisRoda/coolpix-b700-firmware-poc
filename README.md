@@ -26,7 +26,7 @@ A [reproducible ARM emulation](analysis/ptp_emulate.py) now confirms the setter'
 
 A separate [menu-path emulation](analysis/exposure_menu_probe.py) tests a seven-span change that maps the first menu position to +23 and back while preserving the other positions, replaces four `+2.0` labels with the rounded text `+2.3`, and checks the immediate image-state addition. The corresponding `menu-code23` package was built and audited offline. It has not been installed or measured on a camera.
 
-An [integrated emulation](analysis/exposure_integrated_probe.py) also changes the PTP setter and getter: a +2000 request would select compact code +23, and reading that code would return +2333. It verifies unchanged behavior for the other existing values in those ARM routines. The `integrated-code23` package is audited offline; its PTP request/readback mismatch is intentional for a control-path experiment, and physical exposure remains untested.
+An [integrated emulation](analysis/exposure_integrated_probe.py) also changes the PTP setter and getter: a +2000 request would select compact code +23, and reading that code would return +2333. It verifies unchanged behavior for the other existing values in those ARM routines and copies the resulting image-state byte through two parameter-building slices. The `integrated-code23` package is audited offline; its PTP request/readback mismatch is intentional for a control-path experiment, and physical exposure remains untested.
 
 ## Reproduce the exact file locally
 
