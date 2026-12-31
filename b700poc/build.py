@@ -23,6 +23,7 @@ VARIANTS = {
     "ptp-code23": PATCH_FILE.parent / "exposure_ptp_code23_v16.json",
     "menu-code23": PATCH_FILE.parent / "exposure_menu_code23_v16.json",
     "integrated-code23": PATCH_FILE.parent / "exposure_integrated_code23_v16.json",
+    "integrated-code23-v2": PATCH_FILE.parent / "exposure_integrated_code23_v2_v16.json",
 }
 
 

@@ -1,0 +1,20 @@
+{
+  "target": "COOLPIX B700 official V1.6 firmware.bin",
+  "purpose": "UNFLASHED +23 exposure experiment with menu, PTP and live value-label routing",
+  "expected_output_sha256": "751f0c2aea5e807e6923571b273abba9ec270a6449ee43698e3c2e166ae7cf49",
+  "patches": [
+    {"offset": "0x688b32", "expected": "14", "replacement": "17"},
+    {"offset": "0xb49a4", "expected": "030050e2", "replacement": "060050e3"},
+    {"offset": "0xb49b0", "expected": "280090e2", "replacement": "250090e2"},
+    {"offset": "0x6ddeb8", "expected": "2b0032002e003000", "replacement": "2b0032002e003300"},
+    {"offset": "0x6f0d1e", "expected": "2b0032002e003000", "replacement": "2b0032002e003300"},
+    {"offset": "0x6f0da0", "expected": "2b0032002e003000", "replacement": "2b0032002e003300"},
+    {"offset": "0x6fce40", "expected": "2b0032002e003000", "replacement": "2b0032002e003300"},
+    {"offset": "0x4bd88", "expected": "1400a003", "replacement": "1700a003"},
+    {"offset": "0x4b480", "expected": "030050e2", "replacement": "060050e3"},
+    {"offset": "0x4b488", "expected": "280090e2", "replacement": "250090e2"},
+    {"offset": "0x4b4f4", "expected": "7d0ea0e3", "replacement": "1d0900e3"},
+    {"offset": "0x16e7bc", "expected": "030050e2", "replacement": "060050e2"},
+    {"offset": "0x16e7c4", "expected": "280090e2", "replacement": "2b0090e2"}
+  ]
+}
