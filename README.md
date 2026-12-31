@@ -22,6 +22,8 @@ A separate [V1.7 label probe](docs/VERSION_PROBE.md) made the camera's update me
 
 Three further [offline patch variants](docs/EXPERIMENTAL_PATCHES.md) target an English menu label and the PTP exposure-value handler. They have pinned hashes and source-only journals, but **none was installed or functionally verified**. Building one requires `--variant <name> --experimental`; the default command below still builds only the camera-tested descriptor POC.
 
+A [reproducible ARM emulation](analysis/ptp_emulate.py) now confirms the setter's enumerated values and shows that the experimental +23 code has no matching getter conversion. It is an incomplete candidate; there is still no verified exposure extension.
+
 ## Reproduce the exact file locally
 
 This repository contains **no Nikon firmware or camera media**. Download the official B700 V1.6 package from [Nikon's Download Center](https://downloadcenter.nikonimglib.com/en/download/fw/440.html), accept Nikon's terms yourself, and extract `B700Update/firmware/firmware.bin`. Nikon labels that firmware **“Reproduction: Not permitted”**; do not redistribute your input or patched output.
