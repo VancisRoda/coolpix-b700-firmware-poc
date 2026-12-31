@@ -1,0 +1,12 @@
+{
+  "scope": "one connected B700 with official V1.6; reversible PTP 0x5010 setting test",
+  "property": "0x5010",
+  "before": 0,
+  "requested": 1666,
+  "readback_after_request": 1666,
+  "restored_to": 0,
+  "restoration_verified": true,
+  "firmware_modified_during_test": false,
+  "candidate_installed": false,
+  "physical_exposure_measured": false
+}

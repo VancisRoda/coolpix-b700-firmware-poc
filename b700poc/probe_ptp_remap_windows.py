@@ -79,6 +79,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--run", action="store_true", help="Set +1666, read it back, and restore")
     parser.add_argument("--journal", type=Path, default=Path("build/ptp_remap_pending.json"))
+    parser.add_argument("--json", type=Path, help="Optional local report path")
     args = parser.parse_args()
     identity = w.camera_identifier()
     camera_hash = hashlib.sha256(identity.encode("utf-8")).hexdigest()
@@ -116,6 +117,8 @@ def main() -> None:
         report["after_set"] = after["current"]
         report["ptp_remap_observed"] = after["current"] == 2000
         report["stock_behavior_observed"] = after["current"] == TARGET
+        if after["current"] not in (TARGET, 2000):
+            report["error"] = f"Unexpected readback after +1666: {after['current']}"
     except Exception as exc:
         report["error"] = f"{type(exc).__name__}: {exc}"
     finally:
@@ -133,7 +136,13 @@ def main() -> None:
             report["restoration_error"] = f"{type(exc).__name__}: {exc}"
         finally:
             camera.Close()
-            print(json.dumps(report, indent=2))
+            output = json.dumps(report, indent=2) + "\n"
+            if args.json:
+                args.json.parent.mkdir(parents=True, exist_ok=True)
+                args.json.write_text(output, encoding="utf-8")
+            print(output, end="")
+            if report.get("error") or report.get("restoration_error"):
+                raise SystemExit(1)
 
 
 if __name__ == "__main__":
