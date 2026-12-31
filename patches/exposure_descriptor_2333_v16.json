@@ -1,0 +1,11 @@
+{
+  "target": "COOLPIX B700 official V1.6 firmware.bin",
+  "purpose": "POC: replace the two observed +/-2000 exposure tables with +/-2333",
+  "expected_output_sha256": "e624eedc951b9b6664cbd385349aad4f5fdf13be8333ee0e952c0ebabb82f9ef",
+  "patches": [
+    {"offset": "0x685d2a", "expected": "d0070000", "replacement": "1d090000"},
+    {"offset": "0x685d5a", "expected": "30f8ffff", "replacement": "e3f6ffff"},
+    {"offset": "0x68d244", "expected": "d0070000", "replacement": "1d090000"},
+    {"offset": "0x68d274", "expected": "30f8ffff", "replacement": "e3f6ffff"}
+  ]
+}

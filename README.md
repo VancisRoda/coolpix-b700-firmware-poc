@@ -1,0 +1,61 @@
+# 🔬 COOLPIX B700 Firmware Lab — V1.6 Exposure Descriptor POC
+
+[Leer en español](LEEME.es.md)
+
+**A real B700 accepted a modified V1.6 update from V1.0, booted, and reported patched firmware data over USB. The camera still does not offer more than ±2 EV in its menu or apply +2⅓ EV via PTP. This is a firmware patching POC, not a practical feature unlock.**
+
+> [!CAUTION]
+> **Do not try this on a camera you want to keep.** Flashing modified firmware can make it unusable, and there is no verified B700 recovery method. Be prepared to lose the entire camera. Offline checks and one successful boot do not predict the outcome on another unit. There is no reliable numerical brick probability. Use this research at your own risk. See [Risks](docs/RISKS.md).
+
+## What happened
+
+1. A physical COOLPIX B700 reported **V1.0**. Its 20.02-second 4K sample averaged **74.7035 Mb/s of H.264 video payload**.
+2. I decoded Nikon's official **V1.6** update, identified six checksummed records, and found two 13-entry tables containing exposure values from +2000 to −2000 (thousandths of an EV).
+3. I changed the endpoints in both tables to **+2333 and −2333**. Only **8 decoded payload bytes** changed; the output kept the original size and the same main-record byte sum. Its exact SHA-256 is `e624eedc951b9b6664cbd385349aad4f5fdf13be8333ee0e952c0ebabb82f9ef`.
+4. The modified V1.6 file was placed on the camera's SD card and the camera's update menu offered **V1.0 → V1.6**. The update completed, the camera restarted, and Windows WPD independently read **COOLPIX B700 V1.6**.
+5. PTP property `0x5010` then reported `±2333` as advertised options. The camera's P-mode compensation menu still stopped at **+2.0 EV**. Setting `+2333` over PTP returned `0x2007` and left the current value at 0. The same PTP path accepted `+333`, and the setting was restored to 0.
+
+**Observed result:** custom data was installed and read back from the running camera. **Unresolved result:** the effective exposure limit did not move. No 4K bitrate patch was flashed. Details: [Findings](docs/FINDINGS.md) and [sanitized observations](evidence/observations.json).
+
+## Reproduce the exact file locally
+
+This repository contains **no Nikon firmware or camera media**. Download the official B700 V1.6 package from [Nikon's Download Center](https://downloadcenter.nikonimglib.com/en/download/fw/440.html), accept Nikon's terms yourself, and extract `B700Update/firmware/firmware.bin`. Nikon labels that firmware **“Reproduction: Not permitted”**; do not redistribute your input or patched output.
+
+The patcher accepts **only** that exact official V1.6 `firmware.bin` (20,854,528 bytes; SHA-256 `668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6`). It does not accept V1.0, V1.5, another model, or a previously modified image.
+
+```powershell
+# From the root of this repository, with Python 3.10+ installed:
+python -m b700poc.build --stock "C:\path\to\B700Update\firmware\firmware.bin" --output "build\firmware.bin"
+
+# Equivalent PowerShell wrapper:
+.\build-poc.ps1 -OfficialV16Bin "C:\path\to\B700Update\firmware\firmware.bin" -OutputBin "build\firmware.bin"
+```
+
+The command checks the official input hash, applies the [four-span patch journal](patches/exposure_descriptor_2333_v16.json), validates all six record sums and the unchanged records, checks the **exact camera-tested output hash**, writes the new file, and reads it back. `build/` and all `*.bin` files are ignored by Git. See [Build and update procedure](docs/BUILD_AND_FLASH.md).
+
+## Check a connected camera (Windows)
+
+```powershell
+python -m pip install comtypes
+python -m b700poc.verify_windows
+```
+
+The verifier reads the firmware version and PTP exposure descriptor. It does not change settings, read media, or print a device serial. A matching descriptor confirms that the POC table is present; it does **not** prove a usable exposure setting.
+The live USB research used `comtypes` 1.5.0; `requirements-windows.txt` pins that version.
+
+## Explore further
+
+- [Findings and failed tests](docs/FINDINGS.md)
+- [Build and physical update procedure](docs/BUILD_AND_FLASH.md)
+- [Risk and recovery limits](docs/RISKS.md)
+- [Next experiments](docs/NEXT.md)
+- [Sanitized machine-readable evidence](evidence/observations.json)
+- [Exact diff audit](evidence/build_audit.json) and [PTP before/after readback](evidence/ptp_readback.json)
+
+To measure your own clip without publishing it, install `ffprobe` and run `python -m b700poc.measure_video <your-video.mp4>`.
+
+For private static analysis, `python -m b700poc.inspect --firmware <your-firmware.bin>` lists record lengths and both exposure-table offsets. Add `--extract-main build/main.payload` to write the decoded ARM image locally. Never commit that extracted image. The optional [Ghidra guide and batch script](ghidra/README.md) use entry-point addresses from [Findings](docs/FINDINGS.md).
+
+The container transform was documented for the COOLPIX P610 by the [P610 NativeDNG research project](https://github.com/bradleyjnorman-glitch/nikon-coolpix-p610-firmware-tools). That project reports a modified P610 firmware tested on one camera. This repository uses an independently written transform implementation and B700-specific patch journal. It does not claim priority or Nikon affiliation.
+
+Code in this repository is MIT-licensed. Nikon's firmware and third-party research remain under their respective owners' terms.

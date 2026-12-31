@@ -1,0 +1,21 @@
+{
+  "property_code": "0x5010",
+  "datatype": "INT16",
+  "advertised_writable": true,
+  "pre_update_v1_0": {
+    "current_before_tests": 0,
+    "allowed_values": [2000, 1666, 1333, 1000, 666, 333, 0, -333, -666, -1000, -1333, -1666, -2000]
+  },
+  "post_update_modified_v1_6": {
+    "version_read_over_usb": "COOLPIX B700 V1.6",
+    "current_before_tests": 0,
+    "allowed_values": [2333, 1666, 1333, 1000, 666, 333, 0, -333, -666, -1000, -1333, -1666, -2333],
+    "set_2333_response": "0x2007",
+    "current_after_set_2333": 0,
+    "set_333_succeeded": true,
+    "current_after_set_333": 333,
+    "current_after_restore": 0,
+    "p_mode_ui_positive_limit": 2000
+  },
+  "functional_exposure_extension_demonstrated": false
+}

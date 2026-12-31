@@ -1,0 +1,20 @@
+# Nikon-owned binaries and local evidence must stay out of Git.
+*.bin
+*.payload
+*.header
+*.exe
+*.dmg
+*.mp4
+*.MP4
+*.jpg
+*.JPG
+*.dng
+*.DNG
+*.zip
+build/
+private/
+captures/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

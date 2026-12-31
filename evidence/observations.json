@@ -1,0 +1,43 @@
+{
+  "scope": "One COOLPIX B700, one V1.0 to modified-V1.6 physical update; identifiers removed",
+  "camera_before": {"reported_version": "V1.0", "usb_vid_pid": "04B0:0231"},
+  "official_v16": {
+    "source": "https://downloadcenter.nikonimglib.com/en/download/fw/440.html",
+    "firmware_bytes": 20854528,
+    "firmware_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6"
+  },
+  "baseline_4k": {
+    "duration_seconds": 20.02,
+    "video_codec": "H.264",
+    "dimensions": [3840, 2160],
+    "frames_per_second_approx": 29.97,
+    "video_packets": 600,
+    "measured_video_payload_mbps": 74.7035,
+    "one_second_window_mbps_min": 70.222,
+    "one_second_window_mbps_max": 81.633
+  },
+  "candidate": {
+    "sha256": "e624eedc951b9b6664cbd385349aad4f5fdf13be8333ee0e952c0ebabb82f9ef",
+    "bytes": 20854528,
+    "decoded_main_bytes_changed": 8,
+    "main_sum_before_and_after": 1342432823,
+    "other_five_records_identical": true,
+    "card_readback_hash_matched": true
+  },
+  "physical_test": {
+    "update_offered": "V1.0 to V1.6",
+    "camera_reported_update_complete": true,
+    "booted_after_update": true,
+    "version_read_over_usb": "COOLPIX B700 V1.6",
+    "ptp_property": "0x5010",
+    "advertised_endpoints_before": [2000, -2000],
+    "advertised_endpoints_after": [2333, -2333],
+    "p_mode_menu_max_after": 2000,
+    "ptp_set_2333_response": "0x2007",
+    "ptp_current_after_2333": 0,
+    "ptp_set_333_succeeded": true,
+    "ptp_current_restored_to": 0,
+    "functional_exposure_extension_verified": false,
+    "bitrate_change_attempted": false
+  }
+}

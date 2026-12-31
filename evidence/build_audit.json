@@ -1,0 +1,15 @@
+{
+  "official_v16_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6",
+  "candidate_v16_sha256": "e624eedc951b9b6664cbd385349aad4f5fdf13be8333ee0e952c0ebabb82f9ef",
+  "encoded_bytes_before_and_after": 20854528,
+  "decoded_main_byte_offsets_changed": [
+    "0x685d2a", "0x685d2b", "0x685d5a", "0x685d5b",
+    "0x68d244", "0x68d245", "0x68d274", "0x68d275"
+  ],
+  "main_sum_before": 1342432823,
+  "main_sum_after": 1342432823,
+  "all_six_record_sums_valid": true,
+  "other_five_records_identical": true,
+  "encoded_roundtrip_identical": true,
+  "sd_copy_sha256_matched_candidate": true
+}
