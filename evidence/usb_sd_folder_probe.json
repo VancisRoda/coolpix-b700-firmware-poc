@@ -1,0 +1,13 @@
+{
+  "scope": "read SD inventory and attempt to create firmware folder through a connected B700 running official V1.6",
+  "storage_capacity_bytes": 61874372608,
+  "storage_id": "0x00010001",
+  "root_entries_before": ["DCIM"],
+  "ptp_send_object_info_advertised": true,
+  "wpd_create_folder_result": "COM error 0x80004005",
+  "ptp_send_object_info_result": "0x200F",
+  "root_entries_after": ["DCIM"],
+  "firmware_file_transferred": false,
+  "camera_update_started": false,
+  "interpretation": "This attempt was denied; it does not establish that every USB write route is unavailable."
+}

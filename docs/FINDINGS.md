@@ -77,6 +77,8 @@ Further tracing found an on-screen exposure-value selector at `0x0022e700` that 
 
 Two one-instruction candidates were built **offline only** from official V1.6. One maps the accepted PTP +1666 input to the already supported internal +20 code as a control-path test. The other maps +2000 to untested internal +23; its missing getter and interface-index conversions make it an incomplete candidate. Neither has been placed on the SD card or installed; a camera capture is required before claiming an exposure change.
 
+On the B700 restored to official V1.6, a reversible PTP +1666 request returned +1666 and was restored to zero; [sanitized stock baseline](../evidence/ptp_remap_stock_baseline.json). The connected camera exposes the correct 64 GB SD as PTP storage `0x00010001`, containing the expected DCIM files. A trial to create the required `firmware` folder through Windows WPD returned a COM error. A direct PTP `SendObjectInfo` trial for a new root association transferred its ObjectInfo dataset but returned **`0x200F`**, which [CIPA identifies as Access Denied](https://www.cipa.jp/std/documents/e/DC_001_2003_Rev2.pdf#page=94). A readback showed only the original `DCIM` folder; [sanitized probe result](../evidence/usb_sd_folder_probe.json). This specific USB method did not stage a file. It does not prove that every possible USB method is blocked; the known SD-reader method remains the next update route.
+
 The English UTF-16LE menu string `Firmware version` is present at main-payload offset `0x6deb60` and is referenced by menu data. A same-length `Firmware POC v16` candidate was built offline from official V1.6, with the other five records unchanged. Its on-camera display has **not yet been tested**.
 
 ## V1.7 package-label probe, not flashed
