@@ -1,0 +1,293 @@
+{
+  "scope": "official static data tables; runtime overrides, index and field meanings unverified",
+  "rows": [
+    {
+      "mode_id": 1,
+      "geometry": [
+        640,
+        480
+      ],
+      "category": 3,
+      "runtime_index": 0,
+      "row_index": 3,
+      "override_descriptor_flags": {
+        "0": 1,
+        "1": 0,
+        "3": 0
+      },
+      "runtime_override_possible": true,
+      "phase_0_words": [
+        7025164,
+        0,
+        65540,
+        0,
+        3,
+        56230746,
+        30,
+        1
+      ],
+      "phase_1_words": [
+        7025164,
+        0,
+        65540,
+        0,
+        3,
+        56230746,
+        30,
+        1
+      ]
+    },
+    {
+      "mode_id": 5,
+      "geometry": [
+        640,
+        480
+      ],
+      "category": 0,
+      "runtime_index": 0,
+      "row_index": 0,
+      "override_descriptor_flags": {
+        "0": 0,
+        "1": 0,
+        "3": 1
+      },
+      "runtime_override_possible": true,
+      "phase_0_words": [
+        3510796,
+        0,
+        262148,
+        1,
+        0,
+        0,
+        48,
+        0
+      ],
+      "phase_1_words": [
+        3510796,
+        0,
+        262148,
+        1,
+        0,
+        0,
+        48,
+        0
+      ]
+    },
+    {
+      "mode_id": 6,
+      "geometry": [
+        1024,
+        768
+      ],
+      "category": 0,
+      "runtime_index": 0,
+      "row_index": 0,
+      "override_descriptor_flags": {
+        "0": 0,
+        "1": 0,
+        "3": 1
+      },
+      "runtime_override_possible": true,
+      "phase_0_words": [
+        3510796,
+        0,
+        262148,
+        1,
+        0,
+        0,
+        48,
+        0
+      ],
+      "phase_1_words": [
+        3510796,
+        0,
+        262148,
+        1,
+        0,
+        0,
+        48,
+        0
+      ]
+    },
+    {
+      "mode_id": 13,
+      "geometry": [
+        1280,
+        720
+      ],
+      "category": 2,
+      "runtime_index": 0,
+      "row_index": 2,
+      "override_descriptor_flags": {
+        "0": 0,
+        "1": 0,
+        "3": 0
+      },
+      "runtime_override_possible": false,
+      "phase_0_words": [
+        9008228,
+        0,
+        65542,
+        0,
+        5,
+        72090700,
+        44,
+        0
+      ],
+      "phase_1_words": [
+        9008228,
+        0,
+        65542,
+        0,
+        5,
+        72090700,
+        1,
+        1
+      ]
+    },
+    {
+      "mode_id": 14,
+      "geometry": [
+        1280,
+        720
+      ],
+      "category": 2,
+      "runtime_index": 0,
+      "row_index": 2,
+      "override_descriptor_flags": {
+        "0": 0,
+        "1": 1,
+        "3": 0
+      },
+      "runtime_override_possible": false,
+      "phase_0_words": [
+        9008228,
+        0,
+        65542,
+        0,
+        5,
+        72090700,
+        44,
+        0
+      ],
+      "phase_1_words": [
+        9008228,
+        0,
+        65542,
+        0,
+        5,
+        72090700,
+        1,
+        1
+      ]
+    },
+    {
+      "mode_id": 23,
+      "geometry": [
+        1280,
+        720
+      ],
+      "category": 2,
+      "runtime_index": 0,
+      "row_index": 2,
+      "override_descriptor_flags": {
+        "0": 0,
+        "1": 0,
+        "3": 0
+      },
+      "runtime_override_possible": false,
+      "phase_0_words": [
+        9008228,
+        0,
+        65542,
+        0,
+        5,
+        72090700,
+        44,
+        0
+      ],
+      "phase_1_words": [
+        9008228,
+        0,
+        65542,
+        0,
+        5,
+        72090700,
+        1,
+        1
+      ]
+    },
+    {
+      "mode_id": 24,
+      "geometry": [
+        1280,
+        720
+      ],
+      "category": 2,
+      "runtime_index": 0,
+      "row_index": 2,
+      "override_descriptor_flags": {
+        "0": 0,
+        "1": 1,
+        "3": 0
+      },
+      "runtime_override_possible": false,
+      "phase_0_words": [
+        9008228,
+        0,
+        65542,
+        0,
+        5,
+        72090700,
+        44,
+        0
+      ],
+      "phase_1_words": [
+        9008228,
+        0,
+        65542,
+        0,
+        5,
+        72090700,
+        1,
+        1
+      ]
+    },
+    {
+      "mode_id": 32,
+      "geometry": [
+        640,
+        480
+      ],
+      "category": 3,
+      "runtime_index": 0,
+      "row_index": 3,
+      "override_descriptor_flags": {
+        "0": 1,
+        "1": 1,
+        "3": 0
+      },
+      "runtime_override_possible": true,
+      "phase_0_words": [
+        7025164,
+        0,
+        65540,
+        0,
+        3,
+        56230746,
+        30,
+        1
+      ],
+      "phase_1_words": [
+        7025164,
+        0,
+        65540,
+        0,
+        3,
+        56230746,
+        30,
+        1
+      ]
+    }
+  ]
+}

@@ -1,8 +1,10 @@
-"""Read capture-configuration rows selected by B700 V1.6 mode categories.
+"""Read static capture-configuration rows for B700 V1.6 mode categories.
 
 The row index in ARM routine 0x004f6a70 is category + 10 * runtime_index.
-This reports the official words only; their register meanings and the runtime
-index used during a particular movie are not established.
+Modes with descriptor flag 0 or 3 may instead use a runtime override when
+the routine receives a non-null context. This reports the official static
+words, not the actual configuration of a recorded movie. The register meanings
+and runtime index used during a particular movie are not established.
 
 Run: python analysis/video_config_matrix.py --main build/main.payload
 """
@@ -38,12 +40,16 @@ def config_rows(image: bytes, runtime_index: int) -> list[dict]:
     for mode_id in SELECTED:
         mode = modes[mode_id]
         category = mode["config_category"]
+        flags = {str(position): mode["descriptor_bytes"][position]
+                 for position in (0, 1, 3)}
         row = category + 10 * runtime_index
         words = [[u32(image, column + 4 * row) for column in side]
                  for side in columns]
         result.append({"mode_id": mode_id, "geometry": [mode["width"], mode["height"]],
                        "category": category, "runtime_index": runtime_index,
-                       "row_index": row, "phase_0_words": words[0],
+                       "row_index": row, "override_descriptor_flags": flags,
+                       "runtime_override_possible": bool(flags["0"] or flags["3"]),
+                       "phase_0_words": words[0],
                        "phase_1_words": words[1]})
     return result
 
@@ -53,7 +59,7 @@ def main() -> None:
     parser.add_argument("--main", type=Path, required=True)
     parser.add_argument("--runtime-index", type=int, default=0)
     args = parser.parse_args()
-    print(json.dumps({"scope": "official data tables; runtime index and field meanings unverified",
+    print(json.dumps({"scope": "official static data tables; runtime overrides, index and field meanings unverified",
                       "rows": config_rows(args.main.read_bytes(), args.runtime_index)}, indent=2))
 
 
