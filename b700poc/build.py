@@ -21,6 +21,7 @@ VARIANTS = {
     "menu-label": PATCH_FILE.parent / "menu_label_poc_v16.json",
     "ptp-remap": PATCH_FILE.parent / "exposure_ptp_remap_1666_to_2000_v16.json",
     "ptp-code23": PATCH_FILE.parent / "exposure_ptp_code23_v16.json",
+    "menu-code23": PATCH_FILE.parent / "exposure_menu_code23_v16.json",
 }
 
 

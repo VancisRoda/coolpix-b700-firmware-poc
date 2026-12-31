@@ -1,0 +1,14 @@
+{
+  "target": "COOLPIX B700 official V1.6 firmware.bin",
+  "purpose": "UNFLASHED menu-path lead: first exposure index uses compact +23 and rounded +2.3 labels",
+  "expected_output_sha256": "64852f1200fe4fa18fac3d22195409a7518f9f683d2201d639f4f35192d8cb61",
+  "patches": [
+    {"offset": "0x688b32", "expected": "14", "replacement": "17"},
+    {"offset": "0xb49a4", "expected": "030050e2", "replacement": "060050e3"},
+    {"offset": "0xb49b0", "expected": "280090e2", "replacement": "250090e2"},
+    {"offset": "0x6ddeb8", "expected": "2b0032002e003000", "replacement": "2b0032002e003300"},
+    {"offset": "0x6f0d1e", "expected": "2b0032002e003000", "replacement": "2b0032002e003300"},
+    {"offset": "0x6f0da0", "expected": "2b0032002e003000", "replacement": "2b0032002e003300"},
+    {"offset": "0x6fce40", "expected": "2b0032002e003000", "replacement": "2b0032002e003300"}
+  ]
+}

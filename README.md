@@ -20,11 +20,11 @@
 
 A separate [V1.7 label probe](docs/VERSION_PROBE.md) made the camera's update menu display **“Ver. 1.7”** by changing package headers only. It was **never installed**; the camera stayed on official V1.6. The probe was removed from the SD card afterward. This shows how the menu reads version metadata, not that V1.7 firmware exists.
 
-Three further [offline patch variants](docs/EXPERIMENTAL_PATCHES.md) target an English menu label and the PTP exposure-value handler. They have pinned hashes and source-only journals, but **none was installed or functionally verified**. Building one requires `--variant <name> --experimental`; the default command below still builds only the camera-tested descriptor POC.
+Four further [offline patch variants](docs/EXPERIMENTAL_PATCHES.md) target an English menu label and exposure controls. They have pinned hashes and source-only journals, but **none was installed or functionally verified**. Building one requires `--variant <name> --experimental`; the default command below still builds only the camera-tested descriptor POC.
 
 A [reproducible ARM emulation](analysis/ptp_emulate.py) now confirms the setter's enumerated values, identifies a separate 12-byte control-index table, and shows that the experimental +23 code has no matching getter conversion or distinct interface index. It is an incomplete candidate; there is still no verified exposure extension.
 
-A separate [menu-path emulation](analysis/exposure_menu_probe.py) now tests a seven-span, in-memory change that maps the first menu position to +23 and back while preserving the other positions, replaces four `+2.0` labels with the rounded text `+2.3`, and checks the immediate image-state addition. This is an offline lead, not an installed or measured exposure change.
+A separate [menu-path emulation](analysis/exposure_menu_probe.py) tests a seven-span change that maps the first menu position to +23 and back while preserving the other positions, replaces four `+2.0` labels with the rounded text `+2.3`, and checks the immediate image-state addition. The corresponding `menu-code23` package was built and audited offline. It has not been installed or measured on a camera.
 
 ## Reproduce the exact file locally
 
