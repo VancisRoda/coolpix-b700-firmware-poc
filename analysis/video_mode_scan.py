@@ -19,6 +19,7 @@ MAIN_SHA256 = "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7"
 MAIN_BASE = 0x000C0000
 MODE_COUNT = 34
 DESCRIPTOR_BASE = 0x00C87B18
+CONFIG_CATEGORY_BASE = 0x00C879EC
 TABLES = {
     "aux_a": 0x00C89F1C,
     "aux_b": 0x00C89FA4,
@@ -37,6 +38,7 @@ def scan(image: bytes) -> list[dict[str, int | list[int]]]:
             row[name] = struct.unpack_from("<I", image, address - MAIN_BASE + mode_id * 4)[0]
         descriptor_offset = DESCRIPTOR_BASE - MAIN_BASE + mode_id * 12
         row["descriptor_bytes"] = list(image[descriptor_offset:descriptor_offset + 12])
+        row["config_category"] = image[CONFIG_CATEGORY_BASE - MAIN_BASE + mode_id]
         rows.append(row)
     return rows
 
