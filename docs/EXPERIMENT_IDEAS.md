@@ -11,4 +11,6 @@
 
 The stock **Electronic VR Off** setting deserves a baseline comparison because Nikon says electronic movie VR narrows the angle of view. It is already available in the camera menu and does not require firmware work. Changing a movie label or MP4 dimensions without gaining vertical scene coverage would not satisfy the 4:3 goal.
 
+As a lateral research lead, the [YI M1 firmware-tools project](https://github.com/protyposis/yi-mirrorless-firmware-tools) reports `EV9x_DevEnv` and wireless-module strings resembling those found in the B700 image. Its README lists bitrate and new movie modes as **potential** hacks; it does not provide a tested B700 patch or sensor configuration. We can compare architectural clues, but model-specific addresses and camera behavior must be derived from the B700 itself.
+
 The source-only tools, patch journals and evidence for these leads are linked from [the repository overview](../README.md). No unflashed candidate is described as a working feature.
