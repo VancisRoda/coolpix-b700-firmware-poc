@@ -1,0 +1,100 @@
+{
+  "scope": "official ARM code and resource data; no on-camera mode mapping",
+  "selected_internal_modes": [
+    {
+      "mode_id": 6,
+      "width": 1024,
+      "height": 768,
+      "recorder_class": 0,
+      "capture_category": 0
+    },
+    {
+      "mode_id": 13,
+      "width": 1280,
+      "height": 720,
+      "recorder_class": 0,
+      "capture_category": 2
+    },
+    {
+      "mode_id": 14,
+      "width": 1280,
+      "height": 720,
+      "recorder_class": 0,
+      "capture_category": 2
+    },
+    {
+      "mode_id": 23,
+      "width": 1280,
+      "height": 720,
+      "recorder_class": 4,
+      "capture_category": 2
+    },
+    {
+      "mode_id": 24,
+      "width": 1280,
+      "height": 720,
+      "recorder_class": 4,
+      "capture_category": 2
+    },
+    {
+      "mode_id": 29,
+      "width": 3840,
+      "height": 2160,
+      "recorder_class": 6,
+      "capture_category": 9
+    },
+    {
+      "mode_id": 30,
+      "width": 3840,
+      "height": 2160,
+      "recorder_class": 6,
+      "capture_category": 9
+    },
+    {
+      "mode_id": 31,
+      "width": 3840,
+      "height": 2160,
+      "recorder_class": 6,
+      "capture_category": 9
+    }
+  ],
+  "movie_option_menu_entries": [
+    {
+      "menu_item_id": 316,
+      "label": "1080\u2605/30p"
+    },
+    {
+      "menu_item_id": 1771,
+      "label": "1080\u2605/30p"
+    },
+    {
+      "menu_item_id": 318,
+      "label": "1080/30p"
+    },
+    {
+      "menu_item_id": 319,
+      "label": "720/30p"
+    },
+    {
+      "menu_item_id": 320,
+      "label": "720/30p"
+    },
+    {
+      "menu_item_id": 321,
+      "label": "HS 480/4\u00d7"
+    },
+    {
+      "menu_item_id": 323,
+      "label": "HS 720/2\u00d7"
+    },
+    {
+      "menu_item_id": 324,
+      "label": "HS 1080/0.5\u00d7"
+    },
+    {
+      "menu_item_id": 325,
+      "label": ""
+    }
+  ],
+  "menu_id_to_internal_mode_id_proven": false
+}
