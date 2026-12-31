@@ -20,6 +20,8 @@
 
 A separate [V1.7 label probe](docs/VERSION_PROBE.md) made the camera's update menu display **“Ver. 1.7”** by changing package headers only. It was **never installed**; the camera stayed on official V1.6. The probe was removed from the SD card afterward. This shows how the menu reads version metadata, not that V1.7 firmware exists.
 
+Three further [offline patch variants](docs/EXPERIMENTAL_PATCHES.md) target an English menu label and the PTP exposure-value handler. They have pinned hashes and source-only journals, but **none was installed or functionally verified**. Building one requires `--variant <name> --experimental`; the default command below still builds only the camera-tested descriptor POC.
+
 ## Reproduce the exact file locally
 
 This repository contains **no Nikon firmware or camera media**. Download the official B700 V1.6 package from [Nikon's Download Center](https://downloadcenter.nikonimglib.com/en/download/fw/440.html), accept Nikon's terms yourself, and extract `B700Update/firmware/firmware.bin`. Nikon labels that firmware **“Reproduction: Not permitted”**; do not redistribute your input or patched output.
@@ -52,6 +54,7 @@ The live USB research used `comtypes` 1.5.0; `requirements-windows.txt` pins tha
 - [Build and physical update procedure](docs/BUILD_AND_FLASH.md)
 - [Risk and recovery limits](docs/RISKS.md)
 - [V1.7 package-label probe: menu observation only](docs/VERSION_PROBE.md)
+- [Unflashed menu and exposure-control variants](docs/EXPERIMENTAL_PATCHES.md)
 - [Next experiments](docs/NEXT.md)
 - [Sanitized machine-readable evidence](evidence/observations.json)
 - [Exact diff audit](evidence/build_audit.json) and [PTP before/after readback](evidence/ptp_readback.json)

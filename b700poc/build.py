@@ -1,4 +1,4 @@
-"""Build the exact, camera-tested B700 V1.6 descriptor POC from official input.
+"""Build a pinned B700 V1.6 patch variant from exact official input.
 
 No firmware is downloaded or bundled. No USB or SD operations are performed.
 """
@@ -16,6 +16,12 @@ from .container import decode, encode, records, replace_main
 STOCK_SHA256 = "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6"
 STOCK_BYTES = 20_854_528
 PATCH_FILE = Path(__file__).resolve().parents[1] / "patches" / "exposure_descriptor_2333_v16.json"
+VARIANTS = {
+    "descriptor": PATCH_FILE,
+    "menu-label": PATCH_FILE.parent / "menu_label_poc_v16.json",
+    "ptp-remap": PATCH_FILE.parent / "exposure_ptp_remap_1666_to_2000_v16.json",
+    "ptp-code23": PATCH_FILE.parent / "exposure_ptp_code23_v16.json",
+}
 
 
 def sha256(data: bytes) -> str:
@@ -62,7 +68,7 @@ def make_candidate(stock: bytes, patch_file: Path = PATCH_FILE) -> tuple[bytes, 
     if actual != changed or after[0].payload != bytes(main):
         raise AssertionError("Unexpected main payload differences")
     if sha256(candidate) != journal["expected_output_sha256"]:
-        raise AssertionError("Candidate hash differs from the physical-test image")
+        raise AssertionError("Candidate hash differs from the pinned variant hash")
     report = {
         "input_sha256": sha256(stock),
         "output_sha256": sha256(candidate),
@@ -82,12 +88,20 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--stock", type=Path, required=True, help="Nikon's official B700 V1.6 firmware.bin")
     parser.add_argument("--output", type=Path, required=True, help="Output firmware.bin outside this repository")
+    parser.add_argument("--variant", choices=VARIANTS, default="descriptor",
+                        help="Patch variant; only descriptor was installed on a camera")
+    parser.add_argument("--experimental", action="store_true",
+                        help="Required to build an unflashed variant")
     args = parser.parse_args()
+    if args.variant != "descriptor" and not args.experimental:
+        parser.error("Unflashed variants require --experimental")
     stock_path = args.stock.resolve(strict=True)
     output = args.output.resolve()
     if stock_path == output or output.exists():
         parser.error("Output must be a new path, distinct from the official input")
-    candidate, report = make_candidate(stock_path.read_bytes())
+    candidate, report = make_candidate(stock_path.read_bytes(), VARIANTS[args.variant])
+    report["variant"] = args.variant
+    report["prior_physical_test_on_one_camera"] = args.variant == "descriptor"
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_bytes(candidate)
     if sha256(output.read_bytes()) != report["output_sha256"]:

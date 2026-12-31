@@ -1,0 +1,12 @@
+{
+  "target": "COOLPIX B700 official V1.6 firmware.bin",
+  "purpose": "UNFLASHED: change the English Setup label Firmware version to Firmware POC v16",
+  "expected_output_sha256": "b9f136afface042445c358232c63d4e4b28e22d5006d200ec86fe38d12d14918",
+  "patches": [
+    {
+      "offset": "0x6deb60",
+      "expected": "4600690072006d0077006100720065002000760065007200730069006f006e00",
+      "replacement": "4600690072006d007700610072006500200050004f0043002000760031003600"
+    }
+  ]
+}

@@ -28,4 +28,6 @@ La instalación en hardware está documentada como experimento de alto riesgo. *
 
 También se probó, **sin instalarlo**, un [paquete rotulado V1.7](docs/VERSION_PROBE.md). La pantalla de actualización mostró «Ver. 1.7», pero su contenido interno seguía siendo V1.6. Se retiró ese archivo de la SD y se restituyó la V1.6 oficial. La cámara permanece en V1.6 oficial.
 
+Hay además [tres candidatos construidos solo fuera de la cámara](docs/EXPERIMENTAL_PATCHES.md): un rótulo inglés del menú y dos pruebas de la ruta PTP de exposición. Los diarios de bytes y hashes están publicados; ninguno fue instalado ni demuestra todavía un cambio de exposición real.
+
 Hallazgos: [FINDINGS.md](docs/FINDINGS.md). Próximas pruebas: [NEXT.md](docs/NEXT.md). El proyecto no afirma prioridad ni afiliación con Nikon.

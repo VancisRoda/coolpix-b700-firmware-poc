@@ -1,0 +1,8 @@
+{
+  "target": "COOLPIX B700 official V1.6 firmware.bin",
+  "purpose": "UNFLASHED speculative test: map PTP +2000 input to unverified internal +23 code",
+  "expected_output_sha256": "5b6b11e4ba98979f12d0990a5b6fdf332438980a77d383950c422ae9ef036ce9",
+  "patches": [
+    {"offset": "0x4bd88", "expected": "1400a003", "replacement": "1700a003"}
+  ]
+}
