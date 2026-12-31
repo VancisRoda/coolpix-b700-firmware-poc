@@ -1,0 +1,121 @@
+{
+  "scope": "native Nikon resource getter with actual initialized RAM and a synthetic English language selection; no physical display/button test",
+  "runtime_data_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+  "resource_getter": "0x00678674",
+  "language_byte": "0xc1d4be48",
+  "language_index": 1,
+  "language_tables": "0xc0d6d838",
+  "language_table_count": 37,
+  "english_table": "0xc0d78c00",
+  "english_resource_count": 1976,
+  "stock_resources": {
+    "fn_button": {
+      "resource_id": "0x0320",
+      "pointer": "0xc0d7f738",
+      "text": "Fn button"
+    },
+    "auto_off": {
+      "resource_id": "0x020f",
+      "pointer": "0xc0d7de4a",
+      "text": "Auto off"
+    },
+    "auto_off_last_choice": {
+      "resource_id": "0x0256",
+      "pointer": "0xc0d7e4de",
+      "text": "30 min"
+    },
+    "firmware_version": {
+      "resource_id": "0x0217",
+      "pointer": "0xc0d7df28",
+      "text": "Firmware version"
+    },
+    "peaking": {
+      "resource_id": "0x0215",
+      "pointer": "0xc0d7df04",
+      "text": "Peaking"
+    },
+    "exposure_bracketing": {
+      "resource_id": "0x0042",
+      "pointer": "0xc0d7b1fc",
+      "text": "Exposure bracketing"
+    }
+  },
+  "native_fn_count_word": "0x00a75ae8",
+  "native_fn_table_pointer_word": "0x00a75b4c",
+  "native_fn_rows": [
+    {
+      "index": 0,
+      "address": "0xc1001b34",
+      "packed_row": "0x00010000",
+      "action_key": "0x068f",
+      "text_resource_id": "0x002e",
+      "english_text": "Image quality"
+    },
+    {
+      "index": 1,
+      "address": "0xc1001b40",
+      "packed_row": "0x00020001",
+      "action_key": "0x0690",
+      "text_resource_id": "0x0031",
+      "english_text": "Image size"
+    },
+    {
+      "index": 2,
+      "address": "0xc1001b4c",
+      "packed_row": "0x00030002",
+      "action_key": "0x01ae",
+      "text_resource_id": "0x004e",
+      "english_text": "Picture Control"
+    },
+    {
+      "index": 3,
+      "address": "0xc1001b58",
+      "packed_row": "0x00040003",
+      "action_key": "0x01af",
+      "text_resource_id": "0x0085",
+      "english_text": "White balance"
+    },
+    {
+      "index": 4,
+      "address": "0xc1001b64",
+      "packed_row": "0x00050004",
+      "action_key": "0x0424",
+      "text_resource_id": "0x0098",
+      "english_text": "Metering"
+    },
+    {
+      "index": 5,
+      "address": "0xc1001b70",
+      "packed_row": "0x00060005",
+      "action_key": "0x025f",
+      "text_resource_id": "0x009c",
+      "english_text": "Continuous"
+    },
+    {
+      "index": 6,
+      "address": "0xc1001b7c",
+      "packed_row": "0x00070006",
+      "action_key": "0x01ad",
+      "text_resource_id": "0x00aa",
+      "english_text": "ISO sensitivity"
+    },
+    {
+      "index": 7,
+      "address": "0xc1001b88",
+      "packed_row": "0x00010007",
+      "action_key": "0x01ab",
+      "text_resource_id": "0x00c7",
+      "english_text": "AF area mode"
+    },
+    {
+      "index": 8,
+      "address": "0xc1001b94",
+      "packed_row": "0x00020008",
+      "action_key": "0x02dd",
+      "text_resource_id": "0x0241",
+      "english_text": "Vibration reduction"
+    }
+  ],
+  "new_fn_assignment_implemented": false,
+  "physical_display_verified": false
+}

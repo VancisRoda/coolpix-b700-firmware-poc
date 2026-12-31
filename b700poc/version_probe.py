@@ -40,7 +40,7 @@ def make_probe(stock: bytes) -> tuple[bytes, dict]:
         header = record.header
         if header.count(OLD_VER) != 1:
             raise AssertionError(f"Unexpected version field in {record.name}")
-        if header.count(OLD_DVR) != (0 if record.name == "IPL" else 1):
+        if header.count(OLD_DVR) != (0 if record.name == "PTBL" else 1):
             raise AssertionError(f"Unexpected DVR field in {record.name}")
         replacement = header.replace(OLD_VER, NEW_VER).replace(OLD_DVR, NEW_DVR)
         if len(replacement) != len(header):

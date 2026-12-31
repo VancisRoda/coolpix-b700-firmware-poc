@@ -21,11 +21,13 @@ The official image decodes using a reversible 16-byte block permutation plus byt
 | Record | Payload bytes | Declared SUM |
 | --- | ---: | ---: |
 | main | 14,409,728 | 1,342,432,823 |
-| NPROG | 5,600,256 | 577,606,192 |
-| NDATA | 131,072 | 1,488,876 |
-| IPL | 4,096 | 4,171 |
-| SPF | 625,920 | 62,458,459 |
+| NDATA | 5,600,256 | 577,606,192 |
+| IPL | 131,072 | 1,488,876 |
+| PTBL | 4,096 | 4,171 |
+| A9262 | 625,920 | 62,458,459 |
 | VRM | 81,920 | 5,812,709 |
+
+The five named rows now follow the literal leading tokens in the headers; `main` is a local label for the unnamed first record. Earlier revisions incorrectly assigned the positional labels NPROG/NDATA/IPL/SPF to records1–4. This metadata correction changes neither the section boundaries nor any pinned firmware hash. Names alone do not establish the runtime role of a section.
 
 An ARM routine around execution address `0x001be88c` visibly sums section bytes and compares the value with a header field before processing the records. That observation supports the SUM check implemented here. It does **not** prove that no other authentication or runtime validation exists.
 

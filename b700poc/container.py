@@ -11,7 +11,9 @@ import re
 
 
 ORDER = (2, 0, 3, 1, 5, 7, 4, 6, 11, 10, 9, 8, 14, 12, 13, 15)
-RECORD_NAMES = ("main", "NPROG", "NDATA", "IPL", "SPF", "VRM")
+# The first header has no leading section token; "main" is our local label.
+# The other labels are the literal tokens in this B700's section headers.
+RECORD_NAMES = ("main", "NDATA", "IPL", "PTBL", "A9262", "VRM")
 HEADER_BYTES = 256
 
 
@@ -56,6 +58,9 @@ def records(plain: bytes) -> tuple[list[Record], bytes]:
         if len(header) != HEADER_BYTES:
             raise ValueError(f"Truncated header: {name}")
         first_line = header.split(b"\r\n", 1)[0]
+        prefix = b"LENGTH=" if name == "main" else name.encode("ascii") + b" LENGTH="
+        if not first_line.startswith(prefix):
+            raise ValueError(f"Unexpected record identity at {name}")
         match = re.search(rb"LENGTH=(\d+).* SUM=(\d+)", first_line)
         if match is None:
             raise ValueError(f"Invalid header: {name}")

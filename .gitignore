@@ -1,6 +1,7 @@
 # Nikon-owned binaries and local evidence must stay out of Git.
 *.bin
 *.payload
+*.expanded
 *.header
 *.exe
 *.dmg

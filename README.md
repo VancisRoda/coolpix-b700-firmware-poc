@@ -27,6 +27,8 @@ A [reproducible ARM emulation](analysis/ptp_emulate.py) now confirms the setter'
 
 A separate [menu-path emulation](analysis/exposure_menu_probe.py) tests a seven-span change that maps the first menu position to +23 and back while preserving the other positions, replaces four `+2.0` labels with the rounded text `+2.3`, and checks the immediate image-state addition. The corresponding `menu-code23` package was built and audited offline. It has not been installed or measured on a camera.
 
+Further [runtime-section research](docs/RUNTIME_SECTIONS.md) located and expanded Nikon's initialized RAM resources and a small RAM program. This exposed actual language/Fn tables and a separate ordinary-exposure widget. Earlier raw-label and shared inverse-mapping experiments require revised GUI interpretation; new combinations remain experimental and uninstalled.
+
 An [integrated emulation](analysis/exposure_integrated_probe.py) also changes the PTP setter and getter: a +2000 request would select compact code +23, and reading that code would return +2333. It verifies unchanged behavior for the other existing values in those ARM routines and copies the resulting image-state byte through two parameter-building slices. Two other routines copy a similarly placed field onward, but their connection to those builders is unproven. A [further overlay probe](analysis/exposure_display_probe.py) found that the first integrated candidate missed a +20 comparison in an on-screen value selector. The corrected `integrated-code23-v2` package is audited offline; its PTP request/readback mismatch is intentional for a control-path experiment, and physical exposure remains untested.
 
 ## Reproduce the exact file locally

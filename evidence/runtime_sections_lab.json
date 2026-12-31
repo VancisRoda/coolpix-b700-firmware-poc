@@ -1,0 +1,31 @@
+{
+  "main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "sections": {
+    "data": {
+      "section_name": ".ROM.data",
+      "descriptor_offset": "0x1238",
+      "file_offset": "0xc2b800",
+      "compressed_bytes": 1605581,
+      "compressed_sha256": "ae05b097504cc7bcc63a3cb0437ceaa7fc0f3e03fa0404187fcc387a5f32c014",
+      "source_flags": "0x2",
+      "linked_base": "0xc0ceb800",
+      "linked_flags": "0x2a",
+      "expanded_bytes": 4086852,
+      "expanded_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+      "declared_size_and_hash_verified": true
+    },
+    "prog": {
+      "section_name": ".ROM.prog",
+      "descriptor_offset": "0x125c",
+      "file_offset": "0xdb3800",
+      "compressed_bytes": 41060,
+      "compressed_sha256": "0c55a320f6032fdfe99e6ad6f2db8752d3d4381025029617e2c72cde817b817d",
+      "source_flags": "0x1",
+      "linked_base": "0xc10d1800",
+      "linked_flags": "0x21",
+      "expanded_bytes": 63232,
+      "expanded_sha256": "891bec45b482b28970c689ea0e4f64bc946724e731990f2f3c732e3a5f01a145",
+      "declared_size_and_hash_verified": true
+    }
+  }
+}

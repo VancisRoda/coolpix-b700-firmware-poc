@@ -1,0 +1,28 @@
+{
+  "scope": "unmodified initialized RAM sections: independent recompression and fixed-slot fit only",
+  "camera_accessed": false,
+  "firmware_built": false,
+  "max_candidates": 128,
+  "sections": {
+    "prog": {
+      "expanded_sha256": "891bec45b482b28970c689ea0e4f64bc946724e731990f2f3c732e3a5f01a145",
+      "source_compressed_bytes": 41060,
+      "new_compressed_bytes": 41034,
+      "available_slot_bytes": 43008,
+      "fits_source_declared_size": true,
+      "fits_before_next_section": true,
+      "uncompressed_roundtrip_identical": true,
+      "encoder_output_sha256": "0df7a2b0229a46778e883d494b84ed1d620dccfb7f2ba407a9cddb54c7f32d9f"
+    },
+    "data": {
+      "expanded_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+      "source_compressed_bytes": 1605581,
+      "new_compressed_bytes": 1564716,
+      "available_slot_bytes": 1605632,
+      "fits_source_declared_size": true,
+      "fits_before_next_section": true,
+      "uncompressed_roundtrip_identical": true,
+      "encoder_output_sha256": "005df93a554b446767dba1486a1659febcf5a1347800717e02b647ae758ade2e"
+    }
+  }
+}
