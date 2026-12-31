@@ -24,7 +24,7 @@ Three further [offline patch variants](docs/EXPERIMENTAL_PATCHES.md) target an E
 
 A [reproducible ARM emulation](analysis/ptp_emulate.py) now confirms the setter's enumerated values, identifies a separate 12-byte control-index table, and shows that the experimental +23 code has no matching getter conversion or distinct interface index. It is an incomplete candidate; there is still no verified exposure extension.
 
-A separate [menu-path emulation](analysis/exposure_menu_probe.py) now tests a three-span, in-memory change that maps the first menu position to +23 and back while preserving the other positions. It also checks the immediate image-state addition. This is an offline lead, not an installed or measured exposure change.
+A separate [menu-path emulation](analysis/exposure_menu_probe.py) now tests a seven-span, in-memory change that maps the first menu position to +23 and back while preserving the other positions, replaces four `+2.0` labels with the rounded text `+2.3`, and checks the immediate image-state addition. This is an offline lead, not an installed or measured exposure change.
 
 ## Reproduce the exact file locally
 

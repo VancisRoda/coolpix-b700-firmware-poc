@@ -1,7 +1,7 @@
 """Emulate an unflashed +23 exposure-menu lead in official B700 V1.6 ARM code.
 
-Reads only the caller's locally decoded official main.payload. Changes three
-bytes/spans in emulator memory; does not write a firmware file or access a camera.
+Reads only the caller's locally decoded official main.payload. Changes seven
+spans in emulator memory; does not write a firmware file or access a camera.
 
 Run: python analysis/exposure_menu_probe.py --main build/main.payload
 Requires: pip install unicorn
@@ -27,6 +27,11 @@ PATCHES = (
     (0x001749A4, "030050e2", "060050e3"),  # subs r0,r0,#3 -> cmp r0,#6
     # Preserve the original indices for every negative code.
     (0x001749B0, "280090e2", "250090e2"),  # adds r0,r0,#40 -> #37
+    # Four same-length UTF-16LE labels. The active P-mode copy is unverified.
+    (0x0079DEB8, "+2.0".encode("utf-16le").hex(), "+2.3".encode("utf-16le").hex()),
+    (0x007B0D1E, "+2.0".encode("utf-16le").hex(), "+2.3".encode("utf-16le").hex()),
+    (0x007B0DA0, "+2.0".encode("utf-16le").hex(), "+2.3".encode("utf-16le").hex()),
+    (0x007BCE40, "+2.0".encode("utf-16le").hex(), "+2.3".encode("utf-16le").hex()),
 )
 EXPECTED_CODES = (23, 17, 13, 10, 7, 3, 0, -3, -7, -10, -13, -17, -20)
 STATE_PTR_LITERAL = 0x001405D0
@@ -90,6 +95,7 @@ def main() -> None:
     result = {
         "scope": "in-memory ARM emulation only; no firmware file or physical test",
         "patched_addresses": [f"0x{address:08x}" for address, _, _ in PATCHES],
+        "label_replacement": "+2.0 -> +2.3 (four same-length copies; active copy unverified)",
         "index_to_code": list(codes),
         "code_to_index": list(indices),
         "stock_image_state_for_base_100_code_20": image_addition(original, 20),
