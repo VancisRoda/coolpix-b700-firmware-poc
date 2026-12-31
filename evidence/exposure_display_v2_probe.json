@@ -8,6 +8,11 @@
     "label_pointer": "0x007b0d1e"
   },
   "stock_and_v2_other_label_routes_equal": true,
+  "menu_index_zero_label_path": {
+    "path": "label",
+    "label_pointer": "0x007b0da0"
+  },
+  "stock_and_v2_menu_label_routes_equal": true,
   "menu_index_zero_code": 23,
   "display_index_for_code_23": 0,
   "physical_exposure_verified": false
