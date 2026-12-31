@@ -5,6 +5,7 @@
   "movie_pixels": [1280, 720],
   "movie_frame_rate": "30000/1001",
   "movie_duration_seconds": 7.007,
+  "movie_video_stream_mean_bit_rate_bps": 10155586,
   "comparison_method": "SIFT features, ratio test 0.7, RANSAC partial affine, frames at 1-4 seconds",
   "frames": [
     {"seconds": 1, "inliers": 604, "horizontal_fraction_of_still": 0.9754, "vertical_fraction_of_still": 0.7325},
