@@ -77,6 +77,8 @@ The exact official V1.6 image was rebuilt with only the version fields in all si
 
 Three mode-table entries select 3840 × 2160. ARM functions around `0x004f80dc` and `0x004f813c` select dimensions; `0x003fc200` builds recorder parameters; `0x00404a00` recognizes 3840 × 2160. Nearby values `138` and `82` participate in geometry validation but are **not established bitrates**. Words equal to 60,000,000, 100,000,000, and 120,000,000 lack a traced connection to the H.264 rate controller. The literal 75,000,000 was not found in the six decoded sections. No video-rate change was attempted on hardware.
 
+For the requested **1280 × 960 / 30 fps 4:3** experiment, a [hash-gated table scanner](../analysis/video_mode_scan.py) confirms four internal 1280 × 720 entries and one 1024 × 768 entry, but no 1280 × 960 entry. Nikon's [reference manual](https://download.nikonimglib.com/archive3/f2Bcf00K5wyt03AIe7t26d88ZM52/B700RM_%28En%2906.pdf#page=164) documents normal 720/30p as 1280 × 720 16:9 and HS 640 × 480 as the only listed 4:3 movie. A recorder-setup branch at `0x00404a00` recognizes 1280 × 720, not 1280 × 960. The internal 1024 × 768 entry has not been linked to a selectable movie mode. See [the video feasibility note](VIDEO_OPEN_GATE.md); no geometry patch has been built or flashed.
+
 The firmware includes strings for `memdump`, `getprop`, `setprop`, `DEBUG_USB_MODE`, `ESTEG.DBG`, and `nanddat.bin`. Their presence does not prove that a retail B700 exposes a usable debug shell or flash dump. Four speculative PTP property-descriptor probes (`0xD055`, `0xD003`, `0xD01D`, `0xD1D8`) returned property-not-supported `0x200A`. No original V1.0 flash dump or verified recovery path was obtained.
 
 ## Related work and limits of comparison

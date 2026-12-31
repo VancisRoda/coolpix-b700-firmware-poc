@@ -57,6 +57,8 @@ The live USB research used `comtypes` 1.5.0; `requirements-windows.txt` pins tha
 - [Risk and recovery limits](docs/RISKS.md)
 - [V1.7 package-label probe: menu observation only](docs/VERSION_PROBE.md)
 - [Unflashed menu and exposure-control variants](docs/EXPERIMENTAL_PATCHES.md)
+- [1280 × 960 / 30 fps video feasibility](docs/VIDEO_OPEN_GATE.md)
+- [Prioritized experiment ideas](docs/EXPERIMENT_IDEAS.md)
 - [Next experiments](docs/NEXT.md)
 - [Sanitized machine-readable evidence](evidence/observations.json)
 - [Exact diff audit](evidence/build_audit.json) and [PTP before/after readback](evidence/ptp_readback.json)
@@ -64,6 +66,9 @@ The live USB research used `comtypes` 1.5.0; `requirements-windows.txt` pins tha
 To measure your own clip without publishing it, install `ffprobe` and run `python -m b700poc.measure_video <your-video.mp4>`.
 
 For private static analysis, `python -m b700poc.inspect --firmware <your-firmware.bin>` lists record lengths and both exposure-table offsets. Add `--extract-main build/main.payload` to write the decoded ARM image locally. Never commit that extracted image. The optional [Ghidra guide and batch script](ghidra/README.md) use entry-point addresses from [Findings](docs/FINDINGS.md).
+
+The [video-mode scanner](analysis/video_mode_scan.py) reads four mode tables from that same official local image and prints their dimensions and two still-unidentified auxiliary fields. Its output does not claim that every internal mode can record.
+The [field-of-view comparison script](analysis/compare_fov.py) measures how much of a local 4:3 still appears in movie frames; the [sanitized B700 baseline](evidence/open_gate_baseline.json) publishes measurements without publishing the user's images.
 
 The container transform was documented for the COOLPIX P610 by the [P610 NativeDNG research project](https://github.com/bradleyjnorman-glitch/nikon-coolpix-p610-firmware-tools). That project reports a modified P610 firmware tested on one camera. This repository uses an independently written transform implementation and B700-specific patch journal. It does not claim priority or Nikon affiliation.
 

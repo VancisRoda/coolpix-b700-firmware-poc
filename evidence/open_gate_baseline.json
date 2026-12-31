@@ -1,0 +1,17 @@
+{
+  "camera": "COOLPIX B700",
+  "firmware": "official V1.6",
+  "still_preview_pixels": [1600, 1201],
+  "movie_pixels": [1280, 720],
+  "movie_frame_rate": "30000/1001",
+  "movie_duration_seconds": 7.007,
+  "comparison_method": "SIFT features, ratio test 0.7, RANSAC partial affine, frames at 1-4 seconds",
+  "frames": [
+    {"seconds": 1, "inliers": 604, "horizontal_fraction_of_still": 0.9754, "vertical_fraction_of_still": 0.7325},
+    {"seconds": 2, "inliers": 606, "horizontal_fraction_of_still": 0.9747, "vertical_fraction_of_still": 0.7310},
+    {"seconds": 3, "inliers": 551, "horizontal_fraction_of_still": 0.9766, "vertical_fraction_of_still": 0.7335},
+    {"seconds": 4, "inliers": 578, "horizontal_fraction_of_still": 0.9703, "vertical_fraction_of_still": 0.7279}
+  ],
+  "interpretation": "The stock 720p movie covers approximately 97% of the still's horizontal field and 73% of its vertical field in these captures. Approximate because of lens processing and small camera movement.",
+  "media_published": false
+}
