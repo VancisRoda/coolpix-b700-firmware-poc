@@ -15,7 +15,7 @@ import json
 from pathlib import Path
 
 from unicorn import Uc, UC_ARCH_ARM, UC_HOOK_CODE, UC_MODE_ARM
-from unicorn.arm_const import UC_ARM_REG_PC, UC_ARM_REG_R0, UC_ARM_REG_R1, UC_ARM_REG_R4
+from unicorn.arm_const import UC_ARM_REG_PC, UC_ARM_REG_R0, UC_ARM_REG_R1, UC_ARM_REG_R4, UC_ARM_REG_R5
 
 from ptp_emulate import MAIN_BASE, MAIN_SHA256, display_index, menu_index_to_code
 
@@ -38,6 +38,11 @@ STATE_PTR_LITERAL = 0x001405D0
 OUTPUT_PTR_LITERAL = 0x001405EC
 CAPTURE_BUILDER_SLICES = ((0x00155454, 0x00155468), (0x00193004, 0x00193018))
 CAPTURE_BLOCK = 0x20000000
+CAPTURE_FORWARDERS = (
+    (0x0043A4FC, 0x0043A50C, 0xCC),
+    (0x0043BF94, 0x0043BF9C, 0xD1),
+)
+CAPTURE_GLOBAL = 0xC1C97C74
 
 
 def u32(image: bytes, address: int) -> int:
@@ -90,6 +95,25 @@ def capture_param_copies(image: bytes, state_byte: int) -> list[int]:
     return results
 
 
+def capture_param_forwarders(image: bytes, field_byte: int) -> list[int]:
+    """Test independent struct copies; their link to the builders is unproved."""
+    results = []
+    for start, end, dest_offset in CAPTURE_FORWARDERS:
+        uc = Uc(UC_ARCH_ARM, UC_MODE_ARM)
+        uc.mem_map(MAIN_BASE, (len(image) + 0xFFF) & ~0xFFF)
+        uc.mem_write(MAIN_BASE, bytes(image))
+        uc.mem_map(0xC1C00000, 0x200000)
+        uc.mem_map(CAPTURE_BLOCK, 0x1000)
+        uc.mem_write(CAPTURE_BLOCK + 0x71, bytes([field_byte & 0xFF]))
+        uc.reg_write(UC_ARM_REG_R4, CAPTURE_BLOCK)
+        uc.reg_write(UC_ARM_REG_R5, CAPTURE_GLOBAL)
+        uc.emu_start(start, end, count=10)
+        if uc.reg_read(UC_ARM_REG_PC) != end:
+            raise RuntimeError(f"Forwarder at {start:#x} did not reach {end:#x}")
+        results.append(uc.mem_read(CAPTURE_GLOBAL + dest_offset, 1)[0])
+    return results
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--main", type=Path, required=True)
@@ -125,6 +149,7 @@ def main() -> None:
         "parameter_builder_copies_for_proposed_state": capture_param_copies(
             original, image_addition(original, 23)
         ),
+        "independent_struct_forwarders_for_field_123": capture_param_forwarders(original, 123),
         "physical_exposure_verified": False,
     }
     print(json.dumps(result, indent=2))

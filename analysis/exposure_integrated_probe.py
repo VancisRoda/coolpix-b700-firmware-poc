@@ -16,7 +16,8 @@ import json
 from pathlib import Path
 
 from exposure_menu_probe import (
-    EXPECTED_CODES, PATCHES as MENU_PATCHES, capture_param_copies, image_addition,
+    EXPECTED_CODES, PATCHES as MENU_PATCHES, capture_param_copies,
+    capture_param_forwarders, image_addition,
 )
 from ptp_emulate import MAIN_BASE, MAIN_SHA256, display_index, getter, menu_index_to_code, setter
 
@@ -60,6 +61,7 @@ def main() -> None:
         assert getter(patched, code) == getter(original, code)
     assert image_addition(patched, 23) == 123
     assert capture_param_copies(patched, 123) == [123, 123]
+    assert capture_param_forwarders(patched, 123) == [123, 123]
 
     print(json.dumps({
         "scope": "in-memory ARM emulation only; no physical exposure verification",
@@ -71,6 +73,7 @@ def main() -> None:
         "ptp_get_compact_23": getter(patched, 23),
         "image_state_for_base_100_code_23": image_addition(patched, 23),
         "parameter_builder_copies_for_state_123": capture_param_copies(patched, 123),
+        "independent_struct_forwarders_for_field_123": capture_param_forwarders(patched, 123),
         "active_p_mode_and_physical_exposure_verified": False,
     }, indent=2))
 
