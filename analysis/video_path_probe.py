@@ -14,13 +14,14 @@ import struct
 from pathlib import Path
 
 from unicorn import Uc, UC_ARCH_ARM, UC_MODE_ARM
-from unicorn.arm_const import UC_ARM_REG_LR, UC_ARM_REG_PC, UC_ARM_REG_R0, UC_ARM_REG_SP
+from unicorn.arm_const import UC_ARM_REG_LR, UC_ARM_REG_PC, UC_ARM_REG_R0, UC_ARM_REG_R1, UC_ARM_REG_SP
 
 from video_mode_scan import MAIN_BASE, MAIN_SHA256, scan
 
 
 CLASS_FUNCTION = 0x003FBF6C
 HEIGHT_SCALE_CALLBACK = 0x000CE0C8
+GEOMETRY_OVERRIDE_FLAG_FUNCTION = 0x004F84F0
 RETURN_SENTINEL = 0x20000000
 STACK = RETURN_SENTINEL + 0xF000
 MENU_FIRST = 0x007577D0
@@ -63,6 +64,28 @@ def height_scale_flags(image: bytes) -> dict[int, int]:
     return results
 
 
+def geometry_override_flags(image: bytes) -> dict[int, list[int]]:
+    """Read descriptor positions used before a runtime width/height override."""
+    uc = Uc(UC_ARCH_ARM, UC_MODE_ARM)
+    uc.mem_map(MAIN_BASE, (len(image) + 0xFFF) & ~0xFFF)
+    uc.mem_write(MAIN_BASE, image)
+    uc.mem_map(RETURN_SENTINEL, 0x10000)
+    results = {}
+    for mode_id in range(34):
+        values = []
+        for descriptor_position in (0, 3):
+            uc.reg_write(UC_ARM_REG_R0, mode_id)
+            uc.reg_write(UC_ARM_REG_R1, descriptor_position)
+            uc.reg_write(UC_ARM_REG_LR, RETURN_SENTINEL)
+            uc.reg_write(UC_ARM_REG_SP, STACK)
+            uc.emu_start(GEOMETRY_OVERRIDE_FLAG_FUNCTION, RETURN_SENTINEL, count=100)
+            if uc.reg_read(UC_ARM_REG_PC) != RETURN_SENTINEL:
+                raise RuntimeError(f"Geometry flag for mode {mode_id} did not return")
+            values.append(uc.reg_read(UC_ARM_REG_R0))
+        results[mode_id] = values
+    return results
+
+
 def utf16z(image: bytes, address: int) -> str:
     start = address - MAIN_BASE
     if not 0 <= start < len(image):
@@ -95,11 +118,13 @@ def main() -> None:
     modes = scan(image)
     classes = mode_classes(image)
     height_flags = height_scale_flags(image)
+    geometry_flags = geometry_override_flags(image)
     selected = [
         {"mode_id": mode_id, "width": modes[mode_id]["width"],
          "height": modes[mode_id]["height"], "recorder_class": classes[mode_id],
          "capture_category": modes[mode_id]["config_category"],
-         "height_scale_callback_flag": height_flags[mode_id]}
+         "height_scale_callback_flag": height_flags[mode_id],
+         "geometry_override_descriptor_flags_0_and_3": geometry_flags[mode_id]}
         for mode_id in INTERESTING_MODES
     ]
     print(json.dumps({

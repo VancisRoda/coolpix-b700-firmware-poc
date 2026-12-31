@@ -7,7 +7,11 @@
       "height": 768,
       "recorder_class": 0,
       "capture_category": 0,
-      "height_scale_callback_flag": 0
+      "height_scale_callback_flag": 0,
+      "geometry_override_descriptor_flags_0_and_3": [
+        0,
+        1
+      ]
     },
     {
       "mode_id": 13,
@@ -15,7 +19,11 @@
       "height": 720,
       "recorder_class": 0,
       "capture_category": 2,
-      "height_scale_callback_flag": 0
+      "height_scale_callback_flag": 0,
+      "geometry_override_descriptor_flags_0_and_3": [
+        0,
+        0
+      ]
     },
     {
       "mode_id": 14,
@@ -23,7 +31,11 @@
       "height": 720,
       "recorder_class": 0,
       "capture_category": 2,
-      "height_scale_callback_flag": 0
+      "height_scale_callback_flag": 0,
+      "geometry_override_descriptor_flags_0_and_3": [
+        0,
+        0
+      ]
     },
     {
       "mode_id": 23,
@@ -31,7 +43,11 @@
       "height": 720,
       "recorder_class": 4,
       "capture_category": 2,
-      "height_scale_callback_flag": 0
+      "height_scale_callback_flag": 0,
+      "geometry_override_descriptor_flags_0_and_3": [
+        0,
+        0
+      ]
     },
     {
       "mode_id": 24,
@@ -39,7 +55,11 @@
       "height": 720,
       "recorder_class": 4,
       "capture_category": 2,
-      "height_scale_callback_flag": 0
+      "height_scale_callback_flag": 0,
+      "geometry_override_descriptor_flags_0_and_3": [
+        0,
+        0
+      ]
     },
     {
       "mode_id": 29,
@@ -47,7 +67,11 @@
       "height": 2160,
       "recorder_class": 6,
       "capture_category": 9,
-      "height_scale_callback_flag": 0
+      "height_scale_callback_flag": 0,
+      "geometry_override_descriptor_flags_0_and_3": [
+        0,
+        0
+      ]
     },
     {
       "mode_id": 30,
@@ -55,7 +79,11 @@
       "height": 2160,
       "recorder_class": 6,
       "capture_category": 9,
-      "height_scale_callback_flag": 0
+      "height_scale_callback_flag": 0,
+      "geometry_override_descriptor_flags_0_and_3": [
+        0,
+        0
+      ]
     },
     {
       "mode_id": 31,
@@ -63,7 +91,11 @@
       "height": 2160,
       "recorder_class": 6,
       "capture_category": 9,
-      "height_scale_callback_flag": 0
+      "height_scale_callback_flag": 0,
+      "geometry_override_descriptor_flags_0_and_3": [
+        0,
+        0
+      ]
     }
   ],
   "movie_option_menu_entries": [
