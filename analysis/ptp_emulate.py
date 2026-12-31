@@ -15,7 +15,7 @@ import json
 from pathlib import Path
 
 from unicorn import Uc, UC_ARCH_ARM, UC_HOOK_CODE, UC_MODE_ARM
-from unicorn.arm_const import UC_ARM_REG_PC, UC_ARM_REG_R2, UC_ARM_REG_R4
+from unicorn.arm_const import UC_ARM_REG_LR, UC_ARM_REG_PC, UC_ARM_REG_R0, UC_ARM_REG_R2, UC_ARM_REG_R4
 from unicorn.arm_const import UC_ARM_REG_R6, UC_ARM_REG_R7, UC_ARM_REG_SP
 
 
@@ -92,6 +92,27 @@ def getter(image: bytes, code: int) -> dict[str, int | str | None]:
             "ptp_value": None if raw == b"\xa5\xa5\xa5\xa5" else int.from_bytes(raw, "little", signed=True)}
 
 
+def display_index(image: bytes, code: int) -> int:
+    uc = arm(image)
+    uc.mem_write(STATE_BYTE, bytes([code & 0xFF]))
+    end = WORK_BASE + 0x4000
+    uc.reg_write(UC_ARM_REG_LR, end)
+    uc.emu_start(0x00174960, end, count=1000)
+    if uc.reg_read(UC_ARM_REG_PC) != end:
+        raise RuntimeError(f"Index conversion stopped unexpectedly at {uc.reg_read(UC_ARM_REG_PC):#x}")
+    return uc.reg_read(UC_ARM_REG_R0)
+
+
+def menu_index_to_code(image: bytes, index: int) -> int:
+    uc = arm(image)
+    uc.reg_write(UC_ARM_REG_R0, index)
+    # Stop before the common helper stores the selected compact value.
+    uc.emu_start(0x001749FC, 0x00174A20, count=1000)
+    if uc.reg_read(UC_ARM_REG_PC) != 0x00174A20:
+        raise RuntimeError(f"Menu conversion stopped unexpectedly at {uc.reg_read(UC_ARM_REG_PC):#x}")
+    return signed_byte(uc.reg_read(UC_ARM_REG_R0) & 0xFF)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--main", required=True, type=Path, help="locally decoded official V1.6 main.payload")
@@ -114,6 +135,10 @@ def main() -> None:
     # The getter is unchanged in both experimental variants. This verifies
     # whether the proposed internal +23 code has a matching PTP conversion.
     results["getter"] = {str(code): getter(original, code) for code in (17, 20, 23, -20)}
+    results["display_index"] = {str(code): display_index(original, code)
+                                for code in (17, 20, 23, 0, -20)}
+    results["menu_index_to_code"] = {str(index): menu_index_to_code(original, index)
+                                     for index in range(13)}
     print(json.dumps(results, indent=2))
 
 

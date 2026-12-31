@@ -22,7 +22,7 @@ A separate [V1.7 label probe](docs/VERSION_PROBE.md) made the camera's update me
 
 Three further [offline patch variants](docs/EXPERIMENTAL_PATCHES.md) target an English menu label and the PTP exposure-value handler. They have pinned hashes and source-only journals, but **none was installed or functionally verified**. Building one requires `--variant <name> --experimental`; the default command below still builds only the camera-tested descriptor POC.
 
-A [reproducible ARM emulation](analysis/ptp_emulate.py) now confirms the setter's enumerated values and shows that the experimental +23 code has no matching getter conversion. It is an incomplete candidate; there is still no verified exposure extension.
+A [reproducible ARM emulation](analysis/ptp_emulate.py) now confirms the setter's enumerated values, identifies a separate 12-byte control-index table, and shows that the experimental +23 code has no matching getter conversion or distinct interface index. It is an incomplete candidate; there is still no verified exposure extension.
 
 ## Reproduce the exact file locally
 
