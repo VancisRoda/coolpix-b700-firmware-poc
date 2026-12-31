@@ -24,6 +24,8 @@ Three further [offline patch variants](docs/EXPERIMENTAL_PATCHES.md) target an E
 
 A [reproducible ARM emulation](analysis/ptp_emulate.py) now confirms the setter's enumerated values, identifies a separate 12-byte control-index table, and shows that the experimental +23 code has no matching getter conversion or distinct interface index. It is an incomplete candidate; there is still no verified exposure extension.
 
+A separate [menu-path emulation](analysis/exposure_menu_probe.py) now tests a three-span, in-memory change that maps the first menu position to +23 and back while preserving the other positions. It also checks the immediate image-state addition. This is an offline lead, not an installed or measured exposure change.
+
 ## Reproduce the exact file locally
 
 This repository contains **no Nikon firmware or camera media**. Download the official B700 V1.6 package from [Nikon's Download Center](https://downloadcenter.nikonimglib.com/en/download/fw/440.html), accept Nikon's terms yourself, and extract `B700Update/firmware/firmware.bin`. Nikon labels that firmware **“Reproduction: Not permitted”**; do not redistribute your input or patched output.
