@@ -22,6 +22,7 @@ VARIANTS = {
     "ptp-remap": PATCH_FILE.parent / "exposure_ptp_remap_1666_to_2000_v16.json",
     "ptp-code23": PATCH_FILE.parent / "exposure_ptp_code23_v16.json",
     "menu-code23": PATCH_FILE.parent / "exposure_menu_code23_v16.json",
+    "integrated-code23": PATCH_FILE.parent / "exposure_integrated_code23_v16.json",
 }
 
 

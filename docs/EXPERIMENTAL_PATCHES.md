@@ -1,6 +1,6 @@
 # Offline variants awaiting functional tests
 
-These four variants are **built and audited offline, but none was installed**. Their output hashes verify reproduction of a candidate file, not its behavior or safety on a camera. The B700 used in this study is currently back on official V1.6.
+These five variants are **built and audited offline, but none was installed**. Their output hashes verify reproduction of a candidate file, not its behavior or safety on a camera. The B700 used in this study is currently back on official V1.6.
 
 | Variant | Decoded main-payload change | Pinned output SHA-256 | Intended observation |
 | --- | --- | --- | --- |
@@ -8,8 +8,9 @@ These four variants are **built and audited offline, but none was installed**. T
 | `ptp-remap` | `0x4bd7c`: ARM `moveq r0,#0x11` → `moveq r0,#0x14` | `8554dde7b9f1d7a64b7cfe1fcbeb3a986cdc2c3eb553970548dfd0ad107063f9` | ARM emulation confirms that PTP +1666 writes the already supported internal +20 code. A later getter would report +2000. Physical effect is unknown. |
 | `ptp-code23` | `0x4bd88`: ARM `moveq r0,#0x14` → `moveq r0,#0x17` | `5b6b11e4ba98979f12d0990a5b6fdf332438980a77d383950c422ae9ef036ce9` | ARM emulation confirms that PTP +2000 writes +23, but the unchanged getter takes its default-zero branch and an interface index conversion maps +23 to the zero-position index. This is an incomplete candidate, not a demonstrated +2⅓ EV setting. |
 | `menu-code23` | Seven spans: first menu code +20 → +23, two inverse-mapping instructions, four same-length `+2.0` → `+2.3` labels | `64852f1200fe4fa18fac3d22195409a7518f9f683d2201d639f4f35192d8cb61` | All 13 menu indices round-trip in ARM emulation; the immediate image-state routine adds +23. The active P-mode label, later clamps, physical exposure and PTP readback remain unverified. |
+| `integrated-code23` | The seven menu spans plus PTP +2000 → compact +23 and three getter instructions to report +2333 for code +23 | `e41d675708800d8940e93d0555b7558b9b3f5e823756f5fd9a85676386ae7dfe` | ARM emulation verifies the menu round trip, the +2000 write remap and +2333 readback; it preserves other enumerated PTP values. Requesting +2333 still fails in the emulated setter. Physical exposure is untested. |
 
-All four start from [the exact official V1.6 image](https://downloadcenter.nikonimglib.com/en/download/fw/440.html), keep its size, validate the six section sums, and leave the other five records unchanged. The two PTP variants change one instruction byte each. `menu-label` changes seven actual main-payload bytes; `menu-code23` changes eight. Their patch journals are in [`patches/`](../patches/); the [sanitized menu-code23 build audit](../evidence/menu_code23_audit.json) contains hashes and changed offsets only.
+All five start from [the exact official V1.6 image](https://downloadcenter.nikonimglib.com/en/download/fw/440.html), keep its size, validate the six section sums, and leave the other five records unchanged. The two PTP variants change one instruction byte each. `menu-label` changes seven actual main-payload bytes; `menu-code23` changes eight; `integrated-code23` changes fifteen. Their patch journals are in [`patches/`](../patches/); the sanitized [menu audit](../evidence/menu_code23_audit.json) and [integrated audit](../evidence/integrated_code23_audit.json) contain hashes and changed offsets only.
 
 To build one locally after obtaining Nikon's file:
 
@@ -17,6 +18,6 @@ To build one locally after obtaining Nikon's file:
 python -m b700poc.build --stock "C:\path\to\B700Update\firmware\firmware.bin" --variant ptp-remap --experimental --output "build\ptp-remap.bin"
 ```
 
-Substitute `menu-label`, `ptp-code23`, or `menu-code23` for another variant. The default `descriptor` variant remains the only one documented as physically installed. There is no demonstrated exposure extension or video-bitrate increase. A same-version official V1.6 reinstall worked on one booting camera, but that does not recover a failed boot.
+Substitute `menu-label`, `ptp-code23`, `menu-code23`, or `integrated-code23` for another variant. The default `descriptor` variant remains the only one documented as physically installed. There is no demonstrated exposure extension or video-bitrate increase. A same-version official V1.6 reinstall worked on one booting camera, but that does not recover a failed boot.
 
-To repeat the local instruction-level check, first extract `main.payload` from your own exact official V1.6 image with `b700poc.inspect` and install `unicorn`. Run `python analysis/ptp_emulate.py --main build/main.payload` for PTP behavior and `python analysis/exposure_menu_probe.py --main build/main.payload` for the menu candidate. Both require the official main-payload SHA-256 and read no camera or SD card.
+To repeat the local instruction-level check, first extract `main.payload` from your own exact official V1.6 image with `b700poc.inspect` and install `unicorn`. Run `python analysis/ptp_emulate.py --main build/main.payload` for the original PTP variants, `python analysis/exposure_menu_probe.py --main build/main.payload` for the menu candidate, and `python analysis/exposure_integrated_probe.py --main build/main.payload` for the integrated candidate. All require the official main-payload SHA-256 and read no camera or SD card.

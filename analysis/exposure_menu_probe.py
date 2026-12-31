@@ -47,7 +47,7 @@ def image_addition(image: bytes, code: int, base: int = 100) -> int:
     """Run the immediate image-state addition, not the full capture pipeline."""
     uc = Uc(UC_ARCH_ARM, UC_MODE_ARM)
     uc.mem_map(MAIN_BASE, (len(image) + 0xFFF) & ~0xFFF)
-    uc.mem_write(MAIN_BASE, image)
+    uc.mem_write(MAIN_BASE, bytes(image))
     uc.mem_map(0xC1C00000, 0x200000)
     state = u32(image, STATE_PTR_LITERAL)
     output = u32(image, OUTPUT_PTR_LITERAL)
