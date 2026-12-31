@@ -21,3 +21,11 @@ python -m b700poc.build --stock "C:\path\to\B700Update\firmware\firmware.bin" --
 Substitute `menu-label`, `ptp-code23`, `menu-code23`, or `integrated-code23` for another variant. The default `descriptor` variant remains the only one documented as physically installed. There is no demonstrated exposure extension or video-bitrate increase. A same-version official V1.6 reinstall worked on one booting camera, but that does not recover a failed boot.
 
 To repeat the local instruction-level check, first extract `main.payload` from your own exact official V1.6 image with `b700poc.inspect` and install `unicorn`. Run `python analysis/ptp_emulate.py --main build/main.payload` for the original PTP variants, `python analysis/exposure_menu_probe.py --main build/main.payload` for the menu candidate, and `python analysis/exposure_integrated_probe.py --main build/main.payload` for the integrated candidate. All require the official main-payload SHA-256 and read no camera or SD card.
+
+For a later physical `ptp-remap` test on Windows, [`probe_ptp_remap_windows.py`](../b700poc/probe_ptp_remap_windows.py) reads the connected B700's V1.6 exposure property by default:
+
+```powershell
+python -m b700poc.probe_ptp_remap_windows
+```
+
+With the camera in P and compensation at zero, `--run` temporarily sends the advertised +1666 value, reads the result, and restores zero. Stock firmware should report +1666; the one-byte `ptp-remap` candidate is expected to report +2000 if its setter runs as emulated. The script writes a local restoration journal before the PTP setting change and a later `--run` restores a pending value before testing again. This check would establish a control-path change, while matched stills would be needed to establish its physical exposure effect. It has **not** been run with `--run` on this camera.
