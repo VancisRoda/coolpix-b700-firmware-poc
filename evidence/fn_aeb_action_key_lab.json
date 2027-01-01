@@ -1,0 +1,412 @@
+{
+  "scope": "authoritative distinction between Fn graphic resource and shortcut dispatch",
+  "main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "runtime_data_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+  "fn_row_table": "0xc1001b34",
+  "fn_row_stride": 12,
+  "middle_word_role": "bitmap resource ID, not an action or SDK property ID",
+  "stock_rows": [
+    {
+      "assignment_index": 0,
+      "text": "Image quality",
+      "middle_word_role": "bitmap resource ID",
+      "bitmap": {
+        "bitmap_id": "0x68f",
+        "native_handle": "0x801080",
+        "descriptor": "0x8506d4",
+        "packed_data": "0x9dd318",
+        "width": 72,
+        "height": 36,
+        "pixel_depth": 8,
+        "format_word_low_half": 10,
+        "packed_bytes": 413,
+        "decoded_pixel_count": 2592,
+        "palette_indices": [
+          1,
+          2
+        ],
+        "packed_sha256": "4fff1c917b80903bd19f590213400947b547c543b1a6ca7ffc6e059d8fbbab64",
+        "decoded_pixel_sha256": "cfaabb49d29e61fa9dc76e269d7cd4e83e063b08a92c1ed55ae01bb2c84d85c2"
+      },
+      "native_handoff": {
+        "bitmap_id": "0x68f",
+        "kind": 1,
+        "native_render_path": [
+          "0x0027cf40",
+          "0x0027cf74",
+          "0x00678610",
+          "0x0027a74c",
+          "0x00677c10",
+          "0x0027cf88"
+        ],
+        "virtual_bitmap_handle_argument_r2": "0x801080",
+        "draw_method_executed": false,
+        "draw_method_target_is_explicit_synthetic_input": true
+      }
+    },
+    {
+      "assignment_index": 1,
+      "text": "Image size",
+      "middle_word_role": "bitmap resource ID",
+      "bitmap": {
+        "bitmap_id": "0x690",
+        "native_handle": "0x801084",
+        "descriptor": "0x8506ec",
+        "packed_data": "0x9dd4b5",
+        "width": 72,
+        "height": 36,
+        "pixel_depth": 8,
+        "format_word_low_half": 10,
+        "packed_bytes": 570,
+        "decoded_pixel_count": 2592,
+        "palette_indices": [
+          1,
+          2
+        ],
+        "packed_sha256": "f7f86ece5e9a7120902841447660110c7b7003f9464901190e6749c722bd59ac",
+        "decoded_pixel_sha256": "12c3a86cf2cbe8b9da81bae9b903a500862211b4d1a9859e80b0b9b22c60d00a"
+      },
+      "native_handoff": {
+        "bitmap_id": "0x690",
+        "kind": 1,
+        "native_render_path": [
+          "0x0027cf40",
+          "0x0027cf74",
+          "0x00678610",
+          "0x0027a74c",
+          "0x00677c10",
+          "0x0027cf88"
+        ],
+        "virtual_bitmap_handle_argument_r2": "0x801084",
+        "draw_method_executed": false,
+        "draw_method_target_is_explicit_synthetic_input": true
+      }
+    },
+    {
+      "assignment_index": 2,
+      "text": "Picture Control",
+      "middle_word_role": "bitmap resource ID",
+      "bitmap": {
+        "bitmap_id": "0x1ae",
+        "native_handle": "0x7ffcfc",
+        "descriptor": "0x85222c",
+        "packed_data": "0x8cfc15",
+        "width": 72,
+        "height": 36,
+        "pixel_depth": 8,
+        "format_word_low_half": 1,
+        "packed_bytes": 545,
+        "decoded_pixel_count": 2592,
+        "palette_indices": [
+          1,
+          2
+        ],
+        "packed_sha256": "dc268a1eca16cf366945561032aac72e57bfd27df69cb7b654a6bdc3da9669e1",
+        "decoded_pixel_sha256": "9ee25735236d1231dac6b4fd93eef3417ab185cef61093bd822fc4b2ac92a9c1"
+      },
+      "native_handoff": {
+        "bitmap_id": "0x1ae",
+        "kind": 1,
+        "native_render_path": [
+          "0x0027cf40",
+          "0x0027cf74",
+          "0x00678610",
+          "0x0027a74c",
+          "0x00677c10",
+          "0x0027cf88"
+        ],
+        "virtual_bitmap_handle_argument_r2": "0x7ffcfc",
+        "draw_method_executed": false,
+        "draw_method_target_is_explicit_synthetic_input": true
+      }
+    },
+    {
+      "assignment_index": 3,
+      "text": "White balance",
+      "middle_word_role": "bitmap resource ID",
+      "bitmap": {
+        "bitmap_id": "0x1af",
+        "native_handle": "0x7ffd00",
+        "descriptor": "0x852240",
+        "packed_data": "0x8cfe36",
+        "width": 72,
+        "height": 36,
+        "pixel_depth": 8,
+        "format_word_low_half": 1,
+        "packed_bytes": 738,
+        "decoded_pixel_count": 2592,
+        "palette_indices": [
+          1,
+          2
+        ],
+        "packed_sha256": "e49c2b40a0d64fca7c2bac5f533a37c9f30ccaca6296a66e7c330e0d32df6712",
+        "decoded_pixel_sha256": "cdf6f0b035f60a42d8987abb5776ec83b655a6a82f00595de5c09ff09c1ecf06"
+      },
+      "native_handoff": {
+        "bitmap_id": "0x1af",
+        "kind": 1,
+        "native_render_path": [
+          "0x0027cf40",
+          "0x0027cf74",
+          "0x00678610",
+          "0x0027a74c",
+          "0x00677c10",
+          "0x0027cf88"
+        ],
+        "virtual_bitmap_handle_argument_r2": "0x7ffd00",
+        "draw_method_executed": false,
+        "draw_method_target_is_explicit_synthetic_input": true
+      }
+    },
+    {
+      "assignment_index": 4,
+      "text": "Metering",
+      "middle_word_role": "bitmap resource ID",
+      "bitmap": {
+        "bitmap_id": "0x424",
+        "native_handle": "0x8006d4",
+        "descriptor": "0x84ccfc",
+        "packed_data": "0x94c86d",
+        "width": 72,
+        "height": 36,
+        "pixel_depth": 8,
+        "format_word_low_half": 10,
+        "packed_bytes": 654,
+        "decoded_pixel_count": 2592,
+        "palette_indices": [
+          1,
+          2
+        ],
+        "packed_sha256": "a4427771dda6b38db3af32b0defd56c02a82f8a646c702086cf614febb1109d8",
+        "decoded_pixel_sha256": "9976250a8fd3b8169df885019bfe3747cdb1b7742908031c504f85dcc3665ca0"
+      },
+      "native_handoff": {
+        "bitmap_id": "0x424",
+        "kind": 1,
+        "native_render_path": [
+          "0x0027cf40",
+          "0x0027cf74",
+          "0x00678610",
+          "0x0027a74c",
+          "0x00677c10",
+          "0x0027cf88"
+        ],
+        "virtual_bitmap_handle_argument_r2": "0x8006d4",
+        "draw_method_executed": false,
+        "draw_method_target_is_explicit_synthetic_input": true
+      }
+    },
+    {
+      "assignment_index": 5,
+      "text": "Continuous",
+      "middle_word_role": "bitmap resource ID",
+      "bitmap": {
+        "bitmap_id": "0x25f",
+        "native_handle": "0x7fffc0",
+        "descriptor": "0x84a29c",
+        "packed_data": "0x8f2b1f",
+        "width": 72,
+        "height": 36,
+        "pixel_depth": 8,
+        "format_word_low_half": 10,
+        "packed_bytes": 562,
+        "decoded_pixel_count": 2592,
+        "palette_indices": [
+          1,
+          2
+        ],
+        "packed_sha256": "0a0d18aad3ad1edac060b5c07aca7893eeb82ab2827bfbc629c24f7670f434e0",
+        "decoded_pixel_sha256": "f3f6c676dbe98f54c432adf604b3f55ca6bb23d22f40070e9f32aba340725eb2"
+      },
+      "native_handoff": {
+        "bitmap_id": "0x25f",
+        "kind": 1,
+        "native_render_path": [
+          "0x0027cf40",
+          "0x0027cf74",
+          "0x00678610",
+          "0x0027a74c",
+          "0x00677c10",
+          "0x0027cf88"
+        ],
+        "virtual_bitmap_handle_argument_r2": "0x7fffc0",
+        "draw_method_executed": false,
+        "draw_method_target_is_explicit_synthetic_input": true
+      }
+    },
+    {
+      "assignment_index": 6,
+      "text": "ISO sensitivity",
+      "middle_word_role": "bitmap resource ID",
+      "bitmap": {
+        "bitmap_id": "0x1ad",
+        "native_handle": "0x7ffcf8",
+        "descriptor": "0x852218",
+        "packed_data": "0x8cf962",
+        "width": 72,
+        "height": 36,
+        "pixel_depth": 8,
+        "format_word_low_half": 1,
+        "packed_bytes": 691,
+        "decoded_pixel_count": 2592,
+        "palette_indices": [
+          1,
+          2
+        ],
+        "packed_sha256": "65e7694414a51a744e6a4674cc8f91a7aff2364d546f405607ff1008458feb5a",
+        "decoded_pixel_sha256": "9ac62468f2223ba9df49f1325264f213a2e85b9b412c188d6ffd978171e74227"
+      },
+      "native_handoff": {
+        "bitmap_id": "0x1ad",
+        "kind": 1,
+        "native_render_path": [
+          "0x0027cf40",
+          "0x0027cf74",
+          "0x00678610",
+          "0x0027a74c",
+          "0x00677c10",
+          "0x0027cf88"
+        ],
+        "virtual_bitmap_handle_argument_r2": "0x7ffcf8",
+        "draw_method_executed": false,
+        "draw_method_target_is_explicit_synthetic_input": true
+      }
+    },
+    {
+      "assignment_index": 7,
+      "text": "AF area mode",
+      "middle_word_role": "bitmap resource ID",
+      "bitmap": {
+        "bitmap_id": "0x1ab",
+        "native_handle": "0x7ffcf0",
+        "descriptor": "0x8521f0",
+        "packed_data": "0x8cf54b",
+        "width": 72,
+        "height": 36,
+        "pixel_depth": 8,
+        "format_word_low_half": 1,
+        "packed_bytes": 532,
+        "decoded_pixel_count": 2592,
+        "palette_indices": [
+          1,
+          2
+        ],
+        "packed_sha256": "52766579f28b14a7b652fea9a19143ce6d45fdd1491bf85bd409923c6a7aa568",
+        "decoded_pixel_sha256": "f1915717d5bcb751fe63534d9ce6a3abad36c6f3433ef09139d4feabd5119dbf"
+      },
+      "native_handoff": {
+        "bitmap_id": "0x1ab",
+        "kind": 1,
+        "native_render_path": [
+          "0x0027cf40",
+          "0x0027cf74",
+          "0x00678610",
+          "0x0027a74c",
+          "0x00677c10",
+          "0x0027cf88"
+        ],
+        "virtual_bitmap_handle_argument_r2": "0x7ffcf0",
+        "draw_method_executed": false,
+        "draw_method_target_is_explicit_synthetic_input": true
+      }
+    },
+    {
+      "assignment_index": 8,
+      "text": "Vibration reduction",
+      "middle_word_role": "bitmap resource ID",
+      "bitmap": {
+        "bitmap_id": "0x2dd",
+        "native_handle": "0x8001b8",
+        "descriptor": "0x84ae6c",
+        "packed_data": "0x90911c",
+        "width": 72,
+        "height": 36,
+        "pixel_depth": 8,
+        "format_word_low_half": 10,
+        "packed_bytes": 990,
+        "decoded_pixel_count": 2592,
+        "palette_indices": [
+          1,
+          2
+        ],
+        "packed_sha256": "7fe9ae91a0cf04a3f7228805d1416ce1b35dd7b879eb4b63b2449901e6c9a01b",
+        "decoded_pixel_sha256": "5e53ef530d8be8ac851c7eaa7b7ea1efd2c849220a2b65af59128fe8fd287a12"
+      },
+      "native_handoff": {
+        "bitmap_id": "0x2dd",
+        "kind": 1,
+        "native_render_path": [
+          "0x0027cf40",
+          "0x0027cf74",
+          "0x00678610",
+          "0x0027a74c",
+          "0x00677c10",
+          "0x0027cf88"
+        ],
+        "virtual_bitmap_handle_argument_r2": "0x8001b8",
+        "draw_method_executed": false,
+        "draw_method_target_is_explicit_synthetic_input": true
+      }
+    }
+  ],
+  "verified_generic_fn_icon": {
+    "bitmap": {
+      "bitmap_id": "0x1ac",
+      "native_handle": "0x7ffcf4",
+      "descriptor": "0x852204",
+      "packed_data": "0x8cf75f",
+      "width": 72,
+      "height": 36,
+      "pixel_depth": 8,
+      "format_word_low_half": 1,
+      "packed_bytes": 515,
+      "decoded_pixel_count": 2592,
+      "palette_indices": [
+        1,
+        2
+      ],
+      "packed_sha256": "5e5f624e00464483aaf2e7f8edc7dcba4cbece2afc0579a734e29b7875f1a941",
+      "decoded_pixel_sha256": "4af519de0f9eab673ec033ecb1d4cc06578121a09a34ec0376923c31ba2235a7"
+    },
+    "native_handoff": {
+      "bitmap_id": "0x1ac",
+      "kind": 1,
+      "native_render_path": [
+        "0x0027cf40",
+        "0x0027cf74",
+        "0x00678610",
+        "0x0027a74c",
+        "0x00677c10",
+        "0x0027cf88"
+      ],
+      "virtual_bitmap_handle_argument_r2": "0x7ffcf4",
+      "draw_method_executed": false,
+      "draw_method_target_is_explicit_synthetic_input": true
+    },
+    "visual_interpretation": "generic Fn icon, verified by private decoding and visual inspection",
+    "requires_new_bitmap_asset": false,
+    "is_stock_aeb_assignment": false
+  },
+  "aeb_definition": {
+    "callback": "0x001def5c",
+    "lookup": "0x001efdb0",
+    "definition_id": "0x115",
+    "definition_pointer": "0x75cef8",
+    "row_callback": "0x1f3cf0",
+    "children_pointer": "0x757fb8",
+    "packed_child_count": "0x40604",
+    "title_resource": {
+      "resource_id": "0x00c2",
+      "pointer": "0xc0d7bd54",
+      "text": "Exposure bracketing"
+    },
+    "definition_is_a_fn_action_key": false
+  },
+  "dispatch": {
+    "source": "stored assignment index and frame mapping",
+    "new_frame22_sdk144_application": "verified separately by menu_fn_routing_lab.py",
+    "aeb_specific_fn_action_key_required": false
+  },
+  "physical_display_or_button_test": false,
+  "original_bitmap_pixels_distributed": false
+}

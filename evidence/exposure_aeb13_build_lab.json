@@ -1,0 +1,9 @@
+{
+  "variant": "aeb-13-lab",
+  "output_sha256": "8145b4327431bac8aadf0eb4dffc4f4d4156f534ef9877281eb04547018917e3",
+  "output_bytes": 20854528,
+  "changed_main_payload_bytes": 3,
+  "six_record_sums_valid": true,
+  "other_five_records_identical": true,
+  "installed_on_camera": false
+}

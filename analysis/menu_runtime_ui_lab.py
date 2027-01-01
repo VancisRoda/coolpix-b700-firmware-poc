@@ -15,9 +15,11 @@ import json
 import struct
 from pathlib import Path
 
-from unicorn.arm_const import UC_ARM_REG_LR, UC_ARM_REG_PC, UC_ARM_REG_R0
+from unicorn import Uc, UC_ARCH_ARM, UC_MODE_ARM
+from unicorn.arm_const import (UC_ARM_REG_LR, UC_ARM_REG_PC, UC_ARM_REG_R0,
+                               UC_ARM_REG_SP, UC_CPU_ARM_926)
 
-from ptp_emulate import WORK_BASE, arm
+from ptp_emulate import WORK_BASE, RAM_BASE, STACK
 from runtime_sections import MAIN_BASE, MAIN_SHA256, SECTIONS, extract_sections
 
 
@@ -34,7 +36,9 @@ FN_POINTER_WORD = 0x00A75B4C
 GET_STRING = 0x00678674
 RETURN = WORK_BASE + 0x4000
 FN_RESOURCE_IDS = (0x2E, 0x31, 0x4E, 0x85, 0x98, 0x9C, 0xAA, 0xC7, 0x241)
-FN_ACTION_KEYS = (0x68F, 0x690, 0x1AE, 0x1AF, 0x424, 0x25F, 0x1AD, 0x1AB, 0x2DD)
+FN_BITMAP_IDS = (0x68F, 0x690, 0x1AE, 0x1AF, 0x424, 0x25F, 0x1AD, 0x1AB, 0x2DD)
+# Compatibility for earlier private probes; these values are bitmap IDs.
+FN_ACTION_KEYS = FN_BITMAP_IDS
 RESOURCE_IDS = {"fn_button": 0x320, "auto_off": 0x20F, "auto_off_last_choice": 0x256,
                 "firmware_version": 0x217, "peaking": 0x215, "exposure_bracketing": 0x42}
 
@@ -44,7 +48,13 @@ def ui_arm(main_image: bytes, data: bytes, language: int = ENGLISH_INDEX):
         raise ValueError("Unexpected runtime.data length")
     if not 0 <= language < LANGUAGE_COUNT:
         raise ValueError("Language index outside the observed table")
-    uc = arm(main_image)
+    uc = Uc(UC_ARCH_ARM, UC_MODE_ARM)
+    uc.ctl_set_cpu_model(UC_CPU_ARM_926)  # Select before initializing memory.
+    uc.mem_map(MAIN_BASE, (len(main_image) + 0xFFF) & ~0xFFF)
+    uc.mem_write(MAIN_BASE, main_image)
+    uc.mem_map(RAM_BASE, 0x200000)
+    uc.mem_map(WORK_BASE, 0x10000)
+    uc.reg_write(UC_ARM_REG_SP, STACK)
     page = DATA_BASE & ~0xFFF
     size = (DATA_BASE - page + len(data) + 0xFFF) & ~0xFFF
     uc.mem_map(page, size)
@@ -84,12 +94,12 @@ def fn_assignments(main_image: bytes, data: bytes) -> list[dict]:
     result = []
     for index in range(count):
         address = pointer + 12 * index
-        packed, action, text_id = struct.unpack_from("<3I", data, address - DATA_BASE)
-        if packed & 0xFFFF != index or action != FN_ACTION_KEYS[index] or text_id != FN_RESOURCE_IDS[index]:
+        packed, bitmap, text_id = struct.unpack_from("<3I", data, address - DATA_BASE)
+        if packed & 0xFFFF != index or bitmap != FN_BITMAP_IDS[index] or text_id != FN_RESOURCE_IDS[index]:
             raise AssertionError("Fn row does not match the audited native table")
         text = resource_text(main_image, data, text_id)
         result.append({"index": index, "address": f"0x{address:08x}",
-                       "packed_row": f"0x{packed:08x}", "action_key": f"0x{action:04x}",
+                       "packed_row": f"0x{packed:08x}", "bitmap_resource_id": f"0x{bitmap:04x}",
                        "text_resource_id": f"0x{text_id:04x}", "english_text": text["text"]})
     return result
 
@@ -106,6 +116,7 @@ def main() -> None:
     sections, metadata = extract_sections(main_image)
     data = sections["data"]
     report = {"scope": "native Nikon resource getter with actual initialized RAM and a synthetic English language selection; no physical display/button test",
+              "emulated_cpu": "ARM926",
               "runtime_data_sha256": metadata["sections"]["data"]["expanded_sha256"],
               "resource_getter": "0x00678674", "language_byte": "0xc1d4be48",
               "language_index": ENGLISH_INDEX, "language_tables": "0xc0d6d838",

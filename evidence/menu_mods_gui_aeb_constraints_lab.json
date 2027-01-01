@@ -1,0 +1,3629 @@
+{
+  "scope": "complete original GUI AEB predicate, ordinary navigation and timer getter in synthetic native ARM926 fixtures",
+  "source_main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "emulated_cpu": "ARM926",
+  "predicate": "0x160898",
+  "ordinary_navigation": "0x1d7cf0",
+  "ordinary_menu_slot": 8,
+  "direct_native_consumers": [
+    "0x15f5b4",
+    "0x15f628",
+    "0x1d7d80"
+  ],
+  "aeb_getter_in_same_state_packing_path": "0x15f654 -> 0x140448",
+  "constraint_cases": [
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "multiple_exposure": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "timer": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "timer": 255
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "auxiliary_off": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "picture_control": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "scene_flag": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "multiple_exposure": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "timer": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "timer": 255
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "auxiliary_off": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "picture_control": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "scene_flag": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "multiple_exposure": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "timer": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "timer": 255
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "auxiliary_off": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "picture_control": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "scene_flag": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "multiple_exposure": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "timer": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "timer": 255
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "auxiliary_off": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "picture_control": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "scene_flag": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "multiple_exposure": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "timer": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "timer": 255
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "auxiliary_off": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "picture_control": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "scene_flag": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "multiple_exposure": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "timer": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "timer": 255
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "auxiliary_off": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "picture_control": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "scene_flag": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "multiple_exposure": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "timer": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "timer": 255
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "auxiliary_off": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "picture_control": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "scene_flag": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "multiple_exposure": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "timer": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "timer": 255
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "auxiliary_off": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "picture_control": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "scene_flag": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "multiple_exposure": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "timer": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "timer": 255
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "auxiliary_off": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "picture_control": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "scene_flag": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "multiple_exposure": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "timer": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "timer": 255
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "auxiliary_off": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "picture_control": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "scene_flag": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "multiple_exposure": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "timer": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "timer": 255
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "auxiliary_off": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "picture_control": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "scene_flag": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "multiple_exposure": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "timer": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "timer": 255
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "auxiliary_off": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "picture_control": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "scene_flag": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    }
+  ],
+  "ordinary_native_navigation_cases": [
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 8
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "multiple_exposure": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "timer": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "timer": 255
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "auxiliary_off": 0
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "picture_control": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 2,
+        "operating_status": 0,
+        "scene_flag": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 8
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "multiple_exposure": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "timer": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "timer": 255
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "auxiliary_off": 0
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "picture_control": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 2,
+        "operating_status": 1,
+        "scene_flag": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 8
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "multiple_exposure": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "timer": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "timer": 255
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "auxiliary_off": 0
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "picture_control": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 2,
+        "operating_status": 2,
+        "scene_flag": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 8
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "multiple_exposure": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "timer": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "timer": 255
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "auxiliary_off": 0
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "picture_control": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 4,
+        "operating_status": 0,
+        "scene_flag": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 8
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "multiple_exposure": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "timer": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "timer": 255
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "auxiliary_off": 0
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "picture_control": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 4,
+        "operating_status": 1,
+        "scene_flag": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 8
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "multiple_exposure": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "timer": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "timer": 255
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "auxiliary_off": 0
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "picture_control": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 4,
+        "operating_status": 2,
+        "scene_flag": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 8
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "multiple_exposure": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "timer": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "timer": 255
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "auxiliary_off": 0
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "picture_control": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 5,
+        "operating_status": 0,
+        "scene_flag": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 8
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "multiple_exposure": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "timer": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "timer": 255
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "auxiliary_off": 0
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "picture_control": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 5,
+        "operating_status": 1,
+        "scene_flag": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 8
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "multiple_exposure": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "timer": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "timer": 255
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "auxiliary_off": 0
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "picture_control": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 5,
+        "operating_status": 2,
+        "scene_flag": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 8
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "multiple_exposure": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "timer": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "timer": 255
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "auxiliary_off": 0
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "picture_control": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 6,
+        "operating_status": 0,
+        "scene_flag": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 8
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "multiple_exposure": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "timer": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "timer": 255
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "auxiliary_off": 0
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "picture_control": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 6,
+        "operating_status": 1,
+        "scene_flag": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "ordinary",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 8
+    },
+    {
+      "case": "multiple_exposure",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "multiple_exposure": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 1,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "timer": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "self_timer_nonzero",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "timer": 255
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "auxiliary_timer_active",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "auxiliary_off": 0
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "picture_control": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom1_monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "picture_control": 4,
+        "custom1": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "custom2_monochrome",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "picture_control": 5,
+        "custom2": 3
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    },
+    {
+      "case": "scene_flag_one",
+      "settings": {
+        "dial": 6,
+        "operating_status": 2,
+        "scene_flag": 1
+      },
+      "native_result": 9,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0,
+      "resulting_ordinary_menu_slot": 9
+    }
+  ],
+  "custom_picture_control_cases": [
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 0,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 0,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 0,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 0,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 1,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 1,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 1,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 1,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 2,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 2,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 2,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 2,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 3,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 3,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 3,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 0,
+        "custom1": 3,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 0,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 0,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 0,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 0,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 1,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 1,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 1,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 1,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 2,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 2,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 2,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 2,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 3,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 3,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 3,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 1,
+        "custom1": 3,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 0,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 0,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 0,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 0,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 1,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 1,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 1,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 1,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 2,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 2,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 2,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 2,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 3,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 3,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 3,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 2,
+        "custom1": 3,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 0,
+        "custom2": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 0,
+        "custom2": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 0,
+        "custom2": 2
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 0,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 1,
+        "custom2": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 1,
+        "custom2": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 1,
+        "custom2": 2
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 1,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 2,
+        "custom2": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 2,
+        "custom2": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 2,
+        "custom2": 2
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 2,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 3,
+        "custom2": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 3,
+        "custom2": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 3,
+        "custom2": 2
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 3,
+        "custom1": 3,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 0,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 0,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 0,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 0,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 1,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 1,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 1,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 1,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 2,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 2,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 2,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 2,
+        "custom2": 3
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 3,
+        "custom2": 0
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 3,
+        "custom2": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 3,
+        "custom2": 2
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 4,
+        "custom1": 3,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 0,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 0,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 0,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 0,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 1,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 1,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 1,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 1,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 2,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 2,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 2,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 2,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 3,
+        "custom2": 0
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 3,
+        "custom2": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 3,
+        "custom2": 2
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "picture_control": 5,
+        "custom1": 3,
+        "custom2": 3
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": true,
+      "native_multiple_exposure_mode": 0
+    }
+  ],
+  "native_timer_getter_cases": [
+    {
+      "settings": {
+        "dial": 2,
+        "timer": 0,
+        "short_timer": 0,
+        "auxiliary_off": 1
+      },
+      "native_result": 6,
+      "aeb_predicate_observed": false,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "dial": 2,
+        "timer": 0,
+        "short_timer": 0,
+        "auxiliary_off": 0
+      },
+      "native_result": 5,
+      "aeb_predicate_observed": false,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "dial": 2,
+        "timer": 1,
+        "short_timer": 0,
+        "auxiliary_off": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": false,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "dial": 2,
+        "timer": 1,
+        "short_timer": 1,
+        "auxiliary_off": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": false,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "dial": 4,
+        "timer": 0,
+        "short_timer": 0,
+        "auxiliary_off": 1
+      },
+      "native_result": 6,
+      "aeb_predicate_observed": false,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "dial": 4,
+        "timer": 0,
+        "short_timer": 0,
+        "auxiliary_off": 0
+      },
+      "native_result": 5,
+      "aeb_predicate_observed": false,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "dial": 4,
+        "timer": 1,
+        "short_timer": 0,
+        "auxiliary_off": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": false,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "dial": 4,
+        "timer": 1,
+        "short_timer": 1,
+        "auxiliary_off": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": false,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "dial": 5,
+        "timer": 0,
+        "short_timer": 0,
+        "auxiliary_off": 1
+      },
+      "native_result": 6,
+      "aeb_predicate_observed": false,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "dial": 5,
+        "timer": 0,
+        "short_timer": 0,
+        "auxiliary_off": 0
+      },
+      "native_result": 5,
+      "aeb_predicate_observed": false,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "dial": 5,
+        "timer": 1,
+        "short_timer": 0,
+        "auxiliary_off": 1
+      },
+      "native_result": 0,
+      "aeb_predicate_observed": false,
+      "native_multiple_exposure_mode": 0
+    },
+    {
+      "settings": {
+        "dial": 5,
+        "timer": 1,
+        "short_timer": 1,
+        "auxiliary_off": 1
+      },
+      "native_result": 1,
+      "aeb_predicate_observed": false,
+      "native_multiple_exposure_mode": 0
+    }
+  ],
+  "operating_status_independent": true,
+  "predicate_alone_rejects_manual_mode": false,
+  "explicit_program_mode_guard_still_required_for_fn": true,
+  "external_call_stubs_used": false,
+  "instruction_hooks_observe_only": true,
+  "complete_sdk_apply_tail_verified_here": false,
+  "hardware_tested": false
+}

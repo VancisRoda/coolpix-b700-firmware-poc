@@ -1,0 +1,12 @@
+{
+  "target": "COOLPIX B700 official V1.6 firmware.bin",
+  "purpose": "UNFLASHED nominal video-rate experiment: traced 76000 kbit/s branch to 95000; camera clip required",
+  "expected_output_sha256": "7207391e3bbdbf68e7715081dd9743603e7087bbe6f9eceb4d501e7e4ecddc9b",
+  "patches": [
+    {
+      "offset": "0x8ab18",
+      "expected": "e0280100",
+      "replacement": "18730100"
+    }
+  ]
+}

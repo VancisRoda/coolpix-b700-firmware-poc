@@ -1,0 +1,3 @@
+# Optional local ARM instruction probes; no camera connection.
+unicorn==2.1.4
+capstone==5.0.7

@@ -1,0 +1,195 @@
+{
+  "target": "COOLPIX B700 official V1.6 expanded .data",
+  "domain": "runtime.data",
+  "linked_base": "0xc0ceb800",
+  "input_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+  "purpose": "UNFLASHED native longest Auto-off label30 to60 in all37 language slots; pair with timer-control patch",
+  "patches": [
+    {
+      "offset": "0x8642c",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x92cde",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0xa4026",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0xb775a",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0xcb91c",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0xdee08",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0xf1db0",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x10382c",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x1137be",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x11c78e",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x125f2e",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x132fbc",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x1453f8",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x155f7a",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x1681fc",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x17b65a",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x18e47c",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x1a0152",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x1b1968",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x1c31aa",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x1d5bd4",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x1e7c9e",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x1faae2",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x20e6f8",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x2221e2",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x235052",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x246ee2",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x259c64",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x26b118",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x27d062",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x28f5dc",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x2a1278",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x2b4166",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x2c4dd0",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x2d6cbe",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x2e93e8",
+      "expected": "33003000",
+      "replacement": "36003000"
+    },
+    {
+      "offset": "0x30aaa8",
+      "expected": "33003000",
+      "replacement": "36003000"
+    }
+  ],
+  "expected_output_sha256": "1ce2cd45058f28ee1eebda61bd3253701a27435f38920a35b4292bfff8021a0c"
+}

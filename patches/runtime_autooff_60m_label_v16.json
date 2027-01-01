@@ -1,0 +1,15 @@
+{
+  "target": "COOLPIX B700 official V1.6 expanded .data",
+  "domain": "runtime.data",
+  "linked_base": "0xc0ceb800",
+  "input_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+  "purpose": "UNFLASHED actual English Auto-off last-choice label for a coordinated 60-minute timer experiment",
+  "patches": [
+    {
+      "offset": "0x92cde",
+      "expected": "3300300020006d0069006e00",
+      "replacement": "3600300020006d0069006e00"
+    }
+  ],
+  "expected_output_sha256": "546399874d53df8bbf353c567f9908d7323a6094b0c53703b18131a82af7ec0f"
+}

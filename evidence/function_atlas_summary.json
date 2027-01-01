@@ -1,0 +1,183 @@
+{
+  "scope": "Partial automatic function-boundary and call metadata, with a small reviewed role map",
+  "official_main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "automatic_analysis_completed": false,
+  "configured_analysis_timeout_seconds": 180,
+  "reported_analyzer_seconds": 231,
+  "snapshot_limit": "Automatic boundaries and calls remain hypotheses; see the local Ghidra log for analysis completion and errors.",
+  "function_boundary_hypotheses": 28798,
+  "reviewed_entry_roles_in_snapshot": 81,
+  "reviewed_slices_or_entries_not_in_snapshot": [
+    {
+      "address": "0xd4140",
+      "role": "calls duration getter; initialized resource pointers lead to separate three-byte bitmap codes, not the English string table",
+      "domain": "menu",
+      "evidence": "evidence/menu_mods_function_map.json"
+    },
+    {
+      "address": "0xeb2d0",
+      "role": "selection after cursor getter writes both duration words; persistence/UI handoff excluded",
+      "domain": "menu",
+      "evidence": "evidence/menu_mods_function_map.json"
+    },
+    {
+      "address": "0x000ee274",
+      "role": "Complete ordinary AEB SDK wrapper and cleanup tail",
+      "domain": "exposure",
+      "evidence": "evidence/aeb_gui_constraints_lab.json"
+    },
+    {
+      "address": "0x0010ae40",
+      "role": "PTP exposure descriptor route",
+      "domain": "exposure",
+      "evidence": "docs/FINDINGS.md"
+    },
+    {
+      "address": "0x0010b428",
+      "role": "PTP exposure compact-code getter slice",
+      "domain": "exposure",
+      "evidence": "analysis/ptp_emulate.py"
+    },
+    {
+      "address": "0x0010bd38",
+      "role": "PTP exposure accepted-value setter slice",
+      "domain": "exposure",
+      "evidence": "analysis/ptp_emulate.py"
+    },
+    {
+      "address": "0x0014057c",
+      "role": "Immediate image-state exposure arithmetic slice",
+      "domain": "exposure",
+      "evidence": "analysis/exposure_menu_probe.py"
+    },
+    {
+      "address": "0x00155454",
+      "role": "First capture parameter exposure-byte copy slice",
+      "domain": "exposure",
+      "evidence": "analysis/exposure_menu_probe.py"
+    },
+    {
+      "address": "0x16fa08",
+      "role": "store byte r0 at ordinary state pointer plus offset r2",
+      "domain": "exposure",
+      "evidence": "evidence/exposure_function_map_lab.json"
+    },
+    {
+      "address": "0x174968",
+      "role": "stock compact-code inverse body also used by flash entry",
+      "domain": "exposure",
+      "evidence": "evidence/exposure_function_map_lab.json"
+    },
+    {
+      "address": "0x00193004",
+      "role": "Second capture parameter exposure-byte copy slice",
+      "domain": "exposure",
+      "evidence": "analysis/exposure_menu_probe.py"
+    },
+    {
+      "address": "0x1d191c",
+      "role": "GUI index load followed by ordinary generic setter",
+      "domain": "exposure",
+      "evidence": "evidence/exposure_function_map_lab.json"
+    },
+    {
+      "address": "0x1d1934",
+      "role": "context0x20 alternate commit copies52-byte code table, stores cached index and compact code",
+      "domain": "exposure",
+      "evidence": "evidence/exposure_function_map_lab.json"
+    },
+    {
+      "address": "0x1dbb5c",
+      "role": "call ordinary inverse getter then store GUI index at state+0x99",
+      "domain": "exposure",
+      "evidence": "evidence/exposure_function_map_lab.json"
+    },
+    {
+      "address": "0x1f3cf0",
+      "role": "branches to common movr0,#0;bx lr; it is not itself the Nikon string lookup",
+      "domain": "menu",
+      "evidence": "evidence/menu_mods_function_map.json"
+    },
+    {
+      "address": "0x00230f2c",
+      "role": "Actual ordinary-compensation ASCII widget selection",
+      "domain": "menu",
+      "evidence": "evidence/exposure_ui_ram_lab.json"
+    },
+    {
+      "address": "0x0027d8fc",
+      "role": "Fn assignment startup and stored index-to-frame route",
+      "domain": "menu",
+      "evidence": "evidence/menu_mods_fn_gui_v2_post_repack_lab.json"
+    },
+    {
+      "address": "0x0027dc34",
+      "role": "Complete Fn popup selection-edge block",
+      "domain": "menu",
+      "evidence": "evidence/menu_mods_fn_gui_v2_post_repack_lab.json"
+    },
+    {
+      "address": "0x0043a4fc",
+      "role": "Parameter byte0x71 to global byte0xcc; link to builders unresolved",
+      "domain": "exposure",
+      "evidence": "docs/FINDINGS.md"
+    },
+    {
+      "address": "0x0043bf94",
+      "role": "Parameter byte0x71 to global byte0xd1; link to builders unresolved",
+      "domain": "exposure",
+      "evidence": "docs/FINDINGS.md"
+    },
+    {
+      "address": "0x4e1b9c",
+      "role": "read root+0xd1 and pack its low eight bits into output word+0x4f8",
+      "domain": "exposure",
+      "evidence": "evidence/exposure_function_map_lab.json"
+    },
+    {
+      "address": "0xc10e0050",
+      "role": "initialize and register LCD/EVF context IDs 0 and 16",
+      "domain": "video",
+      "evidence": "evidence/video_semantic_atlas_lab.json"
+    },
+    {
+      "address": "0xc10e0164",
+      "role": "find registered context index by ID",
+      "domain": "video",
+      "evidence": "evidence/video_semantic_atlas_lab.json"
+    },
+    {
+      "address": "0xc10e0380",
+      "role": "return registered context record by ID",
+      "domain": "video",
+      "evidence": "evidence/video_semantic_atlas_lab.json"
+    }
+  ],
+  "reviewed_annotation_sources": [
+    {
+      "file": "evidence/exposure_function_map_lab.json",
+      "sha256": "e1164575cc7d53e15fa5c262ee7cf9baa9f52800f36f40b79c157ccca7dba6c2"
+    },
+    {
+      "file": "evidence/video_semantic_atlas_lab.json",
+      "sha256": "df2e4b1a9c46566da7af6eef1d32f2436398d90d868355eaa32c6b0fbd3c95ae"
+    },
+    {
+      "file": "evidence/menu_mods_function_map.json",
+      "sha256": "2ed4d298b155961ebe0ba91f7bd7b02a26047ad3288bf3d0fd055d0c1e5f3245"
+    },
+    {
+      "file": "analysis/function_annotations.json",
+      "sha256": "19ee740c9743d67ad5ba68379c69aa28925792de656a8974644f25da22738978"
+    }
+  ],
+  "domain_counts": {
+    "exposure": 19,
+    "menu": 27,
+    "unreviewed": 28717,
+    "video": 35
+  },
+  "questionable_boundary_count": 0,
+  "complete_semantic_interpretation": false,
+  "indirect_calls_and_unclassified_regions_resolved": false
+}

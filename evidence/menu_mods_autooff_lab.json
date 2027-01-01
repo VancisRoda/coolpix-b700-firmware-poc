@@ -1,0 +1,75 @@
+{
+  "scope": "native ARM slices with synthetic RAM; no physical timer, boot or persistence verification",
+  "auto_off": {
+    "stock": {
+      "choices": [
+        {
+          "index": 0,
+          "active_seconds": 30,
+          "configured_seconds": 30,
+          "inverse_index": 0,
+          "native_30_second_units": 1
+        },
+        {
+          "index": 1,
+          "active_seconds": 60,
+          "configured_seconds": 60,
+          "inverse_index": 1,
+          "native_30_second_units": 2
+        },
+        {
+          "index": 2,
+          "active_seconds": 300,
+          "configured_seconds": 300,
+          "inverse_index": 2,
+          "native_30_second_units": 10
+        },
+        {
+          "index": 3,
+          "active_seconds": 1800,
+          "configured_seconds": 1800,
+          "inverse_index": 3,
+          "native_30_second_units": 60
+        }
+      ],
+      "last_selectable_row_label": "30 min"
+    },
+    "auto-off-60m": {
+      "choices": [
+        {
+          "index": 0,
+          "active_seconds": 30,
+          "configured_seconds": 30,
+          "inverse_index": 0,
+          "native_30_second_units": 1
+        },
+        {
+          "index": 1,
+          "active_seconds": 60,
+          "configured_seconds": 60,
+          "inverse_index": 1,
+          "native_30_second_units": 2
+        },
+        {
+          "index": 2,
+          "active_seconds": 300,
+          "configured_seconds": 300,
+          "inverse_index": 2,
+          "native_30_second_units": 10
+        },
+        {
+          "index": 3,
+          "active_seconds": 3600,
+          "configured_seconds": 3600,
+          "inverse_index": 3,
+          "native_30_second_units": 120
+        }
+      ],
+      "last_selectable_row_label": "60 min"
+    },
+    "old_1800_seconds_after_patch_inverse": 0,
+    "old_setting_migration_required": true,
+    "root_summary_graphics_not_verified": true
+  },
+  "physical_verification": false
+}

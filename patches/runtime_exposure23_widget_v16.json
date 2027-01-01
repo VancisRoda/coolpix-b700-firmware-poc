@@ -1,0 +1,20 @@
+{
+  "target": "COOLPIX B700 official V1.6 expanded .data",
+  "domain": "runtime.data",
+  "linked_base": "0xc0ceb800",
+  "input_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+  "purpose": "UNFLASHED actual ordinary compensation widget ASCII endpoint labels; pair with isolated control-core",
+  "patches": [
+    {
+      "offset": "0x80672",
+      "expected": "2d322e30",
+      "replacement": "2d322e33"
+    },
+    {
+      "offset": "0x80762",
+      "expected": "2b322e30",
+      "replacement": "2b322e33"
+    }
+  ],
+  "expected_output_sha256": "b94e6ee0ae90e2212459575e66b59ad542295555aed842ba085315f50fb12016"
+}

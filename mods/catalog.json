@@ -1,0 +1,321 @@
+{
+  "format_version": 1,
+  "stock_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6",
+  "preferred_profiles": ["nikon-ui-v1", "nikon-exposure-v2", "nikon-exposure-v3", "nikon-fn-aeb-v2", "nikon-toolbox-v2", "nikon-toolbox-v3", "nikon-toolbox-v4"],
+  "features": {
+    "ui-lab-label": {
+      "title": "Setup-menu firmware experiment label",
+      "journal": "patches/menu_label_poc_v16.json",
+      "evidence_level": "offline_audit_and_update_menu_detection_only",
+      "effect": "English Firmware version label becomes Firmware POC v16; does not add a Mods menu"
+    },
+    "usb-remap": {
+      "title": "USB exposure request +1666 maps to +2000",
+      "journal": "patches/exposure_ptp_remap_1666_to_2000_v16.json",
+      "evidence_level": "installed_and_usb_readback_verified_on_one_b700",
+      "conflicts": ["exposure-v2", "exposure-symmetric23", "exposure-core23"],
+      "effect": "Changes a running USB control path; menu range stays at plus/minus 2 EV"
+    },
+    "exposure-v2": {
+      "title": "Experimental menu and USB positive endpoint +23",
+      "journal": "patches/exposure_integrated_code23_v2_v16.json",
+      "evidence_level": "offline_differential_arm_emulation_only",
+      "superseded": true,
+      "conflicts": ["usb-remap", "exposure-symmetric23", "exposure-core23"],
+      "effect": "Replaces the top menu code and routes its label to +2.3; asymmetric USB request/readback; image exposure untested"
+    },
+    "exposure-symmetric23": {
+      "title": "Coherent experimental plus/minus 2 1/3 EV endpoints",
+      "journal": "patches/exposure_symmetric23_lab_v16.json",
+      "evidence_level": "offline_exhaustive_signed16_setter_and_canonical_menu_getter_emulation",
+      "superseded": true,
+      "evidence_warning": "Later runtime UI mapping found unrelated flash labels and a shared inverse-body regression; use the isolated control-core successor for further research",
+      "conflicts": ["usb-remap", "exposure-v2", "exposure-core23"],
+      "effect": "Replaces both outer positions with plus/minus2333 and matching compact codes and labels; original plus/minus2000 inputs rejected; retained legacy codes not migrated",
+      "preparation": "A future physical trial must start at compensation zero; full runtime and image exposure remain unverified"
+    },
+    "auto-off-60m": {
+      "title": "Longest Auto-off selection extended from30 to60 minutes",
+      "journal": "patches/menu_auto_off_60m_v16.json",
+      "evidence_level": "offline_native_setter_getter_and_timer_unit_emulation",
+      "effect": "Changes the longest timer and its inverse mapping, and selects an existing English60min label; real timing and persistence untested",
+      "preparation": "Select1min before any future installation, then reselect60min; an old stored30min value is not migrated"
+    },
+    "video-rate95": {
+      "title": "Traced nominal4K rate76000 to95000 kbit/s branch",
+      "journal": "patches/video_rate95_lab_v16.json",
+      "evidence_level": "offline_native_selector_and_encoder_parameter_pipeline_slices",
+      "effect": "Raises one region-dependent4K nominal rate branch; traced96percent encoder adjustment yields91200 instead of72960 kbit/s at100percent quality; recorded bitrate unmeasured",
+      "preparation": "A future camera trial needs a matched moving4K clip and video-payload measurement; encoder, buffer and write-speed limits remain unverified"
+    },
+    "aeb-13": {
+      "title": "Third three-shot exposure bracket spacing1.0 to1.3 EV",
+      "journal": "patches/exposure_aeb13_lab_v16.json",
+      "evidence_level": "offline_complete_native_aeb_set_apply_calls_and_counter_bounds",
+      "conflicts": ["aeb-20"],
+      "effect": "Third bracket sequence becomes0,-13,+13 with matching rounded1.3 label; other choices retain stock offsets",
+      "preparation": "Physical three-shot exposure, active menu and retained-state behavior require testing"
+    },
+    "aeb-20": {
+      "title": "Third three-shot exposure bracket spacing1.0 to2.0 EV",
+      "journal": "patches/exposure_aeb20_lab_v16.json",
+      "evidence_level": "offline_complete_native_aeb_set_apply_calls_and_counter_bounds",
+      "conflicts": ["aeb-13"],
+      "effect": "Third bracket sequence becomes0,-20,+20 with matching2.0 label; other choices retain stock offsets",
+      "preparation": "Physical three-shot exposure and active menu require testing; compensation plus bracket reaches compact extremes43 with symmetric23"
+    },
+    "movie-defaultcap-3600": {
+      "title": "Default movie-duration selector1740 to3600 seconds",
+      "journal": "patches/video_defaultcap3600_lab_v16.json",
+      "evidence_level": "offline_native_duration_selector_and_min_consumer_boundary_tests",
+      "effect": "Raises the shared default cap helper; special HS table codes9..11 unchanged, HS code12 shares the changed default; does not establish extended recording",
+      "preparation": "Other stop paths, file-size constraints and thermal limits remain unmodified and unverified; physical long recording required"
+    },
+    "nikon-firmware-label": {
+      "title": "Actual Nikon English firmware resource marker",
+      "domain": "runtime.data",
+      "journal": "patches/runtime_firmware_label_poc_v16.json",
+      "evidence_level": "bounded_runtime_repack_and_native_language_resource_getter",
+      "effect": "Changes actual English resource ID0x217 toFirmware POC v16 in initialized RAM data",
+      "preparation": "Physical English Setup menu remains unverified; all firmware version metadata staysV1.6"
+    },
+    "nikon-autooff-label": {
+      "title": "Actual Nikon English60min choice label",
+      "domain": "runtime.data",
+      "journal": "patches/runtime_autooff_60m_label_v16.json",
+      "evidence_level": "bounded_runtime_repack_and_native_language_resource_getter",
+      "requires": ["auto-off-60m"],
+      "effect": "Coordinates actual English resource ID0x256 with the60min timer candidate",
+      "preparation": "Select1min before a future install; selectnew60min afterward; summarybitmap and physicaltimer remainunverified"
+    },
+    "exposure-core23": {
+      "title": "Isolated ordinary-compensation plus/minus2333 control core",
+      "journal": "patches/exposure_symmetric23_core_lab_v16.json",
+      "evidence_level": "complete_native_ptp_calls_and_all256_flash_inverse_routes_and_flags_unchanged",
+      "superseded": true,
+      "evidence_warning": "Its MOVW getter instruction fails in an explicit ARM926 model; prefer the baseline-A32 successor without assuming the physical main CPU ISA",
+      "conflicts": ["usb-remap", "exposure-v2", "exposure-symmetric23"],
+      "effect": "DirectPTP endpoints plus/minus2333 and ordinary menu codes plus/minus23; shared flash inverse body and unrelated labels remainstock",
+      "preparation": "Startcompensation0 before any physicaltrial; legacycompact20PTPstate notmigrated; pairwithactualwidget andalternatecommit companions"
+    },
+    "exposure-alt-commit23": {
+      "title": "Ordinary alternate-context commit table plus/minus23",
+      "journal": "patches/exposure_alt_commit23_lab_v16.json",
+      "evidence_level": "all13native_context0x20_commit_paths_including_actual_memcpy",
+      "requires": ["exposure-core23"],
+      "effect": "Coordinates second ordinarycompensation code table that otherwise overwrites newendpoints incontext0x20",
+      "preparation": "Retail shootingmode mapping ofcontext0x20 andphysicalexposure remainunverified"
+    },
+    "nikon-exposure-widget23": {
+      "title": "Actual ordinary-compensation widget endpoint text",
+      "domain": "runtime.data",
+      "journal": "patches/runtime_exposure23_widget_v16.json",
+      "evidence_level": "native_actual_nikon_ascii_widget_selection_and_ordinary_index_handoff",
+      "requires": ["exposure-core23", "exposure-alt-commit23"],
+      "effect": "Changes the real ordinarywidget endpoints from-2.0/+2.0 to-2.3/+2.3 ininitializedRAM",
+      "preparation": "Native selection stops beforeformatter; actualcamerascreen andimageexposure requiretesting"
+    },
+    "nikon-aeb13-labels": {
+      "title": "Actual bracketing1.3 labels inall37language slots",
+      "domain": "runtime.data",
+      "journal": "patches/runtime_aeb13_labels_v16.json",
+      "evidence_level": "all37_native_language_getter_calls_and_verified_resource_targets",
+      "requires": ["aeb-13"],
+      "conflicts": ["nikon-aeb20-labels"],
+      "effect": "Coordinates actual AEBresource0xc6 across37locales withthe1.3spacing table, preservinglocale decimal punctuation",
+      "preparation": "ActiveUI andthreephotoexposure sequenceunverified"
+    },
+    "nikon-aeb20-labels": {
+      "title": "Actual bracketing2.0 labels inall37language slots",
+      "domain": "runtime.data",
+      "journal": "patches/runtime_aeb20_labels_v16.json",
+      "evidence_level": "all37_native_language_getter_calls_and_verified_resource_targets",
+      "requires": ["aeb-20"],
+      "conflicts": ["nikon-aeb13-labels"],
+      "effect": "Coordinates actual AEBresource0xc6 across37locales withthe2.0spacing table, preservinglocale decimal punctuation",
+      "preparation": "ActiveUI andthreephotoexposure sequenceunverified"
+    },
+    "nikon-autooff-all-labels": {
+      "title": "Actual Auto-off60min labels acrossall37language slots",
+      "domain": "runtime.data",
+      "journal": "patches/runtime_autooff_60m_all_languages_v16.json",
+      "evidence_level": "all37_native_language_getter_calls_and_verified_unique_targets",
+      "requires": ["auto-off-60m"],
+      "effect": "Coordinates resource0x256 inall37locales withthe60min timer whilepreservinglocalizedunits",
+      "preparation": "Startwith1min beforeanyphysicaltrial; summarybitmap,persistenceandrealtimingstillunverified"
+    },
+    "exposure-core23-v2": {
+      "title": "Ordinary compensation core using baseline A32 instructions",
+      "journal": "patches/exposure_core23_armv5_lab_v16.json",
+      "evidence_level": "explicit_ARM926_full_PTP_calls_and_256_ordinary_and_flash_routes",
+      "conflicts": ["usb-remap", "exposure-v2", "exposure-symmetric23", "exposure-core23"],
+      "effect": "Direct PTP endpoints ±2333 with isolated ordinary index mapping; LDR plus literal replaces the unproven MOVW instruction",
+      "preparation": "Begin at compensation zero; retained legacy ±20 state is not migrated; physical exposure remains unmeasured"
+    },
+    "exposure-alt-commit23-v2": {
+      "title": "Alternate ordinary UI commit table for the baseline A32 core",
+      "journal": "patches/exposure_alt_commit23_lab_v16.json",
+      "evidence_level": "13 native context-0x20 branch cases including the real copy",
+      "requires": ["exposure-core23-v2"],
+      "effect": "Updates the alternate ordinary code table without pulling in the historical MOVW core",
+      "preparation": "Retail context-to-mode mapping and persistence remain unverified"
+    },
+    "nikon-exposure-widget23-v2": {
+      "title": "Actual Nikon ordinary exposure widget with the baseline A32 core",
+      "domain": "runtime.data",
+      "journal": "patches/runtime_exposure23_widget_v16.json",
+      "evidence_level": "native widget selection, index handoff and complete ASCII formatting",
+      "requires": ["exposure-core23-v2", "exposure-alt-commit23-v2"],
+      "effect": "Coordinates the actual ±2.3 widget labels with both ordinary commit paths",
+      "preparation": "Actual screen rendering and captured exposure still require a camera trial"
+    },
+    "fn-aeb-shortcut-gui-v2": {
+      "title": "Tenth Fn assignment: exposure bracketing with Nikon GUI constraints",
+      "domain": "multi",
+      "journal": "patches/fn_aeb_shortcut_gui_v2_lab_v16.json",
+      "evidence_level": "full_native_ARM926_Fn_routes_GUI_predicate_and_SDK_returns_offline",
+      "effect": "Adds AEB to both Fn assignment routes with a localized picker, guarded P/S/A application and the ordinary Nikon availability predicate",
+      "preparation": "Typed append: 312 text bytes and 612 initialized data bytes; boot, persistence, screen and physical capture are untested. Restore both Fn assignments to original indices0..8 before reinstalling official firmware"
+    },
+    "exposure-halfstep30": {
+      "title": "Ordinary exposure scale from minus3 to plus3 EV in half-EV steps",
+      "domain": "multi",
+      "journal": "patches/exposure_halfstep30_lab_v16.json",
+      "evidence_level": "explicit_ARM926_exhaustive_signed16_setter_all_byte_getter_inverse_flash_and_actual_built_widget",
+      "conflicts": ["usb-remap", "exposure-v2", "exposure-symmetric23", "exposure-core23", "exposure-core23-v2"],
+      "effect": "Coordinates thirteen half-EV positions across PTP lists, setter, getter, both ordinary commits and actual Nikon ASCII widget; flash paths are preserved",
+      "preparation": "Replaces third-EV steps; start at compensation zero. Retained off-grid codes are not migrated. Actual captured exposure and boot remain untested; no section append used"
+    }
+  },
+  "profiles": {
+    "lab-a-usb-ui": {
+      "features": ["ui-lab-label", "usb-remap"],
+      "output_sha256": "c7eab3957093dd47671cd9c4d50a10d0f00981cd7440ae24151c4fd70fe6fa89",
+      "hardware_tested": false,
+      "purpose": "First combined baseline: distinctive English firmware label plus the individually camera-tested USB remap"
+    },
+    "lab-b-exposure-ui": {
+      "features": ["ui-lab-label", "exposure-symmetric23"],
+      "output_sha256": "c6e91dfafae161378b95373abf2bb46f859c6454a366395f95dec065c2b6b1b9",
+      "hardware_tested": false,
+      "superseded": true,
+      "evidence_warning": "Historical shared inverse mapping changes flash behavior; do not use as a trial baseline",
+      "purpose": "Coherent direct plus/minus2333 endpoint experiment plus distinctive English firmware label"
+    },
+    "lab-c-controls-timer": {
+      "features": ["ui-lab-label", "exposure-symmetric23", "auto-off-60m"],
+      "output_sha256": "726896ea6f665d8fca88f6bd6446fb55da1aa610683d0e98b9879ebf3f43652c",
+      "hardware_tested": false,
+      "superseded": true,
+      "evidence_warning": "Historical shared inverse mapping changes flash behavior; do not use as a trial baseline",
+      "purpose": "Combined exposure endpoint, Auto-off timer and identifying-label experiment"
+    },
+    "lab-d-video-ui": {
+      "features": ["ui-lab-label", "video-rate95"],
+      "output_sha256": "b84da4be9e04131d924bb4ed7a5e3d5644af485c8974d64366a332fef8dff035",
+      "hardware_tested": false,
+      "purpose": "Isolated nominal video-rate branch experiment plus identifying label"
+    },
+    "lab-e-toolbox": {
+      "features": ["ui-lab-label", "exposure-symmetric23", "auto-off-60m", "video-rate95"],
+      "output_sha256": "5e3dc779ccc74e853aa02b513d8cf5a839dade3488c359eb26ae4c7776c63f19",
+      "hardware_tested": false,
+      "superseded": true,
+      "evidence_warning": "Historical shared inverse mapping changes flash behavior; do not use as a trial baseline",
+      "purpose": "Combined exposure, timer and nominal video-rate laboratory baseline"
+    },
+    "lab-f-aeb-ui": {
+      "features": ["ui-lab-label", "aeb-20"],
+      "output_sha256": "b1603997c179b510466ce456d45a202d94fbddf47d384b53d88a0aede4473f09",
+      "hardware_tested": false,
+      "purpose": "Isolated third bracket-spacing experiment plus identifying label"
+    },
+    "lab-g-toolbox-aeb": {
+      "features": ["ui-lab-label", "exposure-symmetric23", "auto-off-60m", "video-rate95", "aeb-20"],
+      "output_sha256": "94cbcb3b55ba2befb7d4302f1bdf80583f39d4c2d40d580418253ad58168255b",
+      "hardware_tested": false,
+      "superseded": true,
+      "evidence_warning": "Historical shared inverse mapping changes flash behavior; do not use as a trial baseline",
+      "purpose": "Combined exposure endpoints, bracketing, Auto-off, nominal video-rate and identifying-label laboratory baseline"
+    },
+    "lab-h-defaultcap-ui": {
+      "features": ["ui-lab-label", "movie-defaultcap-3600"],
+      "output_sha256": "2ceee83c278b8863a434dec123cd22d89ad18d54956c6500ca9cf00bdc3fa50f",
+      "hardware_tested": false,
+      "purpose": "Isolated shared default duration-selector experiment, not a complete recording-duration unlock"
+    },
+    "lab-i-historical-full": {
+      "features": ["ui-lab-label", "exposure-symmetric23", "auto-off-60m", "video-rate95", "aeb-20", "movie-defaultcap-3600"],
+      "output_sha256": "432a96c05f0cd3665bac3ac6c537ecc923187b51c8c48edc6e0892b2064949b3",
+      "hardware_tested": false,
+      "superseded": true,
+      "purpose": "Historical pre-runtime-UI combination; shared flash mapping regression subsequently discovered"
+    },
+    "nikon-ui-v1": {
+      "features": ["nikon-firmware-label"],
+      "output_sha256": "ca064df44fd3c72155dc9db53f271876e330e8d3ec7b9cb317ee875ecb018130",
+      "hardware_tested": false,
+      "purpose": "First actual Nikon runtime-resource marker; initialized.data repacked into original allocation"
+    },
+    "nikon-exposure-v1": {
+      "features": ["nikon-firmware-label", "nikon-exposure-widget23"],
+      "output_sha256": "1bf40e8c115c36d61c2d0c6a9cec7fb6da55b974d7c774bbd17c8b3a4d145700",
+      "hardware_tested": false,
+      "superseded": true,
+      "evidence_warning": "Historical MOVW instruction fails the explicit ARM926 negative control; use the baseline A32 v2 successor",
+      "purpose": "Isolated ordinary exposure core, alternate commit and actual RAM widget with Nikon identifying resource"
+    },
+    "nikon-exposure-v2": {
+      "features": ["nikon-firmware-label", "nikon-exposure-widget23-v2"],
+      "output_sha256": "7f6013d89c10fa395f5c992d3f333fc329cfc54a773797e8a7b993a4fc9c458e",
+      "hardware_tested": false,
+      "purpose": "Baseline A32 ordinary exposure core, alternate commit and actual Nikon RAM widget; preserved flash inverse path"
+    },
+    "nikon-toolbox-v2": {
+      "features": ["nikon-firmware-label", "nikon-exposure-widget23-v2", "nikon-aeb20-labels", "nikon-autooff-all-labels", "video-rate95"],
+      "output_sha256": "97c766daf41ff9627485538af15895b1d54246f6f91752cc5b479e5343a7b975",
+      "hardware_tested": false,
+      "purpose": "Baseline A32 exposure, actual Nikon widget, AEB 2.0 spacing and 37 localized labels, 60-minute Auto-off and 37 labels, nominal video-rate branch"
+    },
+    "lab-fn-aeb-gui-v2": {
+      "features": ["fn-aeb-shortcut-gui-v2"],
+      "output_sha256": "3798fec92633e600e3a2fc97408c65c22452bda4006641a8115c4267614f329f",
+      "hardware_tested": false,
+      "runtime_extensions": {"text": 312, "data": 612},
+      "purpose": "Standalone tenth Fn AEB assignment using actual GUI constraints; no identifying resource marker"
+    },
+    "nikon-fn-aeb-v2": {
+      "features": ["nikon-firmware-label", "fn-aeb-shortcut-gui-v2"],
+      "output_sha256": "1e32754c6337949b3d851a349a343c3af9322aadcaa2eb779f4ef814d47b869a",
+      "hardware_tested": false,
+      "runtime_extensions": {"text": 312, "data": 612},
+      "purpose": "Actual Nikon resource marker and tenth Fn AEB assignment; stock AEB spacings and exposure scale"
+    },
+    "nikon-toolbox-v3": {
+      "features": ["nikon-firmware-label", "nikon-exposure-widget23-v2", "nikon-aeb20-labels", "nikon-autooff-all-labels", "video-rate95", "fn-aeb-shortcut-gui-v2"],
+      "output_sha256": "86d35e2324eba2a181f20fcb76bc28b16cbe92ee0d79af4db6ed3e12bab350ef",
+      "hardware_tested": false,
+      "runtime_extensions": {"text": 312, "data": 612},
+      "purpose": "Toolbox v2 functions with the new guarded tenth Fn AEB assignment and localized picker"
+    },
+    "lab-exposure-halfstep30": {
+      "features": ["exposure-halfstep30"],
+      "output_sha256": "ed73dd5180514623c65847fb29cf51eada91d0d8ca8d3dce457018cce7ebafe3",
+      "hardware_tested": false,
+      "purpose": "Standalone half-EV replacement scale across native control and runtime widget; no identifying firmware marker"
+    },
+    "nikon-exposure-v3": {
+      "features": ["nikon-firmware-label", "exposure-halfstep30"],
+      "output_sha256": "4561fc05358b0d2be7875778551ebb26c42b5da8db636a5df874681e4a10eeef",
+      "hardware_tested": false,
+      "purpose": "Actual Nikon firmware marker and full ordinary half-EV replacement scale from minus3 to plus3; preserved flash routes"
+    },
+    "nikon-toolbox-v4": {
+      "features": ["nikon-firmware-label", "exposure-halfstep30", "nikon-aeb20-labels", "nikon-autooff-all-labels", "video-rate95", "fn-aeb-shortcut-gui-v2"],
+      "output_sha256": "ed093fbb2d9e5dab0718305cc051cc21dec664d30c4e172ac1d5b4bfc03bbefb",
+      "hardware_tested": false,
+      "runtime_extensions": {"text": 312, "data": 612},
+      "purpose": "Half-EV minus3 to plus3 scale, AEB2 spacing, 60-minute Auto-off, nominal video-rate branch and tenth Fn AEB assignment"
+    }
+  }
+}

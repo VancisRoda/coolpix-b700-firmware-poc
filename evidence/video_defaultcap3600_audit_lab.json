@@ -1,0 +1,21 @@
+{
+  "input_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6",
+  "output_sha256": "08512c56d30f3b29b3ead84070fb371c1da4901b6e25fcf2a26782477bb03d05",
+  "output_bytes": 20854528,
+  "changed_main_payload_bytes": 2,
+  "changed_main_payload_offsets": [
+    "0x8ab30",
+    "0x8ab31"
+  ],
+  "main_sum_before": 1342432823,
+  "main_sum_after": 1342432643,
+  "six_record_sums_valid": true,
+  "other_five_records_identical": true,
+  "firmware_repack_roundtrip": true,
+  "physical_test_on_camera": false,
+  "default_duration_seconds": [
+    1740,
+    3600
+  ],
+  "four_gb_limit_changed": false
+}

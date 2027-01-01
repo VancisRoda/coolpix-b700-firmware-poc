@@ -1,0 +1,15 @@
+{
+  "target": "COOLPIX B700 official V1.6 expanded .data",
+  "domain": "runtime.data",
+  "linked_base": "0xc0ceb800",
+  "input_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+  "purpose": "UNFLASHED marker in the actual Nikon English runtime resource table",
+  "patches": [
+    {
+      "offset": "0x92728",
+      "expected": "4600690072006d0077006100720065002000760065007200730069006f006e00",
+      "replacement": "4600690072006d007700610072006500200050004f0043002000760031003600"
+    }
+  ],
+  "expected_output_sha256": "ca064df44fd3c72155dc9db53f271876e330e8d3ec7b9cb317ee875ecb018130"
+}

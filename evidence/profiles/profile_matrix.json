@@ -1,0 +1,62 @@
+{
+  "scope": "all pinned combinations: independent journals, complete byte audit and bounded native instruction probes",
+  "combined_images_installed": false,
+  "profiles": [
+    {
+      "profile": "lab-a-usb-ui",
+      "sha256": "c7eab3957093dd47671cd9c4d50a10d0f00981cd7440ae24151c4fd70fe6fa89",
+      "changed_main_bytes": 8,
+      "pinned_hash_and_all_journals_verified": true,
+      "bounded_native_combined_checks_passed": true,
+      "hardware_tested": false
+    },
+    {
+      "profile": "lab-b-exposure-ui",
+      "sha256": "c6e91dfafae161378b95373abf2bb46f859c6454a366395f95dec065c2b6b1b9",
+      "changed_main_bytes": 177,
+      "pinned_hash_and_all_journals_verified": true,
+      "bounded_native_combined_checks_passed": true,
+      "hardware_tested": false
+    },
+    {
+      "profile": "lab-c-controls-timer",
+      "sha256": "726896ea6f665d8fca88f6bd6446fb55da1aa610683d0e98b9879ebf3f43652c",
+      "changed_main_bytes": 183,
+      "pinned_hash_and_all_journals_verified": true,
+      "bounded_native_combined_checks_passed": true,
+      "hardware_tested": false
+    },
+    {
+      "profile": "lab-d-video-ui",
+      "sha256": "b84da4be9e04131d924bb4ed7a5e3d5644af485c8974d64366a332fef8dff035",
+      "changed_main_bytes": 9,
+      "pinned_hash_and_all_journals_verified": true,
+      "bounded_native_combined_checks_passed": true,
+      "hardware_tested": false
+    },
+    {
+      "profile": "lab-e-toolbox",
+      "sha256": "5e3dc779ccc74e853aa02b513d8cf5a839dade3488c359eb26ae4c7776c63f19",
+      "changed_main_bytes": 185,
+      "pinned_hash_and_all_journals_verified": true,
+      "bounded_native_combined_checks_passed": true,
+      "hardware_tested": false
+    },
+    {
+      "profile": "lab-f-aeb-ui",
+      "sha256": "b1603997c179b510466ce456d45a202d94fbddf47d384b53d88a0aede4473f09",
+      "changed_main_bytes": 10,
+      "pinned_hash_and_all_journals_verified": true,
+      "bounded_native_combined_checks_passed": true,
+      "hardware_tested": false
+    },
+    {
+      "profile": "lab-g-toolbox-aeb",
+      "sha256": "94cbcb3b55ba2befb7d4302f1bdf80583f39d4c2d40d580418253ad58168255b",
+      "changed_main_bytes": 188,
+      "pinned_hash_and_all_journals_verified": true,
+      "bounded_native_combined_checks_passed": true,
+      "hardware_tested": false
+    }
+  ]
+}

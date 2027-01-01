@@ -1,0 +1,42 @@
+{
+  "scope": "offline packaging and byte audit; combined image not tested on hardware",
+  "input_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6",
+  "output_sha256": "c7eab3957093dd47671cd9c4d50a10d0f00981cd7440ae24151c4fd70fe6fa89",
+  "output_bytes": 20854528,
+  "features": [
+    {
+      "id": "ui-lab-label",
+      "journal": "patches/menu_label_poc_v16.json",
+      "journal_sha256": "ee8d011a6960c35fd24479c9cefcb79e3db5057cfe12ff40857de188a895fc25",
+      "independent_output_sha256": "b9f136afface042445c358232c63d4e4b28e22d5006d200ec86fe38d12d14918",
+      "independent_changed_bytes": 7,
+      "evidence_level": "offline_audit_and_update_menu_detection_only"
+    },
+    {
+      "id": "usb-remap",
+      "journal": "patches/exposure_ptp_remap_1666_to_2000_v16.json",
+      "journal_sha256": "6c8b41a4f73866d492bd9a22bed694cb6b9fb4679f6e2d9f5d69430238f4a327",
+      "independent_output_sha256": "8554dde7b9f1d7a64b7cfe1fcbeb3a986cdc2c3eb553970548dfd0ad107063f9",
+      "independent_changed_bytes": 1,
+      "evidence_level": "installed_and_usb_readback_verified_on_one_b700"
+    }
+  ],
+  "changed_main_payload_bytes": 8,
+  "changed_main_payload_offsets": [
+    "0x4bd7c",
+    "0x6deb72",
+    "0x6deb74",
+    "0x6deb76",
+    "0x6deb78",
+    "0x6deb7a",
+    "0x6deb7c",
+    "0x6deb7e"
+  ],
+  "shared_changed_bytes": {},
+  "six_record_sums_valid": true,
+  "other_five_records_identical": true,
+  "firmware_repack_roundtrip": true,
+  "profile_hash_verified": true,
+  "combined_image_hardware_tested": false,
+  "profile": "lab-a-usb-ui"
+}

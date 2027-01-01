@@ -1,0 +1,195 @@
+{
+  "target": "COOLPIX B700 official V1.6 expanded .data",
+  "domain": "runtime.data",
+  "linked_base": "0xc0ceb800",
+  "input_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+  "purpose": "UNFLASHED native AEB third-choice labels for all37 language slots; pair with aeb-13-lab",
+  "patches": [
+    {
+      "offset": "0x84c94",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    },
+    {
+      "offset": "0x90598",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    },
+    {
+      "offset": "0xa147a",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0xb46c8",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0xc8a22",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0xdc124",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0xef3f6",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x100c1e",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x11255c",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    },
+    {
+      "offset": "0x11b46e",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    },
+    {
+      "offset": "0x1247ac",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    },
+    {
+      "offset": "0x13036c",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x142ae8",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    },
+    {
+      "offset": "0x153654",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x16537c",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x1788ba",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x18b96e",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x19d7aa",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x1af0fc",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x1c03f0",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x1d30ee",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x1e5110",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x1f7aa8",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x20b96c",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x21f372",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x232612",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x2440a6",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    },
+    {
+      "offset": "0x25734e",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    },
+    {
+      "offset": "0x26875c",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    },
+    {
+      "offset": "0x27a498",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    },
+    {
+      "offset": "0x28cbe2",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    },
+    {
+      "offset": "0x29e31e",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    },
+    {
+      "offset": "0x2b1738",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    },
+    {
+      "offset": "0x2c23fe",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x2d3d2a",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x2e6562",
+      "expected": "b10031002c003000",
+      "replacement": "b10031002c003300"
+    },
+    {
+      "offset": "0x308362",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    }
+  ],
+  "expected_output_sha256": "a7d8f3cbe9d4fabfc5da98f1689fe693dd04266e38e2c330757fcfe035839a03"
+}

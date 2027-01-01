@@ -1,0 +1,71 @@
+{
+  "scope": "plausible native menu metadata; reachability and active B700 GUI unproven",
+  "main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "descriptor_count": 204,
+  "unique_rendering_callbacks": 16,
+  "all_descriptors_reachable": false,
+  "mods_button_implemented": false,
+  "auto_off_descriptor": {
+    "address": "0x0075a9f4",
+    "label": "Auto off",
+    "label_pointer": "0x0079e988",
+    "callback": "0x001f3cf0",
+    "geometry_words": [
+      "0x00000000",
+      "0x00000000"
+    ],
+    "row_id": "0x0000",
+    "child_count": 4,
+    "children_address": "0x00757388",
+    "packed_options": "0x00030604",
+    "tag_word": "0x008a0003",
+    "auxiliary_word": "0x00000254",
+    "flags_word": "0x00031d00",
+    "children": [
+      {
+        "address": "0x00757388",
+        "label": "30 s",
+        "label_pointer": "0x00799d62",
+        "callback": "0x001f3cf0",
+        "geometry_words": [
+          "0x0054008c",
+          "0x0054003c"
+        ],
+        "row_id": "0x01f0"
+      },
+      {
+        "address": "0x0075739c",
+        "label": "  1 min",
+        "label_pointer": "0x00799d76",
+        "callback": "0x001f3cf0",
+        "geometry_words": [
+          "0x008800a0",
+          "0x0088003c"
+        ],
+        "row_id": "0x01f1"
+      },
+      {
+        "address": "0x007573b0",
+        "label": "  5 min",
+        "label_pointer": "0x00799d92",
+        "callback": "0x001f3cf0",
+        "geometry_words": [
+          "0x00bc00a0",
+          "0x00bc003c"
+        ],
+        "row_id": "0x0255"
+      },
+      {
+        "address": "0x007573c4",
+        "label": "30 min",
+        "label_pointer": "0x00799dba",
+        "callback": "0x001f3cf0",
+        "geometry_words": [
+          "0x00f0008c",
+          "0x00f0003c"
+        ],
+        "row_id": "0x0256"
+      }
+    ]
+  }
+}

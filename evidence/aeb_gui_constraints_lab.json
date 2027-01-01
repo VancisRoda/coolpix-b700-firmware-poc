@@ -1,0 +1,834 @@
+{
+  "scope": "complete native SDK setters and getters in an explicit synthetic GUI RAM fixture; no physical capture test",
+  "input_main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "emulated_cpu": "ARM926",
+  "instruction_or_external_call_stubs": false,
+  "aeb_setter": "0xee274",
+  "multiple_setter": "0xecf40",
+  "continuous_setter": "0xee390",
+  "multiple_exposure_binding": {
+    "sdk_binding_address": "0x74d9d0",
+    "sdk_property": "0x126",
+    "sdk_setter": "0xecf40",
+    "gui_descriptor": "0x75b440",
+    "resource_id": "0xea",
+    "native_english_title": "Multiple exposure mode",
+    "state_flag": "0xc1c0d28b",
+    "active_flag": 1,
+    "activation_calls_native_aeb_disable": true
+  },
+  "aeb_complete_results": [
+    {
+      "input_aeb_choice": 0,
+      "input_continuous_code": 5,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 0,
+        "native_continuous_choice": 0,
+        "aeb_enabled": 0,
+        "aeb_shot_count": 0,
+        "aeb_spacing": 0,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 5,
+        "continuous_nv_code": 5,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x0"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 0,
+      "input_continuous_code": 5,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 0,
+        "native_continuous_choice": 0,
+        "aeb_enabled": 0,
+        "aeb_shot_count": 0,
+        "aeb_spacing": 0,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 5,
+        "continuous_nv_code": 5,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x0"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 0,
+      "input_continuous_code": 2,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 0,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 0,
+        "aeb_shot_count": 0,
+        "aeb_spacing": 0,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x8000"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 0,
+      "input_continuous_code": 2,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 0,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 0,
+        "aeb_shot_count": 0,
+        "aeb_spacing": 0,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x8000"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 0,
+      "input_continuous_code": 3,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 0,
+        "native_continuous_choice": 2,
+        "aeb_enabled": 0,
+        "aeb_shot_count": 0,
+        "aeb_spacing": 0,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 3,
+        "continuous_nv_code": 3,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x4000"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 0,
+      "input_continuous_code": 3,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 0,
+        "native_continuous_choice": 2,
+        "aeb_enabled": 0,
+        "aeb_shot_count": 0,
+        "aeb_spacing": 0,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 3,
+        "continuous_nv_code": 3,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x4000"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 0,
+      "input_continuous_code": 6,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 0,
+        "native_continuous_choice": 3,
+        "aeb_enabled": 0,
+        "aeb_shot_count": 0,
+        "aeb_spacing": 0,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 6,
+        "continuous_nv_code": 6,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0xc000"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 0,
+      "input_continuous_code": 6,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 0,
+        "native_continuous_choice": 3,
+        "aeb_enabled": 0,
+        "aeb_shot_count": 0,
+        "aeb_spacing": 0,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 6,
+        "continuous_nv_code": 6,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0xc000"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 1,
+      "input_continuous_code": 5,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 1,
+        "native_continuous_choice": 0,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 1,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 5,
+        "continuous_nv_code": 5,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x20"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 1,
+      "input_continuous_code": 5,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 1,
+        "native_continuous_choice": 0,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 1,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 5,
+        "continuous_nv_code": 5,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x20"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 1,
+      "input_continuous_code": 2,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 1,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 1,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x8020"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 1,
+      "input_continuous_code": 2,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 1,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 1,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x8020"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 1,
+      "input_continuous_code": 3,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 1,
+        "native_continuous_choice": 2,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 1,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 3,
+        "continuous_nv_code": 3,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x4020"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 1,
+      "input_continuous_code": 3,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 1,
+        "native_continuous_choice": 2,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 1,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 3,
+        "continuous_nv_code": 3,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x4020"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 1,
+      "input_continuous_code": 6,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 1,
+        "native_continuous_choice": 3,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 1,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 6,
+        "continuous_nv_code": 6,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0xc020"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 1,
+      "input_continuous_code": 6,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 1,
+        "native_continuous_choice": 3,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 1,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 6,
+        "continuous_nv_code": 6,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0xc020"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 2,
+      "input_continuous_code": 5,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 2,
+        "native_continuous_choice": 0,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 2,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 5,
+        "continuous_nv_code": 5,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x40"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 2,
+      "input_continuous_code": 5,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 2,
+        "native_continuous_choice": 0,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 2,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 5,
+        "continuous_nv_code": 5,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x40"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 2,
+      "input_continuous_code": 2,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 2,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 2,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x8040"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 2,
+      "input_continuous_code": 2,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 2,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 2,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x8040"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 2,
+      "input_continuous_code": 3,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 2,
+        "native_continuous_choice": 2,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 2,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 3,
+        "continuous_nv_code": 3,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x4040"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 2,
+      "input_continuous_code": 3,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 2,
+        "native_continuous_choice": 2,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 2,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 3,
+        "continuous_nv_code": 3,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x4040"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 2,
+      "input_continuous_code": 6,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 2,
+        "native_continuous_choice": 3,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 2,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 6,
+        "continuous_nv_code": 6,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0xc040"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 2,
+      "input_continuous_code": 6,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 2,
+        "native_continuous_choice": 3,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 2,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 6,
+        "continuous_nv_code": 6,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0xc040"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 3,
+      "input_continuous_code": 5,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 3,
+        "native_continuous_choice": 0,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 3,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 5,
+        "continuous_nv_code": 5,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x60"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 3,
+      "input_continuous_code": 5,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 3,
+        "native_continuous_choice": 0,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 3,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 5,
+        "continuous_nv_code": 5,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x60"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 3,
+      "input_continuous_code": 2,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 3,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 3,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x8060"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 3,
+      "input_continuous_code": 2,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 3,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 3,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x8060"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 3,
+      "input_continuous_code": 3,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 3,
+        "native_continuous_choice": 2,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 3,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 3,
+        "continuous_nv_code": 3,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x4060"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 3,
+      "input_continuous_code": 3,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 3,
+        "native_continuous_choice": 2,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 3,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 3,
+        "continuous_nv_code": 3,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0x4060"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 3,
+      "input_continuous_code": 6,
+      "input_stage_flag": 0,
+      "output": {
+        "native_aeb_choice": 3,
+        "native_continuous_choice": 3,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 3,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 6,
+        "continuous_nv_code": 6,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0xc060"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_aeb_choice": 3,
+      "input_continuous_code": 6,
+      "input_stage_flag": 1,
+      "output": {
+        "native_aeb_choice": 3,
+        "native_continuous_choice": 3,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 3,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 6,
+        "continuous_nv_code": 6,
+        "application_word_1c": 2,
+        "packed_aeb_word": "0xc060"
+      },
+      "complete_native_return_and_register_preservation": true
+    }
+  ],
+  "multiple_complete_results": [
+    {
+      "input_multiple_choice": 0,
+      "input_aeb_spacing": 1,
+      "output": {
+        "native_aeb_choice": 0,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 0,
+        "aeb_shot_count": 0,
+        "aeb_spacing": 0,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 1,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x1357241f"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_multiple_choice": 0,
+      "input_aeb_spacing": 2,
+      "output": {
+        "native_aeb_choice": 0,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 0,
+        "aeb_shot_count": 0,
+        "aeb_spacing": 0,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 1,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x1357241f"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_multiple_choice": 0,
+      "input_aeb_spacing": 3,
+      "output": {
+        "native_aeb_choice": 0,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 0,
+        "aeb_shot_count": 0,
+        "aeb_spacing": 0,
+        "aeb_frame_index": 0,
+        "multiple_exposure_flag": 1,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x1357241f"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_multiple_choice": 1,
+      "input_aeb_spacing": 1,
+      "output": {
+        "native_aeb_choice": 1,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 1,
+        "aeb_frame_index": 2,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x1357243f"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_multiple_choice": 1,
+      "input_aeb_spacing": 2,
+      "output": {
+        "native_aeb_choice": 2,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 2,
+        "aeb_frame_index": 2,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x1357245f"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_multiple_choice": 1,
+      "input_aeb_spacing": 3,
+      "output": {
+        "native_aeb_choice": 3,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 3,
+        "aeb_frame_index": 2,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x1357247f"
+      },
+      "complete_native_return_and_register_preservation": true
+    }
+  ],
+  "continuous_stored_state_results": [
+    {
+      "input_continuous_choice": 0,
+      "output": {
+        "native_aeb_choice": 3,
+        "native_continuous_choice": 0,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 3,
+        "aeb_frame_index": 2,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 5,
+        "continuous_nv_code": 5,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x62"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_continuous_choice": 1,
+      "output": {
+        "native_aeb_choice": 3,
+        "native_continuous_choice": 1,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 3,
+        "aeb_frame_index": 2,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 2,
+        "continuous_nv_code": 2,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x8062"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_continuous_choice": 2,
+      "output": {
+        "native_aeb_choice": 3,
+        "native_continuous_choice": 2,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 3,
+        "aeb_frame_index": 2,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 3,
+        "continuous_nv_code": 3,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0x4062"
+      },
+      "complete_native_return_and_register_preservation": true
+    },
+    {
+      "input_continuous_choice": 3,
+      "output": {
+        "native_aeb_choice": 3,
+        "native_continuous_choice": 3,
+        "aeb_enabled": 1,
+        "aeb_shot_count": 3,
+        "aeb_spacing": 3,
+        "aeb_frame_index": 2,
+        "multiple_exposure_flag": 0,
+        "continuous_internal_code": 6,
+        "continuous_nv_code": 6,
+        "application_word_1c": 0,
+        "packed_aeb_word": "0xc062"
+      },
+      "complete_native_return_and_register_preservation": true
+    }
+  ],
+  "valid_gui_fixture": {
+    "program_active_byte": "0xc1c006a4=1",
+    "dial_index_byte": "0xc1c10045=2 (P)",
+    "smile_off_byte": "0xc1c0d2c0=1",
+    "self_timer_byte": "state+0x9d=0",
+    "picture_control": "initialized zero / Standard",
+    "other_ram": "zero except retained AEB/Continuous fields listed by each case"
+  },
+  "manual_review": {
+    "source_url": "https://download.nikonimglib.com/archive3/f2Bcf00K5wyt03AIe7t26d88ZM52/B700RM_%28En%2906.pdf#page=96",
+    "locator": "printed82 / PDF96, visual inspection of table columns",
+    "monochrome_row_explicitly_restricts_aeb": true,
+    "self_and_smile_timer_rows_explicitly_restrict_aeb": true,
+    "manual_does_not_specify_which_retained_setting_is_reset": true
+  },
+  "conclusions": [
+    "The complete stock AEB SDK tail can return in the stated GUI fixture without stubs.",
+    "The native Multiple-exposure activation path disables an existing AEB setting.",
+    "Stored Continuous selection remains present alongside AEB in these direct SDK fixtures.",
+    "Stored-state coexistence does not prove simultaneous capture operation; GUI availability and capture arbitration are separate.",
+    "A new Fn path should preserve the stock GUI predicate and reuse the complete stock SDK setter."
+  ],
+  "hardware_tested": false,
+  "firmware_modified": false
+}

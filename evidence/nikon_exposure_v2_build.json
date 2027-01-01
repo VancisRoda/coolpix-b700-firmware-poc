@@ -1,0 +1,122 @@
+{
+  "scope": "offline logical RAM composition, fixed-slot repack and container audit; no hardware test",
+  "catalog_content_sha256": "f1f5995f071c81c08fc23bd28ebfe9084ca23f84ec942585fe1b342cbcf4ca94",
+  "input_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6",
+  "output_sha256": "7f6013d89c10fa395f5c992d3f333fc329cfc54a773797e8a7b993a4fc9c458e",
+  "output_bytes": 20854528,
+  "features": [
+    {
+      "id": "exposure-alt-commit23-v2",
+      "domain": "main",
+      "journal": "patches/exposure_alt_commit23_lab_v16.json",
+      "journal_sha256": "2d1f726196bf9d7d62709bf32b0c245c4af2b23171b09fd1b4048257ed1cfdea",
+      "independent_output_sha256": "900710dde45381312a179c5b6d1d7312582b78ea3ff1efa1342a4e8ace3dd0d0",
+      "logical_changed_bytes": 2,
+      "evidence_level": "13 native context-0x20 branch cases including the real copy",
+      "effect": "Updates the alternate ordinary code table without pulling in the historical MOVW core",
+      "preparation": "Retail context-to-mode mapping and persistence remain unverified",
+      "journal_json_sha256": "280cf0b418b7587ee3f49589b767d30d37143b23267a9c1af470c87eb86bfa21"
+    },
+    {
+      "id": "exposure-core23-v2",
+      "domain": "main",
+      "journal": "patches/exposure_core23_armv5_lab_v16.json",
+      "journal_sha256": "3d22855d74940395e38ed6cc3aef37c433dec0abb3b0142dcd251b7d59276931",
+      "independent_output_sha256": "481fde4c8ee8c7ff439c20a832ecfad6305b2fd6cfa9e99cfbb6993f2f188d22",
+      "logical_changed_bytes": 166,
+      "evidence_level": "explicit_ARM926_full_PTP_calls_and_256_ordinary_and_flash_routes",
+      "effect": "Direct PTP endpoints \u00b12333 with isolated ordinary index mapping; LDR plus literal replaces the unproven MOVW instruction",
+      "preparation": "Begin at compensation zero; retained legacy \u00b120 state is not migrated; physical exposure remains unmeasured",
+      "journal_json_sha256": "ee78a4ade5f6fd18f8edd58018db8b4b560f387b45b38783557fb8ab6a14b0cf"
+    },
+    {
+      "id": "nikon-exposure-widget23-v2",
+      "domain": "runtime.data",
+      "journal": "patches/runtime_exposure23_widget_v16.json",
+      "journal_sha256": "cdb886c77a52fb5d4f970d91916f495d354162888e8b56bfe52a1c18aa2d967e",
+      "independent_output_sha256": "b94e6ee0ae90e2212459575e66b59ad542295555aed842ba085315f50fb12016",
+      "logical_changed_bytes": 2,
+      "evidence_level": "native widget selection, index handoff and complete ASCII formatting",
+      "effect": "Coordinates the actual \u00b12.3 widget labels with both ordinary commit paths",
+      "preparation": "Actual screen rendering and captured exposure still require a camera trial",
+      "journal_json_sha256": "9ac298dac633dbf6032e878a374a94584e0c30784b04e454988fa6a45c85befe"
+    },
+    {
+      "id": "nikon-firmware-label",
+      "domain": "runtime.data",
+      "journal": "patches/runtime_firmware_label_poc_v16.json",
+      "journal_sha256": "ad64f5d7ae47989e23dd53d77ce76d99acd9774a51ead11b2bbd9fbe89d103d5",
+      "independent_output_sha256": "ca064df44fd3c72155dc9db53f271876e330e8d3ec7b9cb317ee875ecb018130",
+      "logical_changed_bytes": 7,
+      "evidence_level": "bounded_runtime_repack_and_native_language_resource_getter",
+      "effect": "Changes actual English resource ID0x217 toFirmware POC v16 in initialized RAM data",
+      "preparation": "Physical English Setup menu remains unverified; all firmware version metadata staysV1.6",
+      "journal_json_sha256": "3a1a2092fa8bbda31dd4b50ee2bb00426d3e5bff34ba145c6fdac59e41bf9363"
+    }
+  ],
+  "logical_changes_by_domain": {
+    "main": 168,
+    "runtime.data": 9
+  },
+  "changed_main_payload_bytes": 1545412,
+  "runtime_expansion": {
+    "main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+    "sections": {
+      "data": {
+        "section_name": ".ROM.data",
+        "descriptor_offset": "0x1238",
+        "file_offset": "0xc2b800",
+        "compressed_bytes": 1605581,
+        "compressed_sha256": "ae05b097504cc7bcc63a3cb0437ceaa7fc0f3e03fa0404187fcc387a5f32c014",
+        "source_flags": "0x2",
+        "linked_base": "0xc0ceb800",
+        "linked_flags": "0x2a",
+        "expanded_bytes": 4086852,
+        "expanded_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+        "declared_size_and_hash_verified": true
+      },
+      "prog": {
+        "section_name": ".ROM.prog",
+        "descriptor_offset": "0x125c",
+        "file_offset": "0xdb3800",
+        "compressed_bytes": 41060,
+        "compressed_sha256": "0c55a320f6032fdfe99e6ad6f2db8752d3d4381025029617e2c72cde817b817d",
+        "source_flags": "0x1",
+        "linked_base": "0xc10d1800",
+        "linked_flags": "0x21",
+        "expanded_bytes": 63232,
+        "expanded_sha256": "891bec45b482b28970c689ea0e4f64bc946724e731990f2f3c732e3a5f01a145",
+        "declared_size_and_hash_verified": true
+      }
+    }
+  },
+  "runtime_repacking": {
+    "runtime.data": {
+      "logical_changed_bytes": 9,
+      "expanded_size_unchanged": 4086852,
+      "expanded_output_sha256": "7e6a22cd424ea30c4f3fd7b850a3e1d3ed345d82f9b1f7b34c9f4be2789c46ff",
+      "source_compressed_bytes": 1605581,
+      "repacked_bytes": 1564726,
+      "fits_original_compressed_allocation": true,
+      "expanded_roundtrip_matches_all_intended_bytes": true,
+      "unused_source_slot_tail_preserved": true
+    }
+  },
+  "shared_logical_edits": {
+    "main": {},
+    "runtime.data": {}
+  },
+  "six_record_sums_valid": true,
+  "other_five_records_identical": true,
+  "firmware_repack_roundtrip": true,
+  "profile_hash_verified": false,
+  "combined_image_hardware_tested": false,
+  "profile": null,
+  "subsequent_pinned_profile_verification": {
+    "profile": "nikon-exposure-v2",
+    "profile_sha256_matches_actual_file": true,
+    "all_current_journal_hashes_match_build": true,
+    "resolved_current_feature_set_matches_build": true
+  },
+  "portable_journal_identity_added_after_build": true
+}

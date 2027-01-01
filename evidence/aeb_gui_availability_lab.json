@@ -1,0 +1,314 @@
+{
+  "scope": "complete stock ARM926 functions in synthetic initialized RAM; no physical GUI or USB test",
+  "input_main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "instruction_or_external_call_stubs": false,
+  "program_getter": "0x1cbe94",
+  "operational_byte": "0xc1c0d330",
+  "mode_fixture": {
+    "active_byte": "0xc1c006a4",
+    "active_value": 1,
+    "mode_index_byte": "0xc1c10045",
+    "backend_byte": "0xc1cfbcd9",
+    "backend_value": 0
+  },
+  "native_program_results": [
+    {
+      "mode_index": 2,
+      "operational_status_byte": 0,
+      "active_byte": 1,
+      "native_program": 2,
+      "status_byte_reads": [],
+      "full_native_return_and_preservation": true,
+      "synthetic_mode_name": "P"
+    },
+    {
+      "mode_index": 2,
+      "operational_status_byte": 1,
+      "active_byte": 1,
+      "native_program": 2,
+      "status_byte_reads": [],
+      "full_native_return_and_preservation": true,
+      "synthetic_mode_name": "P"
+    },
+    {
+      "mode_index": 2,
+      "operational_status_byte": 2,
+      "active_byte": 1,
+      "native_program": 2,
+      "status_byte_reads": [],
+      "full_native_return_and_preservation": true,
+      "synthetic_mode_name": "P"
+    },
+    {
+      "mode_index": 4,
+      "operational_status_byte": 0,
+      "active_byte": 1,
+      "native_program": 10,
+      "status_byte_reads": [],
+      "full_native_return_and_preservation": true,
+      "synthetic_mode_name": "S"
+    },
+    {
+      "mode_index": 4,
+      "operational_status_byte": 1,
+      "active_byte": 1,
+      "native_program": 10,
+      "status_byte_reads": [],
+      "full_native_return_and_preservation": true,
+      "synthetic_mode_name": "S"
+    },
+    {
+      "mode_index": 4,
+      "operational_status_byte": 2,
+      "active_byte": 1,
+      "native_program": 10,
+      "status_byte_reads": [],
+      "full_native_return_and_preservation": true,
+      "synthetic_mode_name": "S"
+    },
+    {
+      "mode_index": 5,
+      "operational_status_byte": 0,
+      "active_byte": 1,
+      "native_program": 11,
+      "status_byte_reads": [],
+      "full_native_return_and_preservation": true,
+      "synthetic_mode_name": "A"
+    },
+    {
+      "mode_index": 5,
+      "operational_status_byte": 1,
+      "active_byte": 1,
+      "native_program": 11,
+      "status_byte_reads": [],
+      "full_native_return_and_preservation": true,
+      "synthetic_mode_name": "A"
+    },
+    {
+      "mode_index": 5,
+      "operational_status_byte": 2,
+      "active_byte": 1,
+      "native_program": 11,
+      "status_byte_reads": [],
+      "full_native_return_and_preservation": true,
+      "synthetic_mode_name": "A"
+    },
+    {
+      "mode_index": 6,
+      "operational_status_byte": 0,
+      "active_byte": 1,
+      "native_program": 12,
+      "status_byte_reads": [],
+      "full_native_return_and_preservation": true,
+      "synthetic_mode_name": "M"
+    },
+    {
+      "mode_index": 6,
+      "operational_status_byte": 1,
+      "active_byte": 1,
+      "native_program": 12,
+      "status_byte_reads": [],
+      "full_native_return_and_preservation": true,
+      "synthetic_mode_name": "M"
+    },
+    {
+      "mode_index": 6,
+      "operational_status_byte": 2,
+      "active_byte": 1,
+      "native_program": 12,
+      "status_byte_reads": [],
+      "full_native_return_and_preservation": true,
+      "synthetic_mode_name": "M"
+    }
+  ],
+  "ptp_500e_results": [
+    {
+      "mode_index": 2,
+      "operational_status_byte": 0,
+      "property_500e_value": 32784,
+      "status_byte_reads": [
+        {
+          "address": "0xc1c0d330",
+          "bytes": 1
+        }
+      ],
+      "full_native_return_and_preservation": true
+    },
+    {
+      "mode_index": 2,
+      "operational_status_byte": 1,
+      "property_500e_value": 32784,
+      "status_byte_reads": [
+        {
+          "address": "0xc1c0d330",
+          "bytes": 1
+        }
+      ],
+      "full_native_return_and_preservation": true
+    },
+    {
+      "mode_index": 2,
+      "operational_status_byte": 2,
+      "property_500e_value": 2,
+      "status_byte_reads": [
+        {
+          "address": "0xc1c0d330",
+          "bytes": 1
+        }
+      ],
+      "full_native_return_and_preservation": true
+    },
+    {
+      "mode_index": 4,
+      "operational_status_byte": 0,
+      "property_500e_value": 32784,
+      "status_byte_reads": [
+        {
+          "address": "0xc1c0d330",
+          "bytes": 1
+        }
+      ],
+      "full_native_return_and_preservation": true
+    },
+    {
+      "mode_index": 4,
+      "operational_status_byte": 1,
+      "property_500e_value": 32784,
+      "status_byte_reads": [
+        {
+          "address": "0xc1c0d330",
+          "bytes": 1
+        }
+      ],
+      "full_native_return_and_preservation": true
+    },
+    {
+      "mode_index": 4,
+      "operational_status_byte": 2,
+      "property_500e_value": 4,
+      "status_byte_reads": [
+        {
+          "address": "0xc1c0d330",
+          "bytes": 1
+        }
+      ],
+      "full_native_return_and_preservation": true
+    },
+    {
+      "mode_index": 5,
+      "operational_status_byte": 0,
+      "property_500e_value": 32784,
+      "status_byte_reads": [
+        {
+          "address": "0xc1c0d330",
+          "bytes": 1
+        }
+      ],
+      "full_native_return_and_preservation": true
+    },
+    {
+      "mode_index": 5,
+      "operational_status_byte": 1,
+      "property_500e_value": 32784,
+      "status_byte_reads": [
+        {
+          "address": "0xc1c0d330",
+          "bytes": 1
+        }
+      ],
+      "full_native_return_and_preservation": true
+    },
+    {
+      "mode_index": 5,
+      "operational_status_byte": 2,
+      "property_500e_value": 3,
+      "status_byte_reads": [
+        {
+          "address": "0xc1c0d330",
+          "bytes": 1
+        }
+      ],
+      "full_native_return_and_preservation": true
+    },
+    {
+      "mode_index": 6,
+      "operational_status_byte": 0,
+      "property_500e_value": 32784,
+      "status_byte_reads": [
+        {
+          "address": "0xc1c0d330",
+          "bytes": 1
+        }
+      ],
+      "full_native_return_and_preservation": true
+    },
+    {
+      "mode_index": 6,
+      "operational_status_byte": 1,
+      "property_500e_value": 32784,
+      "status_byte_reads": [
+        {
+          "address": "0xc1c0d330",
+          "bytes": 1
+        }
+      ],
+      "full_native_return_and_preservation": true
+    },
+    {
+      "mode_index": 6,
+      "operational_status_byte": 2,
+      "property_500e_value": 1,
+      "status_byte_reads": [
+        {
+          "address": "0xc1c0d330",
+          "bytes": 1
+        }
+      ],
+      "full_native_return_and_preservation": true
+    }
+  ],
+  "inactive_program_fixture": {
+    "mode_index": 2,
+    "operational_status_byte": 2,
+    "active_byte": 0,
+    "native_program": 0,
+    "status_byte_reads": [],
+    "full_native_return_and_preservation": true
+  },
+  "actual_ui_direct_program_calls": [
+    "0x22f010"
+  ],
+  "sdk_aeb_descriptor": {
+    "sdk_record": "0x74e3c0",
+    "six_words": [
+      "0x53",
+      "0x1def5c",
+      "0xee274",
+      "0x202190",
+      "0x0",
+      "0x0"
+    ],
+    "native_descriptor_lookup": "0x1efdb0",
+    "descriptor_id": "0x115",
+    "descriptor_address": "0x75cef8",
+    "record_bytes": 40,
+    "callback": "0x1f3cf0",
+    "callback_returns_zero": true,
+    "callback_is_a_complete_aeb_availability_validator": false,
+    "retail_normal_menu_reachability_established_by_this_probe": false
+  },
+  "conclusions": [
+    "The program getter can return P/S/A/M without operational status2.",
+    "The status2 check changes PTP property500E's result.",
+    "Its meaning as a standalone camera photo-state gate is unproven.",
+    "Mode alone is insufficient for all documented AEB interactions."
+  ],
+  "manual_constraints": {
+    "source_url": "https://download.nikonimglib.com/archive3/f2Bcf00K5wyt03AIe7t26d88ZM52/B700RM_%28En%2906.pdf#page=96",
+    "locator": "printed82 / PDF96; printed140 / PDF154",
+    "paraphrase": "AEB is unavailable in M and with self-timer, smile timer or Monochrome. Continuous, AEB and multiple exposure are mutually exclusive.",
+    "complete_native_gui_validator_identified": false
+  },
+  "hardware_tested": false,
+  "firmware_modified": false
+}

@@ -1,0 +1,101 @@
+{
+  "scope": "offline logical RAM composition, fixed-slot repack and container audit; no hardware test",
+  "catalog_content_sha256": "66e515b0f2d2926fce90b78fb57f9fcdd7e7fc63716c1a0bf08c85d1edcf833e",
+  "input_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6",
+  "output_sha256": "4561fc05358b0d2be7875778551ebb26c42b5da8db636a5df874681e4a10eeef",
+  "output_bytes": 20854528,
+  "features": [
+    {
+      "id": "exposure-halfstep30",
+      "domain": "multi",
+      "journal": "patches/exposure_halfstep30_lab_v16.json",
+      "journal_sha256": "35075fc96f707395f0f888105f346e8e1842ae3cf2f2b72cdec1d4cd4b366d7c",
+      "independent_output_sha256": "ed73dd5180514623c65847fb29cf51eada91d0d8ca8d3dce457018cce7ebafe3",
+      "logical_changed_bytes": 261,
+      "appended_content_bytes": 0,
+      "evidence_level": "explicit_ARM926_exhaustive_signed16_setter_all_byte_getter_inverse_flash_and_actual_built_widget",
+      "effect": "Coordinates thirteen half-EV positions across PTP lists, setter, getter, both ordinary commits and actual Nikon ASCII widget; flash paths are preserved",
+      "preparation": "Replaces third-EV steps; start at compensation zero. Retained off-grid codes are not migrated. Actual captured exposure and boot remain untested; no section append used",
+      "journal_json_sha256": "5f713befa06b1e6f9e04bf67699d31b4fb6c28e5d91a04dcf32b9a711d5f7922"
+    },
+    {
+      "id": "nikon-firmware-label",
+      "domain": "runtime.data",
+      "journal": "patches/runtime_firmware_label_poc_v16.json",
+      "journal_sha256": "ad64f5d7ae47989e23dd53d77ce76d99acd9774a51ead11b2bbd9fbe89d103d5",
+      "independent_output_sha256": "ca064df44fd3c72155dc9db53f271876e330e8d3ec7b9cb317ee875ecb018130",
+      "logical_changed_bytes": 7,
+      "appended_content_bytes": 0,
+      "evidence_level": "bounded_runtime_repack_and_native_language_resource_getter",
+      "effect": "Changes actual English resource ID0x217 toFirmware POC v16 in initialized RAM data",
+      "preparation": "Physical English Setup menu remains unverified; all firmware version metadata staysV1.6",
+      "journal_json_sha256": "3a1a2092fa8bbda31dd4b50ee2bb00426d3e5bff34ba145c6fdac59e41bf9363"
+    }
+  ],
+  "logical_changes_by_domain": {
+    "main": 243,
+    "runtime.data": 25
+  },
+  "changed_main_payload_bytes": 1544354,
+  "runtime_expansion": {
+    "main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+    "sections": {
+      "data": {
+        "section_name": ".ROM.data",
+        "descriptor_offset": "0x1238",
+        "file_offset": "0xc2b800",
+        "compressed_bytes": 1605581,
+        "compressed_sha256": "ae05b097504cc7bcc63a3cb0437ceaa7fc0f3e03fa0404187fcc387a5f32c014",
+        "source_flags": "0x2",
+        "linked_base": "0xc0ceb800",
+        "linked_flags": "0x2a",
+        "expanded_bytes": 4086852,
+        "expanded_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+        "declared_size_and_hash_verified": true
+      },
+      "prog": {
+        "section_name": ".ROM.prog",
+        "descriptor_offset": "0x125c",
+        "file_offset": "0xdb3800",
+        "compressed_bytes": 41060,
+        "compressed_sha256": "0c55a320f6032fdfe99e6ad6f2db8752d3d4381025029617e2c72cde817b817d",
+        "source_flags": "0x1",
+        "linked_base": "0xc10d1800",
+        "linked_flags": "0x21",
+        "expanded_bytes": 63232,
+        "expanded_sha256": "891bec45b482b28970c689ea0e4f64bc946724e731990f2f3c732e3a5f01a145",
+        "declared_size_and_hash_verified": true
+      }
+    }
+  },
+  "runtime_repacking": {
+    "runtime.data": {
+      "logical_changed_bytes": 25,
+      "expanded_output_bytes": 4086852,
+      "expanded_size_unchanged": true,
+      "expanded_output_sha256": "260a96481efedad2727e9ad020af6a4c02270a36390f7e9b63ad3b32d6009534",
+      "source_compressed_bytes": 1605581,
+      "repacked_bytes": 1564727,
+      "fits_original_compressed_allocation": true,
+      "expanded_roundtrip_matches_all_intended_bytes": true,
+      "unused_source_slot_tail_preserved": true
+    }
+  },
+  "shared_logical_edits": {
+    "main": {},
+    "runtime.data": {}
+  },
+  "six_record_sums_valid": true,
+  "other_five_records_identical": true,
+  "firmware_repack_roundtrip": true,
+  "profile_hash_verified": false,
+  "combined_image_hardware_tested": false,
+  "profile": null,
+  "subsequent_pinned_profile_verification": {
+    "profile": "nikon-exposure-v3",
+    "profile_sha256_matches_actual_file": true,
+    "all_current_journal_hashes_match_build": true,
+    "resolved_current_feature_set_matches_build": true
+  },
+  "portable_journal_identity_added_after_build": true
+}

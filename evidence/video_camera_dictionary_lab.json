@@ -1,0 +1,106 @@
+{
+  "scope": "narrow typed XML command dictionary inventory; no commands executed",
+  "main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "record_stride_bytes": 24,
+  "protocol_name": "sxc",
+  "root_pointer_location": "0x00c11270",
+  "root_dictionary": "0x00c4461c",
+  "wrappers": [
+    {
+      "name": "Set",
+      "entry_address": "0xc445a8",
+      "dictionary_child": "0xc43b0c"
+    },
+    {
+      "name": "Get",
+      "entry_address": "0xc445c0",
+      "dictionary_child": "0xc42da4"
+    },
+    {
+      "name": "Execute",
+      "entry_address": "0xc445d8",
+      "dictionary_child": "0xc42bac"
+    }
+  ],
+  "entries": [
+    {
+      "name": "CamSrCcdInfo",
+      "dictionary_id": "0x102",
+      "locations": [
+        {
+          "entry_address": "0xc42538",
+          "name_pointer": "0xc419ae",
+          "raw_type_flags": "0x9b",
+          "raw_word3": "0xffffffff",
+          "raw_word4": "0xffffffff",
+          "raw_word5": "0x2"
+        },
+        {
+          "entry_address": "0xc435a0",
+          "name_pointer": "0xc419ae",
+          "raw_type_flags": "0xa1",
+          "raw_word3": "0xffffffff",
+          "raw_word4": "0xc411ac",
+          "raw_word5": "0x1"
+        }
+      ],
+      "native_getter_address_verified": false,
+      "native_return_size_verified": false,
+      "imaging_sensor_semantics_verified": false
+    },
+    {
+      "name": "CamPhotosensorControl",
+      "dictionary_id": "0x163",
+      "locations": [
+        {
+          "entry_address": "0xc42a60",
+          "name_pointer": "0xc41628",
+          "raw_type_flags": "0x9b",
+          "raw_word3": "0xffffffff",
+          "raw_word4": "0xffffffff",
+          "raw_word5": "0x2"
+        },
+        {
+          "entry_address": "0xc444b8",
+          "name_pointer": "0xc41628",
+          "raw_type_flags": "0x8c",
+          "raw_word3": "0xffffffff",
+          "raw_word4": "0xc411ac",
+          "raw_word5": "0x1"
+        }
+      ],
+      "native_getter_address_verified": false,
+      "native_return_size_verified": false,
+      "imaging_sensor_semantics_verified": false
+    },
+    {
+      "name": "CamPhotosensorSignal",
+      "dictionary_id": "0x164",
+      "locations": [
+        {
+          "entry_address": "0xc42a78",
+          "name_pointer": "0xc41b5e",
+          "raw_type_flags": "0x9b",
+          "raw_word3": "0xffffffff",
+          "raw_word4": "0xffffffff",
+          "raw_word5": "0x2"
+        },
+        {
+          "entry_address": "0xc439d8",
+          "name_pointer": "0xc41b5e",
+          "raw_type_flags": "0xa1",
+          "raw_word3": "0xffffffff",
+          "raw_word4": "0xc411ac",
+          "raw_word5": "0x1"
+        }
+      ],
+      "native_getter_address_verified": false,
+      "native_return_size_verified": false,
+      "imaging_sensor_semantics_verified": false
+    }
+  ],
+  "interpretation": "Names and XML dictionary IDs only; neither a callable getter nor a typed imaging-sensor result is established",
+  "camera_queries_executed": 0,
+  "untyped_property_bytes_serialized": 0,
+  "sensor_mode_patch_based_on_dictionary": false
+}

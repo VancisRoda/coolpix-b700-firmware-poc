@@ -1,0 +1,307 @@
+{
+  "scope": "offline LCD/EVF-associated .data/.prog initialization and context veneers; no sensor startup",
+  "main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "data_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+  "prog_sha256": "891bec45b482b28970c689ea0e4f64bc946724e731990f2f3c732e3a5f01a145",
+  "registry_count_after_initializer": 2,
+  "initialized_contexts": [
+    {
+      "context_id": 0,
+      "device_name": "JDI_30_92RGBW_LCD",
+      "registry_record": "0xc10d1354",
+      "display_associated_context": "0xc10d12c8",
+      "fallback_height_field_0x38": 480,
+      "fallback_width_field_0x3c": 640,
+      "configuration_table_pointer_0x28": "0xc10cf138",
+      "geometry_source_pointer_0x48": "0xc10cf1c4"
+    },
+    {
+      "context_id": 16,
+      "device_name": "CFM_02_VGA_EVF",
+      "registry_record": "0xc10d1404",
+      "display_associated_context": "0xc10d138c",
+      "fallback_height_field_0x38": 480,
+      "fallback_width_field_0x3c": 640,
+      "configuration_table_pointer_0x28": "0xc10cf204",
+      "geometry_source_pointer_0x48": "0xc10cf290"
+    }
+  ],
+  "geometry_selector_cases": [
+    {
+      "mode_id": 1,
+      "static_geometry": [
+        640,
+        480
+      ],
+      "initialized_context_geometry": [
+        640,
+        480
+      ],
+      "context_id_for_descriptor_flags": 0,
+      "initialized_output_phase_words": [
+        [
+          3510796,
+          0,
+          3,
+          0,
+          0,
+          0,
+          2031677,
+          65537
+        ],
+        [
+          3510796,
+          0,
+          3,
+          0,
+          0,
+          0,
+          2031677,
+          1
+        ]
+      ]
+    },
+    {
+      "mode_id": 5,
+      "static_geometry": [
+        640,
+        480
+      ],
+      "initialized_context_geometry": [
+        640,
+        480
+      ],
+      "context_id_for_descriptor_flags": 16,
+      "initialized_output_phase_words": [
+        [
+          4297197,
+          0,
+          262152,
+          2949165,
+          0,
+          0,
+          2949175,
+          65536
+        ],
+        [
+          4297197,
+          0,
+          262152,
+          2949165,
+          0,
+          0,
+          2949175,
+          1
+        ]
+      ]
+    },
+    {
+      "mode_id": 6,
+      "static_geometry": [
+        1024,
+        768
+      ],
+      "initialized_context_geometry": [
+        640,
+        480
+      ],
+      "context_id_for_descriptor_flags": 16,
+      "initialized_output_phase_words": [
+        [
+          4297197,
+          0,
+          262152,
+          2949165,
+          0,
+          0,
+          2949175,
+          65536
+        ],
+        [
+          4297197,
+          0,
+          262152,
+          2949165,
+          0,
+          0,
+          2949175,
+          1
+        ]
+      ]
+    },
+    {
+      "mode_id": 13,
+      "static_geometry": [
+        1280,
+        720
+      ],
+      "initialized_context_geometry": [
+        1280,
+        720
+      ],
+      "context_id_for_descriptor_flags": null,
+      "initialized_output_phase_words": [
+        [
+          6755053,
+          0,
+          5,
+          0,
+          0,
+          0,
+          40,
+          0
+        ],
+        [
+          6755053,
+          0,
+          5,
+          0,
+          0,
+          0,
+          40,
+          1
+        ]
+      ]
+    },
+    {
+      "mode_id": 14,
+      "static_geometry": [
+        1280,
+        720
+      ],
+      "initialized_context_geometry": [
+        1280,
+        720
+      ],
+      "context_id_for_descriptor_flags": null,
+      "initialized_output_phase_words": [
+        [
+          8106733,
+          0,
+          5,
+          0,
+          0,
+          0,
+          40,
+          0
+        ],
+        [
+          8106733,
+          0,
+          5,
+          0,
+          0,
+          0,
+          40,
+          0
+        ]
+      ]
+    },
+    {
+      "mode_id": 23,
+      "static_geometry": [
+        1280,
+        720
+      ],
+      "initialized_context_geometry": [
+        1280,
+        720
+      ],
+      "context_id_for_descriptor_flags": null,
+      "initialized_output_phase_words": [
+        [
+          6755053,
+          0,
+          5,
+          0,
+          0,
+          0,
+          40,
+          0
+        ],
+        [
+          6755053,
+          0,
+          5,
+          0,
+          0,
+          0,
+          40,
+          1
+        ]
+      ]
+    },
+    {
+      "mode_id": 24,
+      "static_geometry": [
+        1280,
+        720
+      ],
+      "initialized_context_geometry": [
+        1280,
+        720
+      ],
+      "context_id_for_descriptor_flags": null,
+      "initialized_output_phase_words": [
+        [
+          8106733,
+          0,
+          5,
+          0,
+          0,
+          0,
+          40,
+          0
+        ],
+        [
+          8106733,
+          0,
+          5,
+          0,
+          0,
+          0,
+          40,
+          0
+        ]
+      ]
+    },
+    {
+      "mode_id": 32,
+      "static_geometry": [
+        640,
+        480
+      ],
+      "initialized_context_geometry": [
+        640,
+        480
+      ],
+      "context_id_for_descriptor_flags": 0,
+      "initialized_output_phase_words": [
+        [
+          3535472,
+          0,
+          196613,
+          1048592,
+          0,
+          0,
+          1048595,
+          65537
+        ],
+        [
+          3535472,
+          0,
+          196613,
+          1048592,
+          0,
+          0,
+          1048595,
+          1
+        ]
+      ]
+    }
+  ],
+  "context_role_correction": "Record names identify LCD and EVF; these are not established sensor readout configurations",
+  "runtime_context_during_recording_observed": false,
+  "sensor_register_configuration_validated": false,
+  "open_gate_implemented": false
+}

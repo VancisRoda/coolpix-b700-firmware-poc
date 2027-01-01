@@ -1,0 +1,93 @@
+{
+  "scope": "complete local ARM calls including real prologues, dispatch, helpers and epilogues",
+  "external_call_stubs_used": false,
+  "camera_accessed": false,
+  "rows": [
+    {
+      "stock_request_and_readback": 2000,
+      "candidate_request_and_readback": 2333,
+      "stock_compact_code": 20,
+      "candidate_compact_code": 23
+    },
+    {
+      "stock_request_and_readback": 1666,
+      "candidate_request_and_readback": 1666,
+      "stock_compact_code": 17,
+      "candidate_compact_code": 17
+    },
+    {
+      "stock_request_and_readback": 1333,
+      "candidate_request_and_readback": 1333,
+      "stock_compact_code": 13,
+      "candidate_compact_code": 13
+    },
+    {
+      "stock_request_and_readback": 1000,
+      "candidate_request_and_readback": 1000,
+      "stock_compact_code": 10,
+      "candidate_compact_code": 10
+    },
+    {
+      "stock_request_and_readback": 666,
+      "candidate_request_and_readback": 666,
+      "stock_compact_code": 7,
+      "candidate_compact_code": 7
+    },
+    {
+      "stock_request_and_readback": 333,
+      "candidate_request_and_readback": 333,
+      "stock_compact_code": 3,
+      "candidate_compact_code": 3
+    },
+    {
+      "stock_request_and_readback": 0,
+      "candidate_request_and_readback": 0,
+      "stock_compact_code": 0,
+      "candidate_compact_code": 0
+    },
+    {
+      "stock_request_and_readback": -333,
+      "candidate_request_and_readback": -333,
+      "stock_compact_code": -3,
+      "candidate_compact_code": -3
+    },
+    {
+      "stock_request_and_readback": -666,
+      "candidate_request_and_readback": -666,
+      "stock_compact_code": -7,
+      "candidate_compact_code": -7
+    },
+    {
+      "stock_request_and_readback": -1000,
+      "candidate_request_and_readback": -1000,
+      "stock_compact_code": -10,
+      "candidate_compact_code": -10
+    },
+    {
+      "stock_request_and_readback": -1333,
+      "candidate_request_and_readback": -1333,
+      "stock_compact_code": -13,
+      "candidate_compact_code": -13
+    },
+    {
+      "stock_request_and_readback": -1666,
+      "candidate_request_and_readback": -1666,
+      "stock_compact_code": -17,
+      "candidate_compact_code": -17
+    },
+    {
+      "stock_request_and_readback": -2000,
+      "candidate_request_and_readback": -2333,
+      "stock_compact_code": -20,
+      "candidate_compact_code": -23
+    }
+  ],
+  "all_thirteen_calls_return_and_roundtrip": true,
+  "zero_common_getter_path_writes_zero": true,
+  "signed16_input_extension_verified": true,
+  "only_expected_state_output_pointer_flag_and_stack_writes": true,
+  "callee_saved_registers_and_stack_restored": true,
+  "r1_r3_are_scratch_and_not_consumed_in_common_setter_tail": true,
+  "full_usb_dispatcher_and_persisted_state_not_emulated": true,
+  "physical_exposure_verified": false
+}

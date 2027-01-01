@@ -1,0 +1,42 @@
+{
+  "scope": "selected exposure controls and local data-flow observations; not a complete firmware function map",
+  "main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "entries": [
+    {"address": "0x10bb0c", "kind": "function", "role": "PTP property setter dispatcher; 0x5010 path writes ordinary compact compensation", "verification": "complete native call emulated"},
+    {"address": "0x10b12c", "kind": "function", "role": "PTP property getter dispatcher; 0x5010 path returns ordinary compensation", "verification": "complete native call emulated including zero"},
+    {"address": "0x682dd8", "kind": "helper", "role": "sign extend low sixteen bits of r2", "verification": "executed within complete setter"},
+    {"address": "0x174960", "kind": "function", "role": "ordinary compact compensation to thirteen-position index", "verification": "all256 signed-byte inputs compared"},
+    {"address": "0x174968", "kind": "shared_body", "role": "stock compact-code inverse body also used by flash entry", "verification": "flash regression identified in historical candidate"},
+    {"address": "0x1749fc", "kind": "function", "role": "ordinary thirteen-position index to compact code setter", "verification": "all13 positions emulated"},
+    {"address": "0x174a28", "kind": "function", "role": "separate state+0x2d inverse entry sharing0x174968; flash compensation context", "verification": "all256 routes and condition flags preserved by isolated core"},
+    {"address": "0x174a34", "kind": "function", "role": "separate index setter using adjacent unmodified twelve-byte table", "verification": "static instruction and table-pointer observation"},
+    {"address": "0x16fa08", "kind": "helper", "role": "store byte r0 at ordinary state pointer plus offset r2", "verification": "native instructions; no application trigger in this helper"},
+    {"address": "0x1dbb5c", "kind": "instruction_slice", "role": "call ordinary inverse getter then store GUI index at state+0x99", "verification": "native handoff emulated"},
+    {"address": "0x1d191c", "kind": "instruction_slice", "role": "GUI index load followed by ordinary generic setter", "verification": "static instruction observation"},
+    {"address": "0x1d1934", "kind": "selected_branch", "role": "context0x20 alternate commit copies52-byte code table, stores cached index and compact code", "verification": "all13 native branch paths emulated"},
+    {"address": "0x230f2c", "kind": "instruction_slice", "role": "native actual RAM widget row lookup and ASCII formatting", "verification": "all13 labels selected and formatted with actual library"},
+    {"address": "0x4421d0", "kind": "helper", "role": "increment widget loop index and compare against13", "verification": "executed within widget probe"},
+    {"address": "0x678674", "kind": "function", "role": "Nikon runtime language resource getter", "verification": "actual AEB and Auto-off resources tested in all37 language slots"},
+    {"address": "0x6786b4", "kind": "helper", "role": "runtime language selector used by native resource getter", "verification": "executed within getter"},
+    {"address": "0xe80f4", "kind": "thunk", "role": "branch to AEB current-setting getter0x140448", "verification": "native branch observation"},
+    {"address": "0x140448", "kind": "function", "role": "current AEB setting from enabled, shot-count and spacing state", "verification": "executed within complete AEB setting/apply call"},
+    {"address": "0x140494", "kind": "function", "role": "current-frame AEB signed offset lookup for three-frame sequences", "verification": "all256 frame-byte values checked"},
+    {"address": "0x1404ec", "kind": "function", "role": "AEB command setter and combined AEB/ordinary compensation image-state update", "verification": "complete native call emulated without stubs"},
+    {"address": "0x140590", "kind": "function", "role": "reset AEB frame index and recompute combined local state", "verification": "instruction/data-flow observation; callers often conditional reset paths"},
+    {"address": "0x1405b4", "kind": "function", "role": "compute combined AEB and ordinary compact value and sign extend", "verification": "instruction/data-flow observation"},
+    {"address": "0x155454", "kind": "instruction_slice", "role": "copy applied state byte0xc1cecc5c into parameter block+0x71", "verification": "local slice emulated; later object handoff unproven"},
+    {"address": "0x193004", "kind": "instruction_slice", "role": "second parameter-builder copy into block+0x71", "verification": "local slice emulated; later object handoff unproven"},
+    {"address": "0x43a2f8", "kind": "function", "role": "copy an input parameter structure into shared root; source+0x71 reaches root+0xcc", "verification": "static full function plus local copy slice"},
+    {"address": "0x43bea8", "kind": "function", "role": "copy another input parameter structure into shared root; source+0x71 reaches root+0xd1", "verification": "actual entry corrected from misleading nearby0x43bcbc boundary"},
+    {"address": "0x4431e0", "kind": "function", "role": "state-dependent signed adjustment before numeric scaling", "verification": "complete fallback route emulated under explicit neutral fixture"},
+    {"address": "0x43f290", "kind": "function", "role": "read root+0xd1, adjust, bound to[-30,30], table-scale quantity", "verification": "89 complete calls in both multiply/divide directions"},
+    {"address": "0x4e1b9c", "kind": "instruction_slice", "role": "read root+0xd1 and pack its low eight bits into output word+0x4f8", "verification": "all89 signed test inputs preserved in packet field"}
+  ],
+  "unresolved": [
+    "actual photo exposure and active screen behavior",
+    "retained legacy compact20 migration",
+    "retail shooting modes associated with context0x20",
+    "continuous object linkage from the earlier parameter builders to root+0xcc or root+0xd1",
+    "actual runtime branch of the later adjustment helper"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "variant": "exposure-core23-armv5-lab",
+  "scope": "complete native PTP calls and index routes under explicit ARM926 emulator CPU",
+  "emulator_cpu_model": "ARM926",
+  "actual_camera_main_cpu_identity_established": false,
+  "new_instructions_use_stock_seen_A32_forms": true,
+  "previous_MOVW_candidate_rejected_by_ARM926_negative_control": true,
+  "getter_constant_load": {
+    "instruction_address": "0x10b4f4",
+    "form": "ldr r0,[pc,#0x8a8]",
+    "literal_address": "0x10bda4",
+    "literal_value": 2333
+  },
+  "all13_complete_ptp_calls_pass": true,
+  "canonical_results": [
+    {
+      "request_and_getter_value": 2333,
+      "compact_code": 23
+    },
+    {
+      "request_and_getter_value": 1666,
+      "compact_code": 17
+    },
+    {
+      "request_and_getter_value": 1333,
+      "compact_code": 13
+    },
+    {
+      "request_and_getter_value": 1000,
+      "compact_code": 10
+    },
+    {
+      "request_and_getter_value": 666,
+      "compact_code": 7
+    },
+    {
+      "request_and_getter_value": 333,
+      "compact_code": 3
+    },
+    {
+      "request_and_getter_value": 0,
+      "compact_code": 0
+    },
+    {
+      "request_and_getter_value": -333,
+      "compact_code": -3
+    },
+    {
+      "request_and_getter_value": -666,
+      "compact_code": -7
+    },
+    {
+      "request_and_getter_value": -1000,
+      "compact_code": -10
+    },
+    {
+      "request_and_getter_value": -1333,
+      "compact_code": -13
+    },
+    {
+      "request_and_getter_value": -1666,
+      "compact_code": -17
+    },
+    {
+      "request_and_getter_value": -2333,
+      "compact_code": -23
+    }
+  ],
+  "all256_ordinary_index_and_condition_flag_routes_pass": true,
+  "all256_flash_index_and_condition_flag_routes_match_stock": true,
+  "invalid_input_samples_rejected": true,
+  "generated_instruction_audit": [
+    {
+      "address": "0x10bd38",
+      "mnemonic": "ldr",
+      "operands": "r1, [pc, #0x3c]"
+    },
+    {
+      "address": "0x10bd3c",
+      "mnemonic": "mov",
+      "operands": "r0, #0"
+    },
+    {
+      "address": "0x10bd40",
+      "mnemonic": "ldr",
+      "operands": "r3, [r1, r0, lsl #2]"
+    },
+    {
+      "address": "0x10bd44",
+      "mnemonic": "cmp",
+      "operands": "r2, r3"
+    },
+    {
+      "address": "0x10bd48",
+      "mnemonic": "beq",
+      "operands": "#0x10bd60"
+    },
+    {
+      "address": "0x10bd4c",
+      "mnemonic": "add",
+      "operands": "r0, r0, #1"
+    },
+    {
+      "address": "0x10bd50",
+      "mnemonic": "cmp",
+      "operands": "r0, #0xd"
+    },
+    {
+      "address": "0x10bd54",
+      "mnemonic": "blo",
+      "operands": "#0x10bd40"
+    },
+    {
+      "address": "0x10bd58",
+      "mnemonic": "mvn",
+      "operands": "r4, #0"
+    },
+    {
+      "address": "0x10bd5c",
+      "mnemonic": "b",
+      "operands": "#0x10bde4"
+    },
+    {
+      "address": "0x10bd60",
+      "mnemonic": "cmp",
+      "operands": "r0, #6"
+    },
+    {
+      "address": "0x10bd64",
+      "mnemonic": "moveq",
+      "operands": "r0, #0"
+    },
+    {
+      "address": "0x10bd68",
+      "mnemonic": "beq",
+      "operands": "#0x10bde8"
+    },
+    {
+      "address": "0x10bd6c",
+      "mnemonic": "subhi",
+      "operands": "r0, r0, #1"
+    },
+    {
+      "address": "0x10bd70",
+      "mnemonic": "ldr",
+      "operands": "r1, [pc, #8]"
+    },
+    {
+      "address": "0x10bd74",
+      "mnemonic": "ldrsb",
+      "operands": "r0, [r1, r0]"
+    },
+    {
+      "address": "0x10bd78",
+      "mnemonic": "b",
+      "operands": "#0x10bde8"
+    },
+    {
+      "address": "0x10bd84",
+      "mnemonic": "ldr",
+      "operands": "r1, [pc, #0x14]"
+    },
+    {
+      "address": "0x10bd88",
+      "mnemonic": "ldrsb",
+      "operands": "r0, [r1, #0x9b]"
+    },
+    {
+      "address": "0x10bd8c",
+      "mnemonic": "cmp",
+      "operands": "r0, #0x17"
+    },
+    {
+      "address": "0x10bd90",
+      "mnemonic": "moveq",
+      "operands": "r0, #0x14"
+    },
+    {
+      "address": "0x10bd94",
+      "mnemonic": "cmn",
+      "operands": "r0, #0x17"
+    },
+    {
+      "address": "0x10bd98",
+      "mnemonic": "mvneq",
+      "operands": "r0, #0x13"
+    },
+    {
+      "address": "0x10bd9c",
+      "mnemonic": "b",
+      "operands": "#0x174968"
+    },
+    {
+      "address": "0x10b4f4",
+      "mnemonic": "ldr",
+      "operands": "r0, [pc, #0x8a8]"
+    },
+    {
+      "address": "0x174960",
+      "mnemonic": "b",
+      "operands": "#0x10bd84"
+    }
+  ],
+  "changed_main_payload_bytes": 166,
+  "candidate_main_sha256": "7e10de38622f7a94a09163adc9ad788eef324956ea5926c94fcac653e6ee3a0f",
+  "external_call_stubs_used": false,
+  "installed_on_camera": false,
+  "physical_exposure_verified": false
+}

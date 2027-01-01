@@ -1,0 +1,116 @@
+{
+  "scope": "standalone Fn GUI v2, typed fixed-gap append and bounded repack; no boot test",
+  "journal": "patches/fn_aeb_shortcut_gui_v2_lab_v16.json",
+  "journal_sha256": "1eeca3a781242bf8ac08b174a25740a95136a9f77b0e96b5784d63fecd61cb58",
+  "input_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6",
+  "output_sha256": "3798fec92633e600e3a2fc97408c65c22452bda4006641a8115c4267614f329f",
+  "output_bytes": 20854528,
+  "six_record_sums_valid": true,
+  "other_five_records_identical": true,
+  "runtime_repacking": {
+    "runtime.data": {
+      "logical_changed_bytes": 0,
+      "expanded_output_bytes": 4087464,
+      "expanded_size_unchanged": false,
+      "expanded_output_sha256": "0f6bc57ac35ba188e52384405fcdef309cb6ba5972363c746bd3e8a106ade464",
+      "source_compressed_bytes": 1605581,
+      "repacked_bytes": 1565006,
+      "fits_original_compressed_allocation": true,
+      "expanded_roundtrip_matches_all_intended_bytes": true,
+      "unused_source_slot_tail_preserved": true
+    },
+    "layout_extensions": {
+      "scope": "typed append-only allocation in original fixed layout; data repack still required",
+      "section_descriptors_verified": 44,
+      "baseline_secinfo_sha256": "3e791874e8d7627b0846e7702b9f8231913afc47477c31d1cb7b99b6d482b870",
+      "allowed_main_ranges": [
+        [
+          4352,
+          4356
+        ],
+        [
+          4604,
+          4608
+        ],
+        [
+          4928,
+          4932
+        ],
+        [
+          6556572,
+          6556884
+        ]
+      ],
+      "modified_runtime_sections": [
+        "data"
+      ],
+      "expanded_lengths": {
+        "data": 4087464,
+        "prog": 63232
+      },
+      "extensions": {
+        "text": {
+          "original_linked_end": "0x700b9c",
+          "new_linked_end": "0x700cd4",
+          "original_bytes": 6550428,
+          "expanded_bytes": 6550740,
+          "appended_region_bytes": 312,
+          "next_fixed_section": ".rodata",
+          "next_fixed_address": "0x701000",
+          "remaining_gap_bytes": 812,
+          "unallocated_gap_bytes_zero_filled": 0,
+          "identical_shared_byte_count": 0,
+          "allocations": [
+            {
+              "owner": "fn-aeb-gui-v2",
+              "relative_offset": 0,
+              "bytes": 312,
+              "linked_address": "0x700b9c",
+              "content_sha256": "c552182b6fd966d561e82e80f155e8fcdb44108ee3ea6d7238c25c332845cea4"
+            }
+          ],
+          "nand": {
+            "sector_bytes": 512,
+            "source_transfer_unit_bytes": 512,
+            "transfer_unit_evidence": "IPL0x3444..0x3454 computes (ROM length+511)>>9",
+            "physical_nand_page_geometry_verified": false,
+            "rounded_source_end_before": "0x640c00",
+            "rounded_source_end_after": "0x640e00",
+            "added_sector_count": 1,
+            "added_source_transfer_units": 1,
+            "rounded_read_within_fixed_next_source": true
+          }
+        },
+        "data": {
+          "original_linked_end": "0xc10d1444",
+          "new_linked_end": "0xc10d16a8",
+          "original_bytes": 4086852,
+          "expanded_bytes": 4087464,
+          "appended_region_bytes": 612,
+          "next_fixed_section": ".prog",
+          "next_fixed_address": "0xc10d1800",
+          "remaining_gap_bytes": 344,
+          "unallocated_gap_bytes_zero_filled": 0,
+          "identical_shared_byte_count": 0,
+          "allocations": [
+            {
+              "owner": "fn-aeb-gui-v2",
+              "relative_offset": 0,
+              "bytes": 612,
+              "linked_address": "0xc10d1444",
+              "content_sha256": "f7edb777f233d06942086804c1c57f54e2d7391ee1c3ec13e2b26b55f53a62eb"
+            }
+          ],
+          "compressed_length_update_deferred_to_repacker": true,
+          "old_logical_prefix_preserved": true
+        }
+      },
+      "main_length_unchanged": true,
+      "outside_owned_main_ranges_preserved": true,
+      "all_unallocated_runtime_sections_preserved": true,
+      "hardware_boot_verified": false
+    }
+  },
+  "firmware_repack_roundtrip": true,
+  "installed_on_camera": false
+}

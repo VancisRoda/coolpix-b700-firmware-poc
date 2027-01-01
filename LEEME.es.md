@@ -1,9 +1,17 @@
-# 🔬 COOLPIX B700: prueba de modificación del firmware V1.6
+# 🔬 COOLPIX B700: laboratorio de modificaciones V1.6
 
 **Una B700 física aceptó dos actualizaciones V1.6 modificadas y arrancó. La segunda cambió una ruta de control activa: al pedir +1⅔ EV por USB, ahora devuelve +2 EV; con la V1.6 oficial devolvía +1⅔ EV. El menú sigue limitado a ±2 EV.** Es una prueba funcional del parche, todavía sin ampliación práctica de exposición.
 
 > [!CAUTION]
 > **Es una mala idea probarlo en una cámara que quieras conservar.** Un firmware modificado puede dejarla inutilizable y no tenemos recuperación comprobada para la B700. Antes de instalarlo tenés que estar dispuesto a perder el equipo completo. No existe un porcentaje fiable de brickeo: una instalación exitosa no mide la seguridad para otras cámaras. [Riesgos](docs/RISKS.md).
+
+## Nueva base modular
+
+El [generador modular](docs/MODPACK.md) combina cambios de exposición y su widget Nikon real, mayor espaciado AEB, apagado de 60 minutos con recursos localizados y una rama nominal de bitrate 4K. Incluye una escala con extremos ±2⅓ y otra de [±3 EV en pasos de medio EV](docs/EXPOSURE_HALFSTEP30_LAB.md). Los perfiles conservaron la ruta inversa del flash y pasaron pruebas de instrucciones y recursos sobre sus archivos reales. **Todavía no se instalaron en la cámara.**
+
+También se integró un décimo destino Fn para AEB que utiliza las restricciones del menú original y pasó llamadas SDK completas. Está en Fn v2 y Toolbox v3/v4. El menú MODS con varias funciones y el vídeo 1280 × 960/30 con más campo vertical siguen en desarrollo. El cambio de tamaño del encoder por sí solo estira la fuente y no cumple ese objetivo.
+
+El [informe de investigación](docs/RESEARCH_REPORT.md) reúne resultados y correcciones. Las [secciones RAM](docs/RUNTIME_SECTIONS.md), el [laboratorio de exposición](docs/EXPOSURE_FEATURES_LAB.md), el [de menús](docs/MENU_MODS_LAB.md), el [de vídeo](docs/VIDEO_RESEARCH_LAB.md) y el [atlas parcial](docs/FUNCTION_ATLAS.md) permiten revisar cada camino y su evidencia. Se conservaron las variantes anteriores, incluido el fallo de compensación del flash y la instrucción rechazada en el control ARM926; el catálogo las marca como superadas.
 
 ## Resultado comprobado
 

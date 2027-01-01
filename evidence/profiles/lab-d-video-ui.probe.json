@@ -1,0 +1,141 @@
+{
+  "scope": "instructions from the actual combined image; synthetic state and explicit scene-predicate stub",
+  "checks": {
+    "complete_exposure_calls": [
+      {
+        "requested": 2000,
+        "compact_code": 20,
+        "readback": 2000
+      },
+      {
+        "requested": 1666,
+        "compact_code": 17,
+        "readback": 1666
+      },
+      {
+        "requested": 1333,
+        "compact_code": 13,
+        "readback": 1333
+      },
+      {
+        "requested": 1000,
+        "compact_code": 10,
+        "readback": 1000
+      },
+      {
+        "requested": 666,
+        "compact_code": 7,
+        "readback": 666
+      },
+      {
+        "requested": 333,
+        "compact_code": 3,
+        "readback": 333
+      },
+      {
+        "requested": 0,
+        "compact_code": 0,
+        "readback": 0
+      },
+      {
+        "requested": -333,
+        "compact_code": -3,
+        "readback": -333
+      },
+      {
+        "requested": -666,
+        "compact_code": -7,
+        "readback": -666
+      },
+      {
+        "requested": -1000,
+        "compact_code": -10,
+        "readback": -1000
+      },
+      {
+        "requested": -1333,
+        "compact_code": -13,
+        "readback": -1333
+      },
+      {
+        "requested": -1666,
+        "compact_code": -17,
+        "readback": -1666
+      },
+      {
+        "requested": -2000,
+        "compact_code": -20,
+        "readback": -2000
+      }
+    ],
+    "aeb_compensation_cases": 156,
+    "aeb_combined_compact_range": [
+      -30,
+      30
+    ],
+    "auto_off_routes": [
+      {
+        "index": 0,
+        "seconds": 30,
+        "timer_units": 1
+      },
+      {
+        "index": 1,
+        "seconds": 60,
+        "timer_units": 2
+      },
+      {
+        "index": 2,
+        "seconds": 300,
+        "timer_units": 10
+      },
+      {
+        "index": 3,
+        "seconds": 1800,
+        "timer_units": 60
+      }
+    ],
+    "video_selector_cases": 56,
+    "video_pipeline_cases": [
+      {
+        "region_flag": 0,
+        "quality_percentage": 100,
+        "input_rate_kbit_s": 95000,
+        "recorder_rate_kbit_s": 95000,
+        "encoder_structure_rate_kbit_s": 95000,
+        "mux_video_bytes_per_s": 11875000,
+        "argument_to_encoder_rate_setter_kbit_s": 91200,
+        "encoder_width_test": 3840,
+        "frame_timebase_test": [
+          30000,
+          30000
+        ]
+      },
+      {
+        "region_flag": 1,
+        "quality_percentage": 100,
+        "input_rate_kbit_s": 64000,
+        "recorder_rate_kbit_s": 64000,
+        "encoder_structure_rate_kbit_s": 64000,
+        "mux_video_bytes_per_s": 8000000,
+        "argument_to_encoder_rate_setter_kbit_s": 61440,
+        "encoder_width_test": 3840,
+        "frame_timebase_test": [
+          30000,
+          30000
+        ]
+      }
+    ],
+    "identifying_string_bytes_present": true
+  },
+  "camera_accessed": false,
+  "combined_image_boot_verified": false,
+  "physical_exposure_or_video_measured": false,
+  "active_camera_menu_rendering_verified": false,
+  "profile": "lab-d-video-ui",
+  "features": [
+    "ui-lab-label",
+    "video-rate95"
+  ],
+  "candidate_sha256": "b84da4be9e04131d924bb4ed7a5e3d5644af485c8974d64366a332fef8dff035"
+}

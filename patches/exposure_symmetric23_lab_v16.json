@@ -1,0 +1,127 @@
+{
+  "target": "COOLPIX B700 official V1.6 firmware.bin",
+  "purpose": "UNFLASHED coherent +/-2333 PTP and +/-23 menu/overlay endpoints; replaces +/-2000 inputs",
+  "expected_output_sha256": "7fe90cc338ee31d74822fe8388c02b91614d1a7744ae12d95c4384d90518ccf8",
+  "patches": [
+    {
+      "offset": "0x4bd38",
+      "expected": "002052e22800000ad4019fe5002052e00300a0032500000a002052e00700a0032200000a610000eb0a00a0031f00000aac019fe5002052e00d00a0031b00000a002052e01100a0031800000a570000eb1400a0031500000afa2e92e21300e0031200000a510000eb1000e0030f00000a6c019fe5002052e00c00e0030b00000a002052e00900e0030800000a470000eb0600e0030500000a44019fe5000052e10040e0130200e0030000000a",
+      "replacement": "3c109fe50000a0e3003191e7030052e10400000a010080e20d0050e3f9ffff3a0040e0e3200000ea060050e30000a0031e00000a0100408208109fe5d00091e11a0000ea44d27400328b74000000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e10000a0e1"
+    },
+    {
+      "offset": "0x685d2a",
+      "expected": "d0070000",
+      "replacement": "1d090000"
+    },
+    {
+      "offset": "0x685d5a",
+      "expected": "30f8ffff",
+      "replacement": "e3f6ffff"
+    },
+    {
+      "offset": "0x68d244",
+      "expected": "d0070000",
+      "replacement": "1d090000"
+    },
+    {
+      "offset": "0x68d274",
+      "expected": "30f8ffff",
+      "replacement": "e3f6ffff"
+    },
+    {
+      "offset": "0x688b32",
+      "expected": "14",
+      "replacement": "17"
+    },
+    {
+      "offset": "0x688b3d",
+      "expected": "ec",
+      "replacement": "e9"
+    },
+    {
+      "offset": "0x4b480",
+      "expected": "030050e2",
+      "replacement": "060050e3"
+    },
+    {
+      "offset": "0x4b498",
+      "expected": "030050e2",
+      "replacement": "060050e2"
+    },
+    {
+      "offset": "0x4b4f4",
+      "expected": "7d0ea0e3",
+      "replacement": "1d0900e3"
+    },
+    {
+      "offset": "0x4bf2c",
+      "expected": "30f8ffff",
+      "replacement": "e3f6ffff"
+    },
+    {
+      "offset": "0xb49a4",
+      "expected": "030050e2",
+      "replacement": "060050e3"
+    },
+    {
+      "offset": "0xb49bc",
+      "expected": "030050e2",
+      "replacement": "060050e2"
+    },
+    {
+      "offset": "0x16e7bc",
+      "expected": "030050e2",
+      "replacement": "060050e2"
+    },
+    {
+      "offset": "0x16e7c4",
+      "expected": "280090e2",
+      "replacement": "2e0090e2"
+    },
+    {
+      "offset": "0x16e7cc",
+      "expected": "030050e2",
+      "replacement": "060050e2"
+    },
+    {
+      "offset": "0x6ddeb8",
+      "expected": "2b0032002e003000",
+      "replacement": "2b0032002e003300"
+    },
+    {
+      "offset": "0x6f0d1e",
+      "expected": "2b0032002e003000",
+      "replacement": "2b0032002e003300"
+    },
+    {
+      "offset": "0x6f0da0",
+      "expected": "2b0032002e003000",
+      "replacement": "2b0032002e003300"
+    },
+    {
+      "offset": "0x6fce40",
+      "expected": "2b0032002e003000",
+      "replacement": "2b0032002e003300"
+    },
+    {
+      "offset": "0x6ddf26",
+      "expected": "2d0032002e003000",
+      "replacement": "2d0032002e003300"
+    },
+    {
+      "offset": "0x6f0d8c",
+      "expected": "2d0032002e003000",
+      "replacement": "2d0032002e003300"
+    },
+    {
+      "offset": "0x6f0e18",
+      "expected": "2d0032002e003000",
+      "replacement": "2d0032002e003300"
+    },
+    {
+      "offset": "0x6fceae",
+      "expected": "2d0032002e003000",
+      "replacement": "2d0032002e003300"
+    }
+  ]
+}

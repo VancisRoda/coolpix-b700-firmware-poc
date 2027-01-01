@@ -1,0 +1,1043 @@
+{
+  "scope": "in-memory Fn index-routing experiment; incomplete and not buildable as a full UI feature",
+  "emulated_cpu": "ARM926",
+  "assignment_setter_getter_cases": [
+    {
+      "button_selector": 0,
+      "stored_index": 0,
+      "property_id": "0x12f",
+      "candidate_frame": 1
+    },
+    {
+      "button_selector": 0,
+      "stored_index": 1,
+      "property_id": "0x130",
+      "candidate_frame": 2
+    },
+    {
+      "button_selector": 0,
+      "stored_index": 2,
+      "property_id": "0x131",
+      "candidate_frame": 3
+    },
+    {
+      "button_selector": 0,
+      "stored_index": 3,
+      "property_id": "0x132",
+      "candidate_frame": 4
+    },
+    {
+      "button_selector": 0,
+      "stored_index": 4,
+      "property_id": "0x133",
+      "candidate_frame": 5
+    },
+    {
+      "button_selector": 0,
+      "stored_index": 5,
+      "property_id": "0x134",
+      "candidate_frame": 6
+    },
+    {
+      "button_selector": 0,
+      "stored_index": 6,
+      "property_id": "0x135",
+      "candidate_frame": 7
+    },
+    {
+      "button_selector": 0,
+      "stored_index": 7,
+      "property_id": "0x136",
+      "candidate_frame": 8
+    },
+    {
+      "button_selector": 0,
+      "stored_index": 8,
+      "property_id": "0x137",
+      "candidate_frame": 9
+    },
+    {
+      "button_selector": 0,
+      "stored_index": 9,
+      "property_id": "0x138",
+      "candidate_frame": 22
+    },
+    {
+      "button_selector": 1,
+      "stored_index": 0,
+      "property_id": "0x12f",
+      "candidate_frame": 1
+    },
+    {
+      "button_selector": 1,
+      "stored_index": 1,
+      "property_id": "0x130",
+      "candidate_frame": 2
+    },
+    {
+      "button_selector": 1,
+      "stored_index": 2,
+      "property_id": "0x131",
+      "candidate_frame": 3
+    },
+    {
+      "button_selector": 1,
+      "stored_index": 3,
+      "property_id": "0x132",
+      "candidate_frame": 4
+    },
+    {
+      "button_selector": 1,
+      "stored_index": 4,
+      "property_id": "0x133",
+      "candidate_frame": 5
+    },
+    {
+      "button_selector": 1,
+      "stored_index": 5,
+      "property_id": "0x134",
+      "candidate_frame": 6
+    },
+    {
+      "button_selector": 1,
+      "stored_index": 6,
+      "property_id": "0x135",
+      "candidate_frame": 7
+    },
+    {
+      "button_selector": 1,
+      "stored_index": 7,
+      "property_id": "0x136",
+      "candidate_frame": 8
+    },
+    {
+      "button_selector": 1,
+      "stored_index": 8,
+      "property_id": "0x137",
+      "candidate_frame": 9
+    },
+    {
+      "button_selector": 1,
+      "stored_index": 9,
+      "property_id": "0x138",
+      "candidate_frame": 22
+    }
+  ],
+  "selection_cases": 250,
+  "existing_paths_and_flags_preserved": true,
+  "native_getter_initialized_ram_fixture_cases": [
+    {
+      "frame_index": 0,
+      "property_id": "0x12e",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0x80000000",
+      "candidate_nzcv": "0x80000000"
+    },
+    {
+      "frame_index": 1,
+      "property_id": "0x12f",
+      "stock_value": 1,
+      "candidate_value": 1,
+      "stock_nzcv": "0xa0000000",
+      "candidate_nzcv": "0xa0000000"
+    },
+    {
+      "frame_index": 2,
+      "property_id": "0x130",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0x80000000",
+      "candidate_nzcv": "0x80000000"
+    },
+    {
+      "frame_index": 3,
+      "property_id": "0x131",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0x80000000",
+      "candidate_nzcv": "0x80000000"
+    },
+    {
+      "frame_index": 4,
+      "property_id": "0x132",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0x80000000",
+      "candidate_nzcv": "0x80000000"
+    },
+    {
+      "frame_index": 5,
+      "property_id": "0x133",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0xa0000000",
+      "candidate_nzcv": "0xa0000000"
+    },
+    {
+      "frame_index": 6,
+      "property_id": "0x134",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0x40000000",
+      "candidate_nzcv": "0x40000000"
+    },
+    {
+      "frame_index": 7,
+      "property_id": "0x135",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0x80000000",
+      "candidate_nzcv": "0x80000000"
+    },
+    {
+      "frame_index": 8,
+      "property_id": "0x136",
+      "stock_value": 5,
+      "candidate_value": 5,
+      "stock_nzcv": "0x80000000",
+      "candidate_nzcv": "0x80000000"
+    },
+    {
+      "frame_index": 9,
+      "property_id": "0x137",
+      "stock_value": 2,
+      "candidate_value": 2,
+      "stock_nzcv": "0x80000000",
+      "candidate_nzcv": "0x80000000"
+    },
+    {
+      "frame_index": 10,
+      "property_id": "0x138",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0x80000000",
+      "candidate_nzcv": "0x80000000"
+    },
+    {
+      "frame_index": 11,
+      "property_id": "0x139",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0x80000000",
+      "candidate_nzcv": "0x80000000"
+    },
+    {
+      "frame_index": 12,
+      "property_id": "0x13a",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0x80000000",
+      "candidate_nzcv": "0x80000000"
+    },
+    {
+      "frame_index": 13,
+      "property_id": "0x13b",
+      "stock_value": 3,
+      "candidate_value": 3,
+      "stock_nzcv": "0x20000000",
+      "candidate_nzcv": "0x20000000"
+    },
+    {
+      "frame_index": 14,
+      "property_id": "0x13c",
+      "stock_value": 3,
+      "candidate_value": 3,
+      "stock_nzcv": "0x20000000",
+      "candidate_nzcv": "0x20000000"
+    },
+    {
+      "frame_index": 15,
+      "property_id": "0x13d",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0x80000000",
+      "candidate_nzcv": "0x80000000"
+    },
+    {
+      "frame_index": 16,
+      "property_id": "0x13e",
+      "stock_value": 3,
+      "candidate_value": 3,
+      "stock_nzcv": "0x20000000",
+      "candidate_nzcv": "0x20000000"
+    },
+    {
+      "frame_index": 17,
+      "property_id": "0x13f",
+      "stock_value": 3,
+      "candidate_value": 3,
+      "stock_nzcv": "0x20000000",
+      "candidate_nzcv": "0x20000000"
+    },
+    {
+      "frame_index": 18,
+      "property_id": "0x140",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0x80000000",
+      "candidate_nzcv": "0x80000000"
+    },
+    {
+      "frame_index": 19,
+      "property_id": "0x141",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0x60000000",
+      "candidate_nzcv": "0x60000000"
+    },
+    {
+      "frame_index": 20,
+      "property_id": "0x142",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0xa0000000",
+      "candidate_nzcv": "0xa0000000"
+    },
+    {
+      "frame_index": 21,
+      "property_id": "0x143",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0xa0000000",
+      "candidate_nzcv": "0xa0000000"
+    },
+    {
+      "frame_index": 22,
+      "property_id": "0x144",
+      "stock_value": 0,
+      "candidate_value": 2,
+      "stock_nzcv": "0x80000000",
+      "candidate_nzcv": "0x80000000"
+    },
+    {
+      "frame_index": 23,
+      "property_id": "0x145",
+      "stock_value": 0,
+      "candidate_value": 0,
+      "stock_nzcv": "0x60000000",
+      "candidate_nzcv": "0x60000000"
+    }
+  ],
+  "existing_23_property_results_and_flags_preserved": true,
+  "proposed_tenth_assignment_frame": 22,
+  "frame22_getter_reads_aeb_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "hidden_or_invalid_retained_aeb_getter_cases": [
+    {
+      "enabled": 1,
+      "shot_count": 5,
+      "spacing_index": 1,
+      "native_aeb_getter_value": 5,
+      "fn_picker_initial_index": 0,
+      "underlying_aeb_state_unchanged": true
+    },
+    {
+      "enabled": 1,
+      "shot_count": 5,
+      "spacing_index": 2,
+      "native_aeb_getter_value": 6,
+      "fn_picker_initial_index": 0,
+      "underlying_aeb_state_unchanged": true
+    },
+    {
+      "enabled": 1,
+      "shot_count": 5,
+      "spacing_index": 3,
+      "native_aeb_getter_value": 7,
+      "fn_picker_initial_index": 0,
+      "underlying_aeb_state_unchanged": true
+    },
+    {
+      "enabled": 1,
+      "shot_count": 5,
+      "spacing_index": 255,
+      "native_aeb_getter_value": 7,
+      "fn_picker_initial_index": 0,
+      "underlying_aeb_state_unchanged": true
+    },
+    {
+      "enabled": 1,
+      "shot_count": 0,
+      "spacing_index": 255,
+      "native_aeb_getter_value": 7,
+      "fn_picker_initial_index": 0,
+      "underlying_aeb_state_unchanged": true
+    },
+    {
+      "enabled": 0,
+      "shot_count": 5,
+      "spacing_index": 3,
+      "native_aeb_getter_value": 0,
+      "fn_picker_initial_index": 0,
+      "underlying_aeb_state_unchanged": true
+    }
+  ],
+  "sdk_native_lookup_wrapper_and_apply_prefix_cases": [
+    {
+      "menu_index": 0,
+      "frame": 0,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 0,
+      "shot_count": 0,
+      "spacing_index": 0,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 0,
+      "frame": 1,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 0,
+      "shot_count": 0,
+      "spacing_index": 0,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 0,
+      "frame": 2,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 0,
+      "shot_count": 0,
+      "spacing_index": 0,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 1,
+      "frame": 0,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 1,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 1,
+      "frame": 1,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 1,
+      "applied_compact_code": -3
+    },
+    {
+      "menu_index": 1,
+      "frame": 2,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 1,
+      "applied_compact_code": 3
+    },
+    {
+      "menu_index": 2,
+      "frame": 0,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 2,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 2,
+      "frame": 1,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 2,
+      "applied_compact_code": -7
+    },
+    {
+      "menu_index": 2,
+      "frame": 2,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 2,
+      "applied_compact_code": 7
+    },
+    {
+      "menu_index": 3,
+      "frame": 0,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 3,
+      "frame": 1,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -10
+    },
+    {
+      "menu_index": 3,
+      "frame": 2,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": 10
+    },
+    {
+      "menu_index": 0,
+      "frame": 0,
+      "dial_fixture_index": 4,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 0,
+      "shot_count": 0,
+      "spacing_index": 0,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 0,
+      "frame": 1,
+      "dial_fixture_index": 4,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 0,
+      "shot_count": 0,
+      "spacing_index": 0,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 0,
+      "frame": 2,
+      "dial_fixture_index": 4,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 0,
+      "shot_count": 0,
+      "spacing_index": 0,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 1,
+      "frame": 0,
+      "dial_fixture_index": 4,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 1,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 1,
+      "frame": 1,
+      "dial_fixture_index": 4,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 1,
+      "applied_compact_code": -3
+    },
+    {
+      "menu_index": 1,
+      "frame": 2,
+      "dial_fixture_index": 4,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 1,
+      "applied_compact_code": 3
+    },
+    {
+      "menu_index": 2,
+      "frame": 0,
+      "dial_fixture_index": 4,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 2,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 2,
+      "frame": 1,
+      "dial_fixture_index": 4,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 2,
+      "applied_compact_code": -7
+    },
+    {
+      "menu_index": 2,
+      "frame": 2,
+      "dial_fixture_index": 4,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 2,
+      "applied_compact_code": 7
+    },
+    {
+      "menu_index": 3,
+      "frame": 0,
+      "dial_fixture_index": 4,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 3,
+      "frame": 1,
+      "dial_fixture_index": 4,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -10
+    },
+    {
+      "menu_index": 3,
+      "frame": 2,
+      "dial_fixture_index": 4,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": 10
+    },
+    {
+      "menu_index": 0,
+      "frame": 0,
+      "dial_fixture_index": 5,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 0,
+      "shot_count": 0,
+      "spacing_index": 0,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 0,
+      "frame": 1,
+      "dial_fixture_index": 5,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 0,
+      "shot_count": 0,
+      "spacing_index": 0,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 0,
+      "frame": 2,
+      "dial_fixture_index": 5,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 0,
+      "shot_count": 0,
+      "spacing_index": 0,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 1,
+      "frame": 0,
+      "dial_fixture_index": 5,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 1,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 1,
+      "frame": 1,
+      "dial_fixture_index": 5,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 1,
+      "applied_compact_code": -3
+    },
+    {
+      "menu_index": 1,
+      "frame": 2,
+      "dial_fixture_index": 5,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 1,
+      "applied_compact_code": 3
+    },
+    {
+      "menu_index": 2,
+      "frame": 0,
+      "dial_fixture_index": 5,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 2,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 2,
+      "frame": 1,
+      "dial_fixture_index": 5,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 2,
+      "applied_compact_code": -7
+    },
+    {
+      "menu_index": 2,
+      "frame": 2,
+      "dial_fixture_index": 5,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 2,
+      "applied_compact_code": 7
+    },
+    {
+      "menu_index": 3,
+      "frame": 0,
+      "dial_fixture_index": 5,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": 0
+    },
+    {
+      "menu_index": 3,
+      "frame": 1,
+      "dial_fixture_index": 5,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -10
+    },
+    {
+      "menu_index": 3,
+      "frame": 2,
+      "dial_fixture_index": 5,
+      "photo_status_fixture": 2,
+      "application_allowed": true,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": 10
+    }
+  ],
+  "sdk_mode_status_and_out_of_range_rejection_cases": [
+    {
+      "menu_index": 0,
+      "frame": 0,
+      "dial_fixture_index": 6,
+      "photo_status_fixture": 2,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    },
+    {
+      "menu_index": 1,
+      "frame": 0,
+      "dial_fixture_index": 6,
+      "photo_status_fixture": 2,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    },
+    {
+      "menu_index": 2,
+      "frame": 0,
+      "dial_fixture_index": 6,
+      "photo_status_fixture": 2,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    },
+    {
+      "menu_index": 3,
+      "frame": 0,
+      "dial_fixture_index": 6,
+      "photo_status_fixture": 2,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    },
+    {
+      "menu_index": 4,
+      "frame": 0,
+      "dial_fixture_index": 6,
+      "photo_status_fixture": 2,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    },
+    {
+      "menu_index": 3,
+      "frame": 0,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 0,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    },
+    {
+      "menu_index": 3,
+      "frame": 0,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 1,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    },
+    {
+      "menu_index": 3,
+      "frame": 0,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 3,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    },
+    {
+      "menu_index": 4,
+      "frame": 0,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    },
+    {
+      "menu_index": 5,
+      "frame": 0,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    },
+    {
+      "menu_index": 6,
+      "frame": 0,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    },
+    {
+      "menu_index": 7,
+      "frame": 0,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    },
+    {
+      "menu_index": 8,
+      "frame": 0,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    },
+    {
+      "menu_index": 255,
+      "frame": 0,
+      "dial_fixture_index": 2,
+      "photo_status_fixture": 2,
+      "application_allowed": false,
+      "sdk_descriptor": "0x74dc28",
+      "resolved_setter": "0x700bd8",
+      "enabled": 1,
+      "shot_count": 3,
+      "spacing_index": 3,
+      "applied_compact_code": -91
+    }
+  ],
+  "external_call_stubs_used": false,
+  "text_padding_address": "0x700b9c",
+  "proposed_helper_bytes": 120,
+  "loader_text_length_update_applied": false,
+  "expanded_data_append_and_new_rows_implemented": false,
+  "sdk_setter_slot_bound_and_native_prefix_verified": true,
+  "complete_fn_setting_application_verified": false,
+  "m_mode_rejected_in_native_mode_getter_fixture": true,
+  "hardware_tested": false
+}

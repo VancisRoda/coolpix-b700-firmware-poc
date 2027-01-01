@@ -1,0 +1,352 @@
+{
+  "source_main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "functions": [
+    {
+      "address": "0x000eb2d0",
+      "name": "auto_off_menu_selection_setter",
+      "domains": [
+        "menu",
+        "power"
+      ],
+      "evidence_level": "native_arm_slice",
+      "detail": "selection after cursor getter writes both duration words; persistence/UI handoff excluded"
+    },
+    {
+      "address": "0x000e79f8",
+      "name": "auto_off_duration_to_menu_index",
+      "domains": [
+        "menu",
+        "power"
+      ],
+      "evidence_level": "native_arm_function",
+      "detail": "four stock durations and four candidate durations tested"
+    },
+    {
+      "address": "0x00244324",
+      "name": "menu_cursor_byte_getter",
+      "domains": [
+        "menu"
+      ],
+      "evidence_level": "static_instructions",
+      "detail": "reads cursor state byte offset0x99"
+    },
+    {
+      "address": "0x001730a0",
+      "name": "power_timer_parameter_builder",
+      "domains": [
+        "power"
+      ],
+      "evidence_level": "static_instructions",
+      "detail": "contains mode-specific guards, helper calls, quotient byte stores and downstream API handoff"
+    },
+    {
+      "address": "0x00174504",
+      "name": "timer_30_second_rounding_operands",
+      "domains": [
+        "power"
+      ],
+      "evidence_level": "native_arm_function",
+      "detail": "returns divisor30 and numerator seconds+29"
+    },
+    {
+      "address": "0x003aa7d0",
+      "name": "native_integer_division",
+      "domains": [
+        "runtime",
+        "power"
+      ],
+      "evidence_level": "native_arm_function",
+      "detail": "tested with the four stock and candidate timer operand pairs"
+    },
+    {
+      "address": "0x000d4140",
+      "name": "auto_off_summary_resource_callback",
+      "domains": [
+        "menu",
+        "display"
+      ],
+      "evidence_level": "static_instructions_with_initialized_ram",
+      "detail": "calls duration getter; initialized resource pointers lead to separate three-byte bitmap codes, not the English string table"
+    },
+    {
+      "address": "0x00678674",
+      "name": "nikon_ui_resource_string_lookup",
+      "domains": [
+        "menu",
+        "display",
+        "language"
+      ],
+      "evidence_level": "native_arm_function_with_actual_initialized_data",
+      "detail": "full getter resolves actual Fn, Auto-off, firmware and exposure-bracketing text with synthetic English language byte"
+    },
+    {
+      "address": "0x006786b4",
+      "name": "nikon_ui_language_index_getter",
+      "domains": [
+        "display",
+        "language"
+      ],
+      "evidence_level": "native_arm_function_with_actual_initialized_data",
+      "detail": "reads language byte at0xc1d4be48 via native common helper"
+    },
+    {
+      "address": "0x0027bf04",
+      "name": "native_setting_popup_page_builder",
+      "domains": [
+        "menu",
+        "display"
+      ],
+      "evidence_level": "native_arm926_function_with_actual_initialized_data",
+      "detail": "Complete native builder: five new AEB picker states, 37 language fixtures and 141 existing popup states; renderer objects and physical display remain outside this probe."
+    },
+    {
+      "address": "0x001f3cf0",
+      "name": "sdk_default_row_callback",
+      "domains": [
+        "menu"
+      ],
+      "evidence_level": "static_instructions",
+      "detail": "branches to common movr0,#0;bx lr; it is not itself the Nikon string lookup"
+    },
+    {
+      "address": "0x001d5430",
+      "name": "fn_assignment_to_property_getter",
+      "domains": [
+        "menu",
+        "button"
+      ],
+      "evidence_level": "native_arm926_function",
+      "detail": "Both Fn buttons and indices 0\u20139 tested; bytes 0xc1cecc03/0xc1cecc04 selected by 0xc1c166d0."
+    },
+    {
+      "address": "0x000efc98",
+      "name": "fn_assignment_cursor_setter",
+      "domains": [
+        "menu",
+        "button"
+      ],
+      "evidence_level": "native_arm926_prefix",
+      "detail": "Writes the selected assignment byte for both Fn buttons; native persistence handoff excluded."
+    },
+    {
+      "address": "0x0027d8fc",
+      "name": "fn_button_startup_index_to_frame",
+      "domains": [
+        "menu",
+        "button"
+      ],
+      "evidence_level": "native_arm926_slice",
+      "detail": "Nine original assignments preserve frames 1\u20139; the new index 9 maps to frame 22."
+    },
+    {
+      "address": "0x0027dc34",
+      "name": "fn_popup_select_transition",
+      "domains": [
+        "menu",
+        "button"
+      ],
+      "evidence_level": "native_arm926_complete_edge_block",
+      "detail": "250 frame/cursor cases preserve all original select edges, including white-balance subdialogs; new assignment 9 selects frame 22."
+    },
+    {
+      "address": "0x001d545c",
+      "name": "fn_popup_setting_getter",
+      "domains": [
+        "menu",
+        "exposure"
+      ],
+      "evidence_level": "native_arm926_function",
+      "detail": "24 property results and flags compared; frame 22 reads AEB within new bounds 0\u20133. Six retained hidden-state fixtures leave AEB state unchanged."
+    },
+    {
+      "address": "0x000e4a1c",
+      "name": "sdk_setting_descriptor_lookup",
+      "domains": [
+        "menu",
+        "runtime"
+      ],
+      "evidence_level": "native_arm926_function",
+      "detail": "Resolves property 0x144 to record 0x74dc28 and the new guarded AEB setting callback."
+    },
+    {
+      "address": "0x00140448",
+      "name": "aeb_state_to_menu_index",
+      "domains": [
+        "menu",
+        "exposure"
+      ],
+      "evidence_level": "native_arm926_function",
+      "detail": "Ordinary results 0\u20133 and retained results 5\u20137 verified. The new Fn getter bounds its own cursor without changing AEB state."
+    },
+    {
+      "address": "0x000ee274",
+      "name": "ordinary_aeb_sdk_apply_wrapper",
+      "domains": [
+        "menu",
+        "exposure"
+      ],
+      "evidence_level": "native_arm926_complete_sdk_function",
+      "detail": "Complete guarded Fn calls match ordinary SDK AEB/Continuous snapshots in GUI-v2 and composed Toolbox fixtures; SP and r4-r11 preserved, no external stubs."
+    },
+    {
+      "address": "0x001404ec",
+      "name": "native_aeb_setting_apply",
+      "domains": [
+        "menu",
+        "exposure"
+      ],
+      "evidence_level": "native_arm926_function",
+      "detail": "Ordinary indices 0\u20133 write enable, shot count, spacing index and the applied frame offset."
+    },
+    {
+      "address": "0x00163b74",
+      "name": "native_operating_status_getter",
+      "domains": [
+        "menu",
+        "exposure"
+      ],
+      "evidence_level": "native_arm926_function",
+      "detail": "PTP operating-status getter. The first Fn prototype borrowed this gate; GUI-v2 removes it after native context verification."
+    },
+    {
+      "address": "0x001cbe94",
+      "name": "native_program_mode_getter",
+      "domains": [
+        "menu",
+        "exposure"
+      ],
+      "evidence_level": "native_arm926_function",
+      "detail": "Argument 2; native dial fixtures 2/4/5/6 distinguish P=2, S=10, A=11 and M=12."
+    },
+    {
+      "address": "0x0027ce40",
+      "name": "native_fn_popup_availability_builder",
+      "domains": [
+        "menu",
+        "button"
+      ],
+      "evidence_level": "native_arm926_function_with_actual_initialized_data",
+      "detail": "Original 22 records preserved; four new predicates use native P/S/A and ordinary GUI AEB availability. 108 GUI-v2 conditions leave Fn return selectable."
+    },
+    {
+      "address": "0x0027dd60",
+      "name": "native_fn_cursor_navigation",
+      "domains": [
+        "menu",
+        "button"
+      ],
+      "evidence_level": "native_arm926_function",
+      "detail": "20 new frame-22 cursor cases wrap within 0\u20134 and skip unavailable AEB choices to Fn return."
+    },
+    {
+      "address": "0x0027cef8",
+      "name": "native_fn_popup_renderer",
+      "domains": [
+        "menu",
+        "display"
+      ],
+      "evidence_level": "independent_native_bitmap_path_proof",
+      "detail": "Kind 1 uses bitmap resolver 0x678610; kind 2 uses UTF-16 at content+4. Independent proof in fn_aeb_action_key_lab.json."
+    },
+    {
+      "address": "0x00678610",
+      "name": "native_bitmap_resource_handle_getter",
+      "domains": [
+        "display",
+        "runtime"
+      ],
+      "evidence_level": "independent_native_bitmap_path_proof",
+      "detail": "Table 0x7ff644 indexed by graphic ID; native Fn icon 0x1ac and generic OFF bitmap 0x25a privately decoded."
+    },
+    {
+      "address": "0x00160898",
+      "name": "ordinary_gui_aeb_availability_predicate",
+      "domains": [
+        "menu",
+        "exposure"
+      ],
+      "evidence_level": "native_arm926_function_and_ordinary_menu_navigation",
+      "detail": "108 predicate fixtures and 108 native ordinary-menu slot8 navigation cases cover timer, Smile, Multiple exposure, Monochrome/custom and scene fields; 96 custom Picture Control combinations checked."
+    },
+    {
+      "address": "0x001d7cf0",
+      "name": "ordinary_shooting_menu_constraint_navigation",
+      "domains": [
+        "menu",
+        "exposure"
+      ],
+      "evidence_level": "native_arm926_function",
+      "detail": "Slot8 dispatches 0x160898; unavailable AEB fixtures skip to slot9, allowed fixtures retain slot8."
+    },
+    {
+      "address": "0x000e8008",
+      "name": "ordinary_gui_timer_popup_value_getter",
+      "domains": [
+        "menu",
+        "timer"
+      ],
+      "evidence_level": "native_arm926_function",
+      "detail": "Twelve complete P/S/A fixtures distinguish timer values0/1 and auxiliary-timer/Off values5/6; native mode helpers execute without stubs."
+    },
+    {
+      "address": "0x000ecf40",
+      "name": "ordinary_multiple_exposure_mode_sdk_setter",
+      "domains": [
+        "menu",
+        "exposure"
+      ],
+      "evidence_level": "native_arm926_complete_sdk_function_and_resource_binding",
+      "detail": "SDK126 descriptor1A with actual title resourceEA identifies Multiple exposure mode; On writes C1C0D28B=1 and disables AEB."
+    }
+  ],
+  "sources": [
+    {
+      "claim": "Nikon documents four ordinary Auto-off choices",
+      "source_url": "https://download.nikonimglib.com/archive3/f2Bcf00K5wyt03AIe7t26d88ZM52/B700RM_%28En%2906.pdf#page=184",
+      "source_title": "Nikon COOLPIX B700 Reference Manual",
+      "locator": "PDFpage184, Auto Off, printed page170",
+      "confidence": 1.0,
+      "evidence_type": "primary_manual_pdf_read"
+    },
+    {
+      "claim": "The exact official V1.6 native setter writes seconds and the getter reverses its four choices",
+      "source_url": null,
+      "source_title": "Local official V1.6 main payload and reproducible ARM probe",
+      "locator": "analysis/menu_mods_lab.py; evidence/menu_mods_autooff_lab.json",
+      "confidence": 1.0,
+      "evidence_type": "local_native_arm_execution"
+    },
+    {
+      "claim": "The stock Nikon B700 Fn buttons offer nine listed assignments",
+      "source_url": "https://download.nikonimglib.com/archive3/f2Bcf00K5wyt03AIe7t26d88ZM52/B700RM_%28En%2906.pdf#page=85",
+      "source_title": "Nikon COOLPIX B700 Reference Manual",
+      "locator": "PDFpage85, Fn1/Fn2, printedpage71",
+      "confidence": 1.0,
+      "evidence_type": "primary_manual_pdf_read"
+    },
+    {
+      "claim": "The actual Fn middleword is a bitmap ID and actions route by assignment/frame/SDK descriptor",
+      "source_url": null,
+      "source_title": "Local exact official V1.6 native code and initialized data",
+      "locator": "analysis/fn_aeb_action_key_lab.py; analysis/menu_fn_routing_lab.py; analysis/menu_fn_aeb_lab.py",
+      "confidence": 1.0,
+      "evidence_type": "native_arm926_execution_and_private_resource_decode"
+    },
+    {
+      "claim": "A tenth AEB assignment is implemented and tested offline; physical UI, persistence and boot are untested",
+      "source_url": null,
+      "source_title": "Source-only Fn AEB extension and native probes",
+      "locator": "patches/fn_aeb_shortcut_lab_v16.json; evidence/menu_mods_fn_aeb_lab.json",
+      "confidence": 1.0,
+      "evidence_type": "offline_arm926_candidate_execution"
+    },
+    {
+      "claim": "GUI-v2 reuses the actual ordinary AEB constraint predicate and complete SDK setter; built standalone and composed candidates pass native ARM926 probes.",
+      "source_url": null,
+      "source_title": "Exact official V1.6 native routines and actual decoded local candidates",
+      "locator": "analysis/menu_fn_gui_aeb_constraints_lab.py; analysis/menu_fn_gui_v2_post_repack_lab.py; evidence/menu_mods_nikon_toolbox_v3_post_repack_lab.json",
+      "confidence": 1.0,
+      "evidence_type": "native_arm926_execution_no_stubs"
+    }
+  ]
+}

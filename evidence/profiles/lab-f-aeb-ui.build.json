@@ -1,0 +1,49 @@
+{
+  "scope": "offline packaging and byte audit; combined image not tested on hardware",
+  "catalog_content_sha256": "aa315f9cc6d0aac0b80bfe417ea73d273487ae41ecfac0a3c4d6aa5f7642587d",
+  "input_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6",
+  "output_sha256": "b1603997c179b510466ce456d45a202d94fbddf47d384b53d88a0aede4473f09",
+  "output_bytes": 20854528,
+  "features": [
+    {
+      "id": "aeb-20",
+      "journal": "patches/exposure_aeb20_lab_v16.json",
+      "journal_sha256": "1dab1c71533fe2bf267996391c6396d9140f64245ef78724084401fa1c63e843",
+      "independent_output_sha256": "265865a38d55376bef17322732a8dec39edfd26775607ee737228cd0b84a7dec",
+      "independent_changed_bytes": 3,
+      "evidence_level": "offline_complete_native_aeb_set_apply_calls_and_counter_bounds",
+      "effect": "Third bracket sequence becomes0,-20,+20 with matching2.0 label; other choices retain stock offsets",
+      "preparation": "Physical three-shot exposure and active menu require testing; compensation plus bracket reaches compact extremes43 with symmetric23"
+    },
+    {
+      "id": "ui-lab-label",
+      "journal": "patches/menu_label_poc_v16.json",
+      "journal_sha256": "ee8d011a6960c35fd24479c9cefcb79e3db5057cfe12ff40857de188a895fc25",
+      "independent_output_sha256": "b9f136afface042445c358232c63d4e4b28e22d5006d200ec86fe38d12d14918",
+      "independent_changed_bytes": 7,
+      "evidence_level": "offline_audit_and_update_menu_detection_only",
+      "effect": "English Firmware version label becomes Firmware POC v16; does not add a Mods menu",
+      "preparation": null
+    }
+  ],
+  "changed_main_payload_bytes": 10,
+  "changed_main_payload_offsets": [
+    "0x686763",
+    "0x686764",
+    "0x6deb72",
+    "0x6deb74",
+    "0x6deb76",
+    "0x6deb78",
+    "0x6deb7a",
+    "0x6deb7c",
+    "0x6deb7e",
+    "0x6e129e"
+  ],
+  "shared_changed_bytes": {},
+  "six_record_sums_valid": true,
+  "other_five_records_identical": true,
+  "firmware_repack_roundtrip": true,
+  "profile_hash_verified": true,
+  "combined_image_hardware_tested": false,
+  "profile": "lab-f-aeb-ui"
+}

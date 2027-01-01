@@ -1,0 +1,12 @@
+{
+  "target": "COOLPIX B700 official V1.6 firmware.bin",
+  "purpose": "UNFLASHED default movie-duration selector experiment 1740 to 3600 seconds; 4 GB and other limits unchanged; special HS table unchanged but HS code 12 shares modified default",
+  "expected_output_sha256": "08512c56d30f3b29b3ead84070fb371c1da4901b6e25fcf2a26782477bb03d05",
+  "patches": [
+    {
+      "offset": "0x8ab30",
+      "expected": "cc060000",
+      "replacement": "100e0000"
+    }
+  ]
+}

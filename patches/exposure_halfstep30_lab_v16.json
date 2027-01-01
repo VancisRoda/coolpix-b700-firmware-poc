@@ -1,0 +1,124 @@
+{
+  "target": "COOLPIX B700 exact official V1.6 firmware.bin",
+  "purpose": "UNFLASHED ordinary +/-3 EV half-step replacement scale, thirteen positions, real ASCII widget",
+  "domain": "multi",
+  "input_main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "input_runtime_data_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+  "components": [
+    {
+      "domain": "main",
+      "patches": [
+        {
+          "offset": "0x4bd38",
+          "expected": "002052e22800000ad4019fe5002052e00300a0032500000a002052e00700a0032200000a610000eb0a00a0031f00000aac019fe5002052e00d00a0031b00000a002052e01100a0031800000a570000eb1400a0031500000afa2e92e21300e0031200000a510000eb1000e0030f00000a6c019fe5002052e00c00e0030b00000a002052e00900e0030800000a470000eb0600e0030500000a44019fe5000052e10040e0130200e0030000000a",
+          "replacement": "3c109fe50000a0e3003191e7030052e10400000a010080e20d0050e3f9ffff3a0040e0e3200000ea060050e30000a0031e00000a0100408208109fe5d00091e11a0000ea44d27400328b740044109fe5db09d1e11e0060e20010a0e3000050e30400000a050040e2011081e20d0051e3f9ffff3a0610a0e3060051e30000a0030200000a011041820c009fe5d10090e100109fe5e5a201eafc05c0c13e8b74000000a0e10000a0e10000a0e1"
+        },
+        {
+          "offset": "0x4b428",
+          "expected": "68101fe5db09d1e1000050e24701000a030050e2d80a9f05",
+          "replacement": "4ca501eb08109fe5000191e7000084e5830100ea44d27400"
+        },
+        {
+          "offset": "0xb4960",
+          "expected": "4c129fe5",
+          "replacement": "075dfeea"
+        },
+        {
+          "offset": "0x685d2a",
+          "expected": "d00700008206000035050000e80300009a0200004d01000000000000b3feffff66fdffff18fcffffcbfaffff7ef9ffff30f8ffff",
+          "replacement": "b80b0000c4090000d0070000dc050000e8030000f4010000000000000cfeffff18fcffff24faffff30f8ffff3cf6ffff48f4ffff"
+        },
+        {
+          "offset": "0x68d244",
+          "expected": "d00700008206000035050000e80300009a0200004d01000000000000b3feffff66fdffff18fcffffcbfaffff7ef9ffff30f8ffff",
+          "replacement": "b80b0000c4090000d0070000dc050000e8030000f4010000000000000cfeffff18fcffff24faffff30f8ffff3cf6ffff48f4ffff"
+        },
+        {
+          "offset": "0x688b32",
+          "expected": "14110d0a0703fdf9f6f3efec",
+          "replacement": "1e19140f0a05fbf6f1ece7e2"
+        },
+        {
+          "offset": "0x688b3e",
+          "expected": "14110d0a0703fdf9f6f3efec",
+          "replacement": "14110d0a0703fdf9f6f3efec"
+        },
+        {
+          "offset": "0x68d128",
+          "expected": "14000000110000000d0000000a000000070000000300000000000000fdfffffff9fffffff6fffffff3ffffffefffffffecffffff",
+          "replacement": "1e00000019000000140000000f0000000a0000000500000000000000fbfffffff6fffffff1ffffffecffffffe7ffffffe2ffffff"
+        }
+      ]
+    },
+    {
+      "domain": "runtime.data",
+      "input_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+      "patches": [
+        {
+          "offset": "0x80672",
+          "expected": "2d322e30",
+          "replacement": "2d332e30"
+        },
+        {
+          "offset": "0x80686",
+          "expected": "2d312e37",
+          "replacement": "2d322e35"
+        },
+        {
+          "offset": "0x8069a",
+          "expected": "2d312e33",
+          "replacement": "2d322e30"
+        },
+        {
+          "offset": "0x806ae",
+          "expected": "2d312e30",
+          "replacement": "2d312e35"
+        },
+        {
+          "offset": "0x806c2",
+          "expected": "2d302e37",
+          "replacement": "2d312e30"
+        },
+        {
+          "offset": "0x806d6",
+          "expected": "2d302e33",
+          "replacement": "2d302e35"
+        },
+        {
+          "offset": "0x806fe",
+          "expected": "2b302e33",
+          "replacement": "2b302e35"
+        },
+        {
+          "offset": "0x80712",
+          "expected": "2b302e37",
+          "replacement": "2b312e30"
+        },
+        {
+          "offset": "0x80726",
+          "expected": "2b312e30",
+          "replacement": "2b312e35"
+        },
+        {
+          "offset": "0x8073a",
+          "expected": "2b312e33",
+          "replacement": "2b322e30"
+        },
+        {
+          "offset": "0x8074e",
+          "expected": "2b312e37",
+          "replacement": "2b322e35"
+        },
+        {
+          "offset": "0x80762",
+          "expected": "2b322e30",
+          "replacement": "2b332e30"
+        }
+      ]
+    }
+  ],
+  "retained_state_migrated": false,
+  "physical_exposure_verified": false,
+  "hardware_tested": false,
+  "expected_output_sha256": "ed73dd5180514623c65847fb29cf51eada91d0d8ca8d3dce457018cce7ebafe3"
+}

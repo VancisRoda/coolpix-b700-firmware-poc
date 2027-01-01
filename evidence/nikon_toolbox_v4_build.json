@@ -1,0 +1,270 @@
+{
+  "scope": "offline logical RAM composition, fixed-slot repack and container audit; no hardware test",
+  "catalog_content_sha256": "66e515b0f2d2926fce90b78fb57f9fcdd7e7fc63716c1a0bf08c85d1edcf833e",
+  "input_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6",
+  "output_sha256": "ed093fbb2d9e5dab0718305cc051cc21dec664d30c4e172ac1d5b4bfc03bbefb",
+  "output_bytes": 20854528,
+  "features": [
+    {
+      "id": "aeb-20",
+      "domain": "main",
+      "journal": "patches/exposure_aeb20_lab_v16.json",
+      "journal_sha256": "1dab1c71533fe2bf267996391c6396d9140f64245ef78724084401fa1c63e843",
+      "independent_output_sha256": "265865a38d55376bef17322732a8dec39edfd26775607ee737228cd0b84a7dec",
+      "logical_changed_bytes": 3,
+      "appended_content_bytes": 0,
+      "evidence_level": "offline_complete_native_aeb_set_apply_calls_and_counter_bounds",
+      "effect": "Third bracket sequence becomes0,-20,+20 with matching2.0 label; other choices retain stock offsets",
+      "preparation": "Physical three-shot exposure and active menu require testing; compensation plus bracket reaches compact extremes43 with symmetric23",
+      "journal_json_sha256": "f496574a03be91cd76d10eef12158372b3728206f339967715a7e06869e8515e"
+    },
+    {
+      "id": "auto-off-60m",
+      "domain": "main",
+      "journal": "patches/menu_auto_off_60m_v16.json",
+      "journal_sha256": "83e03be9fa9357c39264388f151290814c9cf62d3711eaf18595948982b7050d",
+      "independent_output_sha256": "82f457c1a3721a38c89dc6c838c20cc9e080b395b27289e5e8f804a950b7cc6d",
+      "logical_changed_bytes": 6,
+      "appended_content_bytes": 0,
+      "evidence_level": "offline_native_setter_getter_and_timer_unit_emulation",
+      "effect": "Changes the longest timer and its inverse mapping, and selects an existing English60min label; real timing and persistence untested",
+      "preparation": "Select1min before any future installation, then reselect60min; an old stored30min value is not migrated",
+      "journal_json_sha256": "a96fe0e7aa21b6c6a5e4d9b4d0b9c1ee677685a239428280558c464596b44e1e"
+    },
+    {
+      "id": "exposure-halfstep30",
+      "domain": "multi",
+      "journal": "patches/exposure_halfstep30_lab_v16.json",
+      "journal_sha256": "35075fc96f707395f0f888105f346e8e1842ae3cf2f2b72cdec1d4cd4b366d7c",
+      "independent_output_sha256": "ed73dd5180514623c65847fb29cf51eada91d0d8ca8d3dce457018cce7ebafe3",
+      "logical_changed_bytes": 261,
+      "appended_content_bytes": 0,
+      "evidence_level": "explicit_ARM926_exhaustive_signed16_setter_all_byte_getter_inverse_flash_and_actual_built_widget",
+      "effect": "Coordinates thirteen half-EV positions across PTP lists, setter, getter, both ordinary commits and actual Nikon ASCII widget; flash paths are preserved",
+      "preparation": "Replaces third-EV steps; start at compensation zero. Retained off-grid codes are not migrated. Actual captured exposure and boot remain untested; no section append used",
+      "journal_json_sha256": "5f713befa06b1e6f9e04bf67699d31b4fb6c28e5d91a04dcf32b9a711d5f7922"
+    },
+    {
+      "id": "fn-aeb-shortcut-gui-v2",
+      "domain": "multi",
+      "journal": "patches/fn_aeb_shortcut_gui_v2_lab_v16.json",
+      "journal_sha256": "1eeca3a781242bf8ac08b174a25740a95136a9f77b0e96b5784d63fecd61cb58",
+      "independent_output_sha256": "3798fec92633e600e3a2fc97408c65c22452bda4006641a8115c4267614f329f",
+      "logical_changed_bytes": 26,
+      "appended_content_bytes": 924,
+      "evidence_level": "full_native_ARM926_Fn_routes_GUI_predicate_and_SDK_returns_offline",
+      "effect": "Adds AEB to both Fn assignment routes with a localized picker, guarded P/S/A application and the ordinary Nikon availability predicate",
+      "preparation": "Typed append: 312 text bytes and 612 initialized data bytes; boot, persistence, screen and physical capture are untested. Restore both Fn assignments to original indices0..8 before reinstalling official firmware",
+      "journal_json_sha256": "65d2843c004684c761e192da18a5eecab13750ca084b3f8a960b822b9a0c748f"
+    },
+    {
+      "id": "nikon-aeb20-labels",
+      "domain": "runtime.data",
+      "journal": "patches/runtime_aeb20_labels_v16.json",
+      "journal_sha256": "a93fb1039c086be5bc012eca436c3db3a0f2cb6a7a16dddfbdb66e8ded9e5ac6",
+      "independent_output_sha256": "643cebabe82d6026d3caeb563670318a2b4c66be6751c6643fd720158f38377e",
+      "logical_changed_bytes": 37,
+      "appended_content_bytes": 0,
+      "evidence_level": "all37_native_language_getter_calls_and_verified_resource_targets",
+      "effect": "Coordinates actual AEBresource0xc6 across37locales withthe2.0spacing table, preservinglocale decimal punctuation",
+      "preparation": "ActiveUI andthreephotoexposure sequenceunverified",
+      "journal_json_sha256": "a581422846cd2c880a5addda3f2e8e167b4777e72a067f51b02e378ab691665a"
+    },
+    {
+      "id": "nikon-autooff-all-labels",
+      "domain": "runtime.data",
+      "journal": "patches/runtime_autooff_60m_all_languages_v16.json",
+      "journal_sha256": "c218212da259ce676b4f44d2da10decad95ae2e2fd43ade9944a8b89408b8e10",
+      "independent_output_sha256": "1ce2cd45058f28ee1eebda61bd3253701a27435f38920a35b4292bfff8021a0c",
+      "logical_changed_bytes": 37,
+      "appended_content_bytes": 0,
+      "evidence_level": "all37_native_language_getter_calls_and_verified_unique_targets",
+      "effect": "Coordinates resource0x256 inall37locales withthe60min timer whilepreservinglocalizedunits",
+      "preparation": "Startwith1min beforeanyphysicaltrial; summarybitmap,persistenceandrealtimingstillunverified",
+      "journal_json_sha256": "471c77694c7c67c4402fb9e07990e4d99f29b4908d86d08c64493244a500676c"
+    },
+    {
+      "id": "nikon-firmware-label",
+      "domain": "runtime.data",
+      "journal": "patches/runtime_firmware_label_poc_v16.json",
+      "journal_sha256": "ad64f5d7ae47989e23dd53d77ce76d99acd9774a51ead11b2bbd9fbe89d103d5",
+      "independent_output_sha256": "ca064df44fd3c72155dc9db53f271876e330e8d3ec7b9cb317ee875ecb018130",
+      "logical_changed_bytes": 7,
+      "appended_content_bytes": 0,
+      "evidence_level": "bounded_runtime_repack_and_native_language_resource_getter",
+      "effect": "Changes actual English resource ID0x217 toFirmware POC v16 in initialized RAM data",
+      "preparation": "Physical English Setup menu remains unverified; all firmware version metadata staysV1.6",
+      "journal_json_sha256": "3a1a2092fa8bbda31dd4b50ee2bb00426d3e5bff34ba145c6fdac59e41bf9363"
+    },
+    {
+      "id": "video-rate95",
+      "domain": "main",
+      "journal": "patches/video_rate95_lab_v16.json",
+      "journal_sha256": "5a2ee153e152b1be406247ae39271d44b723fdac7a5e911340bcc938b6c4aee5",
+      "independent_output_sha256": "7207391e3bbdbf68e7715081dd9743603e7087bbe6f9eceb4d501e7e4ecddc9b",
+      "logical_changed_bytes": 2,
+      "appended_content_bytes": 0,
+      "evidence_level": "offline_native_selector_and_encoder_parameter_pipeline_slices",
+      "effect": "Raises one region-dependent4K nominal rate branch; traced96percent encoder adjustment yields91200 instead of72960 kbit/s at100percent quality; recorded bitrate unmeasured",
+      "preparation": "A future camera trial needs a matched moving4K clip and video-payload measurement; encoder, buffer and write-speed limits remain unverified",
+      "journal_json_sha256": "dd499f5de0bde1f4d8acfddc4fc90ab24b631fa4b9e605aa51c46aad9748b81b"
+    }
+  ],
+  "logical_changes_by_domain": {
+    "main": 280,
+    "runtime.data": 99
+  },
+  "changed_main_payload_bytes": 1547142,
+  "runtime_expansion": {
+    "main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+    "sections": {
+      "data": {
+        "section_name": ".ROM.data",
+        "descriptor_offset": "0x1238",
+        "file_offset": "0xc2b800",
+        "compressed_bytes": 1605581,
+        "compressed_sha256": "ae05b097504cc7bcc63a3cb0437ceaa7fc0f3e03fa0404187fcc387a5f32c014",
+        "source_flags": "0x2",
+        "linked_base": "0xc0ceb800",
+        "linked_flags": "0x2a",
+        "expanded_bytes": 4086852,
+        "expanded_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+        "declared_size_and_hash_verified": true
+      },
+      "prog": {
+        "section_name": ".ROM.prog",
+        "descriptor_offset": "0x125c",
+        "file_offset": "0xdb3800",
+        "compressed_bytes": 41060,
+        "compressed_sha256": "0c55a320f6032fdfe99e6ad6f2db8752d3d4381025029617e2c72cde817b817d",
+        "source_flags": "0x1",
+        "linked_base": "0xc10d1800",
+        "linked_flags": "0x21",
+        "expanded_bytes": 63232,
+        "expanded_sha256": "891bec45b482b28970c689ea0e4f64bc946724e731990f2f3c732e3a5f01a145",
+        "declared_size_and_hash_verified": true
+      }
+    }
+  },
+  "runtime_repacking": {
+    "runtime.data": {
+      "logical_changed_bytes": 99,
+      "expanded_output_bytes": 4087464,
+      "expanded_size_unchanged": false,
+      "expanded_output_sha256": "f31acf5eb1433a837902f17436a90fe10f569a6ce0ad4011d81276f42a153d24",
+      "source_compressed_bytes": 1605581,
+      "repacked_bytes": 1565025,
+      "fits_original_compressed_allocation": true,
+      "expanded_roundtrip_matches_all_intended_bytes": true,
+      "unused_source_slot_tail_preserved": true
+    },
+    "layout_extensions": {
+      "scope": "typed append-only allocation in original fixed layout; data repack still required",
+      "section_descriptors_verified": 44,
+      "baseline_secinfo_sha256": "3e791874e8d7627b0846e7702b9f8231913afc47477c31d1cb7b99b6d482b870",
+      "allowed_main_ranges": [
+        [
+          4352,
+          4356
+        ],
+        [
+          4604,
+          4608
+        ],
+        [
+          4928,
+          4932
+        ],
+        [
+          6556572,
+          6556884
+        ]
+      ],
+      "modified_runtime_sections": [
+        "data"
+      ],
+      "expanded_lengths": {
+        "data": 4087464,
+        "prog": 63232
+      },
+      "extensions": {
+        "text": {
+          "original_linked_end": "0x700b9c",
+          "new_linked_end": "0x700cd4",
+          "original_bytes": 6550428,
+          "expanded_bytes": 6550740,
+          "appended_region_bytes": 312,
+          "next_fixed_section": ".rodata",
+          "next_fixed_address": "0x701000",
+          "remaining_gap_bytes": 812,
+          "unallocated_gap_bytes_zero_filled": 0,
+          "identical_shared_byte_count": 0,
+          "allocations": [
+            {
+              "owner": "fn-aeb-shortcut-gui-v2",
+              "relative_offset": 0,
+              "bytes": 312,
+              "linked_address": "0x700b9c",
+              "content_sha256": "c552182b6fd966d561e82e80f155e8fcdb44108ee3ea6d7238c25c332845cea4"
+            }
+          ],
+          "nand": {
+            "sector_bytes": 512,
+            "source_transfer_unit_bytes": 512,
+            "transfer_unit_evidence": "IPL0x3444..0x3454 computes (ROM length+511)>>9",
+            "physical_nand_page_geometry_verified": false,
+            "rounded_source_end_before": "0x640c00",
+            "rounded_source_end_after": "0x640e00",
+            "added_sector_count": 1,
+            "added_source_transfer_units": 1,
+            "rounded_read_within_fixed_next_source": true
+          }
+        },
+        "data": {
+          "original_linked_end": "0xc10d1444",
+          "new_linked_end": "0xc10d16a8",
+          "original_bytes": 4086852,
+          "expanded_bytes": 4087464,
+          "appended_region_bytes": 612,
+          "next_fixed_section": ".prog",
+          "next_fixed_address": "0xc10d1800",
+          "remaining_gap_bytes": 344,
+          "unallocated_gap_bytes_zero_filled": 0,
+          "identical_shared_byte_count": 0,
+          "allocations": [
+            {
+              "owner": "fn-aeb-shortcut-gui-v2",
+              "relative_offset": 0,
+              "bytes": 612,
+              "linked_address": "0xc10d1444",
+              "content_sha256": "f7edb777f233d06942086804c1c57f54e2d7391ee1c3ec13e2b26b55f53a62eb"
+            }
+          ],
+          "compressed_length_update_deferred_to_repacker": true,
+          "old_logical_prefix_preserved": true
+        }
+      },
+      "main_length_unchanged": true,
+      "outside_owned_main_ranges_preserved": true,
+      "all_unallocated_runtime_sections_preserved": true,
+      "hardware_boot_verified": false
+    }
+  },
+  "shared_logical_edits": {
+    "main": {},
+    "runtime.data": {}
+  },
+  "six_record_sums_valid": true,
+  "other_five_records_identical": true,
+  "firmware_repack_roundtrip": true,
+  "profile_hash_verified": false,
+  "combined_image_hardware_tested": false,
+  "profile": null,
+  "subsequent_pinned_profile_verification": {
+    "profile": "nikon-toolbox-v4",
+    "profile_sha256_matches_actual_file": true,
+    "all_current_journal_hashes_match_build": true,
+    "resolved_current_feature_set_matches_build": true
+  },
+  "portable_journal_identity_added_after_build": true
+}

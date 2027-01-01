@@ -1,0 +1,9 @@
+{
+  "variant": "aeb-20-lab",
+  "output_sha256": "265865a38d55376bef17322732a8dec39edfd26775607ee737228cd0b84a7dec",
+  "output_bytes": 20854528,
+  "changed_main_payload_bytes": 3,
+  "six_record_sums_valid": true,
+  "other_five_records_identical": true,
+  "installed_on_camera": false
+}

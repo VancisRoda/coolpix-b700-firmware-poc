@@ -1,0 +1,628 @@
+{
+  "scope": "complete existing GUI predicate in exact B700 V1.6; no candidate mutation",
+  "emulated_cpu": "ARM926",
+  "source_main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "native_predicate": "0x160384",
+  "active_and_custom_state": "0xc1c0d2cc",
+  "stock_fn_availability_frame": 4,
+  "stock_fn_availability_callback_record": "0xc10025b0",
+  "actual_native_picture_control_rows": [
+    {
+      "index": 0,
+      "bitmap_resource_id": "0xb4",
+      "text_resource_id": "0x55",
+      "english_text": "Standard"
+    },
+    {
+      "index": 1,
+      "bitmap_resource_id": "0xb3",
+      "text_resource_id": "0x62",
+      "english_text": "Neutral"
+    },
+    {
+      "index": 2,
+      "bitmap_resource_id": "0xb5",
+      "text_resource_id": "0x63",
+      "english_text": "Vivid"
+    },
+    {
+      "index": 3,
+      "bitmap_resource_id": "0xb2",
+      "text_resource_id": "0x64",
+      "english_text": "Monochrome"
+    },
+    {
+      "index": 4,
+      "bitmap_resource_id": "0xb6",
+      "text_resource_id": "0x76",
+      "english_text": "Custom 1"
+    },
+    {
+      "index": 5,
+      "bitmap_resource_id": "0xb7",
+      "text_resource_id": "0x77",
+      "english_text": "Custom 2"
+    }
+  ],
+  "native_fixture_cases": [
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 0,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 0,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 0,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 0,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 1,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 1,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 1,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 1,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 2,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 2,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 2,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 2,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 3,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 3,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 3,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 0,
+      "custom1_base_index": 3,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 0,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 0,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 0,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 0,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 1,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 1,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 1,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 1,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 2,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 2,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 2,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 2,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 3,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 3,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 3,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 1,
+      "custom1_base_index": 3,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 0,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 0,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 0,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 0,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 1,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 1,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 1,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 1,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 2,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 2,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 2,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 2,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 3,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 3,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 3,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 2,
+      "custom1_base_index": 3,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 0,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 0,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 0,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 0,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 1,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 1,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 1,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 1,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 2,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 2,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 2,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 2,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 3,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 3,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 3,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 3,
+      "custom1_base_index": 3,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 0,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 0,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 0,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 0,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 1,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 1,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 1,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 1,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 2,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 2,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 2,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 2,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 3,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 3,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 3,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 4,
+      "custom1_base_index": 3,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 0,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 0,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 0,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 0,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 1,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 1,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 1,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 1,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 2,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 2,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 2,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 2,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 1
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 3,
+      "custom2_base_index": 0,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 3,
+      "custom2_base_index": 1,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 3,
+      "custom2_base_index": 2,
+      "native_monochrome_unavailable": 0
+    },
+    {
+      "active_picture_control_index": 5,
+      "custom1_base_index": 3,
+      "custom2_base_index": 3,
+      "native_monochrome_unavailable": 1
+    }
+  ],
+  "external_call_stubs_used": false,
+  "complete_aeb_availability_policy_proven": false,
+  "hardware_tested": false
+}

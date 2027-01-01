@@ -1,0 +1,47 @@
+{
+  "scope": "native Nikon text getter on the actual expanded bytes of the pinned combined image",
+  "profile": "nikon-ui-v1",
+  "candidate_sha256": "ca064df44fd3c72155dc9db53f271876e330e8d3ec7b9cb317ee875ecb018130",
+  "resources": {
+    "firmware": {
+      "resource_id": "0x217",
+      "language_index": 1,
+      "pointer": "0xc0d7df28",
+      "text": "Firmware POC v16"
+    },
+    "auto_off_title": {
+      "resource_id": "0x20f",
+      "language_index": 1,
+      "pointer": "0xc0d7de4a",
+      "text": "Auto off"
+    },
+    "auto_off_last": {
+      "resource_id": "0x256",
+      "language_index": 1,
+      "pointer": "0xc0d7e4de",
+      "text": "30 min"
+    },
+    "fn_button": {
+      "resource_id": "0x320",
+      "language_index": 1,
+      "pointer": "0xc0d7f738",
+      "text": "Fn button"
+    },
+    "peaking": {
+      "resource_id": "0x215",
+      "language_index": 1,
+      "pointer": "0xc0d7df04",
+      "text": "Peaking"
+    },
+    "bracketing": {
+      "resource_id": "0x42",
+      "language_index": 1,
+      "pointer": "0xc0d7b1fc",
+      "text": "Exposure bracketing"
+    }
+  },
+  "runtime_program_unchanged": true,
+  "external_call_stubs_used": false,
+  "screen_rendering_verified": false,
+  "camera_accessed": false
+}

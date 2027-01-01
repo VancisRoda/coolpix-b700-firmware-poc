@@ -1,0 +1,118 @@
+{
+  "variant": "exposure-symmetric23-core-lab",
+  "scope": "ordinary PTP/menu control only; active Nikon widget labels handled separately",
+  "official_main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "candidate_main_sha256": "e8877c42084776adaba9052e2a41ea983396efe573444c1a9b26e2edf5d9e58f",
+  "changed_main_payload_bytes": 165,
+  "ordinary_inverse_entry": "0x174960",
+  "new_normalizer_within_rewritten_setter_block": "0x10bd84",
+  "normalizer_bytes": 32,
+  "shared_inverse_body_kept_stock": true,
+  "all_256_flash_code_index_and_condition_flag_routes_match_stock": true,
+  "all_256_ordinary_code_routes_match_stock_except_new23_aliases": true,
+  "r2_r3_preserved_by_ordinary_and_flash_inverse_calls": true,
+  "raw_main_text_and_overlay_paths_kept_stock": true,
+  "historical_symmetric23_flash_inverse_regression": [
+    {
+      "flash_compact_code": -23,
+      "stock_index": 6,
+      "historical_symmetric23_index": 12,
+      "isolated_core_index": 6
+    },
+    {
+      "flash_compact_code": -20,
+      "stock_index": 12,
+      "historical_symmetric23_index": 6,
+      "isolated_core_index": 12
+    },
+    {
+      "flash_compact_code": 0,
+      "stock_index": 6,
+      "historical_symmetric23_index": 6,
+      "isolated_core_index": 6
+    },
+    {
+      "flash_compact_code": 20,
+      "stock_index": 0,
+      "historical_symmetric23_index": 6,
+      "isolated_core_index": 0
+    },
+    {
+      "flash_compact_code": 23,
+      "stock_index": 6,
+      "historical_symmetric23_index": 0,
+      "isolated_core_index": 6
+    }
+  ],
+  "full_ptp_function_roundtrips": [
+    {
+      "request_and_getter_value": 2333,
+      "compact_code": 23,
+      "menu_index": 0
+    },
+    {
+      "request_and_getter_value": 1666,
+      "compact_code": 17,
+      "menu_index": 1
+    },
+    {
+      "request_and_getter_value": 1333,
+      "compact_code": 13,
+      "menu_index": 2
+    },
+    {
+      "request_and_getter_value": 1000,
+      "compact_code": 10,
+      "menu_index": 3
+    },
+    {
+      "request_and_getter_value": 666,
+      "compact_code": 7,
+      "menu_index": 4
+    },
+    {
+      "request_and_getter_value": 333,
+      "compact_code": 3,
+      "menu_index": 5
+    },
+    {
+      "request_and_getter_value": 0,
+      "compact_code": 0,
+      "menu_index": 6
+    },
+    {
+      "request_and_getter_value": -333,
+      "compact_code": -3,
+      "menu_index": 7
+    },
+    {
+      "request_and_getter_value": -666,
+      "compact_code": -7,
+      "menu_index": 8
+    },
+    {
+      "request_and_getter_value": -1000,
+      "compact_code": -10,
+      "menu_index": 9
+    },
+    {
+      "request_and_getter_value": -1333,
+      "compact_code": -13,
+      "menu_index": 10
+    },
+    {
+      "request_and_getter_value": -1666,
+      "compact_code": -17,
+      "menu_index": 11
+    },
+    {
+      "request_and_getter_value": -2333,
+      "compact_code": -23,
+      "menu_index": 12
+    }
+  ],
+  "legacy_codes20_still_not_migrated_in_ptp_getter": true,
+  "actual_nikon_ram_widget_labels_changed": false,
+  "installed_on_camera": false,
+  "physical_exposure_verified": false
+}

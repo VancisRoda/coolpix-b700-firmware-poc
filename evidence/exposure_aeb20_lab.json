@@ -1,0 +1,100 @@
+{
+  "variant": "aeb-20-lab",
+  "scope": "complete local ARM AEB setter/apply path, not captured images",
+  "external_call_stubs_used": false,
+  "official_main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "candidate_main_sha256": "d160fbcf0aa1245b28e263e600d25a49783f5bbbe1518967e5d6ea7117aebcc9",
+  "changed_main_payload_bytes": 3,
+  "third_menu_label_stock": "\u00b11.0",
+  "third_menu_label_candidate": "\u00b12.0",
+  "shared_label_pointer_locations": [
+    "0x757ff4",
+    "0x758710"
+  ],
+  "sequence_table_address": "0x746762",
+  "setting_and_apply_entry": "0x1404ec",
+  "aeb_getter_entry": "0x140448",
+  "aeb_frame_offset_entry": "0x140494",
+  "three_frame_setting_comparison": [
+    {
+      "menu_setting_index": 0,
+      "stock_three_frame_codes": [
+        0,
+        0,
+        0
+      ],
+      "candidate_three_frame_codes": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "menu_setting_index": 1,
+      "stock_three_frame_codes": [
+        0,
+        -3,
+        3
+      ],
+      "candidate_three_frame_codes": [
+        0,
+        -3,
+        3
+      ]
+    },
+    {
+      "menu_setting_index": 2,
+      "stock_three_frame_codes": [
+        0,
+        -7,
+        7
+      ],
+      "candidate_three_frame_codes": [
+        0,
+        -7,
+        7
+      ]
+    },
+    {
+      "menu_setting_index": 3,
+      "stock_three_frame_codes": [
+        0,
+        -10,
+        10
+      ],
+      "candidate_three_frame_codes": [
+        0,
+        -20,
+        20
+      ]
+    }
+  ],
+  "all_256_byte_frame_indices_checked": true,
+  "frame_indices_above_2_use_zero_offset": true,
+  "normal_and_symmetric23_compact_codes_checked": [
+    -23,
+    -20,
+    -17,
+    -13,
+    -10,
+    -7,
+    -3,
+    0,
+    3,
+    7,
+    10,
+    13,
+    17,
+    20,
+    23
+  ],
+  "combined_applied_code_range": [
+    -43,
+    43
+  ],
+  "combined_arithmetic_has_no_signed_byte_wrap": true,
+  "only_expected_state_output_and_stack_writes": true,
+  "installed_on_camera": false,
+  "active_camera_ui_verified": false,
+  "physical_exposure_verified": false
+}

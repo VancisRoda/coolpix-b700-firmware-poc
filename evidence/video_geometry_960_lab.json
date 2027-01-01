@@ -1,0 +1,767 @@
+{
+  "scope": "offline encoder/output geometry diagnostic; no camera access",
+  "main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "actual_candidate_file_executed": true,
+  "candidate_sha256": "d703cb2b9add029746aa479cf5e0a8642c65cbf5fb4496770313b6778fa6da44",
+  "cases": [
+    {
+      "modified": false,
+      "profile": 63,
+      "recorder_geometry": [
+        1280,
+        720
+      ],
+      "frame_descriptor_geometry": [
+        1280,
+        720
+      ],
+      "rate_code": 1,
+      "scaled_rate_value": 2997,
+      "frame_layout": {
+        "frames": [
+          {
+            "frame_index": 0,
+            "geometry": [
+              1280,
+              720
+            ],
+            "horizontal_padding": 0
+          },
+          {
+            "frame_index": 1,
+            "geometry": [
+              1280,
+              720
+            ],
+            "horizontal_padding": 0
+          },
+          {
+            "frame_index": 2,
+            "geometry": [
+              1280,
+              720
+            ],
+            "horizontal_padding": 0
+          },
+          {
+            "frame_index": 3,
+            "geometry": [
+              1280,
+              720
+            ],
+            "horizontal_padding": 0
+          }
+        ],
+        "actual_pixel_pool_capacity_measured": false
+      },
+      "crop": {
+        "mode_id": 23,
+        "class_flag_argument": 1,
+        "requested_geometry": [
+          1280,
+          720
+        ],
+        "crop_block_halfwords": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1280,
+          720,
+          0,
+          0,
+          1280,
+          720
+        ]
+      },
+      "signal_bounds": [
+        {
+          "mode_id": 13,
+          "capability_query_0x000ce0e0_stub": 0,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            720
+          ],
+          "crop_destination": [
+            1280,
+            720
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            540
+          ],
+          "source_window_offset": [
+            0,
+            90
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 13,
+          "capability_query_0x000ce0e0_stub": 1,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            720
+          ],
+          "crop_destination": [
+            1280,
+            720
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            540
+          ],
+          "source_window_offset": [
+            0,
+            90
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 14,
+          "capability_query_0x000ce0e0_stub": 0,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            720
+          ],
+          "crop_destination": [
+            1280,
+            720
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            540
+          ],
+          "source_window_offset": [
+            0,
+            90
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 14,
+          "capability_query_0x000ce0e0_stub": 1,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            720
+          ],
+          "crop_destination": [
+            1280,
+            720
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            540
+          ],
+          "source_window_offset": [
+            0,
+            90
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 23,
+          "capability_query_0x000ce0e0_stub": 0,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            720
+          ],
+          "crop_destination": [
+            1280,
+            720
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            540
+          ],
+          "source_window_offset": [
+            0,
+            90
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 23,
+          "capability_query_0x000ce0e0_stub": 1,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            720
+          ],
+          "crop_destination": [
+            1280,
+            720
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            720
+          ],
+          "source_window_offset": [
+            0,
+            0
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 24,
+          "capability_query_0x000ce0e0_stub": 0,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            720
+          ],
+          "crop_destination": [
+            1280,
+            720
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            540
+          ],
+          "source_window_offset": [
+            0,
+            90
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 24,
+          "capability_query_0x000ce0e0_stub": 1,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            720
+          ],
+          "crop_destination": [
+            1280,
+            720
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            720
+          ],
+          "source_window_offset": [
+            0,
+            0
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        }
+      ]
+    },
+    {
+      "modified": true,
+      "profile": 203,
+      "recorder_geometry": [
+        1280,
+        960
+      ],
+      "frame_descriptor_geometry": [
+        1280,
+        960
+      ],
+      "rate_code": 1,
+      "scaled_rate_value": 2997,
+      "frame_layout": {
+        "frames": [
+          {
+            "frame_index": 0,
+            "geometry": [
+              1280,
+              960
+            ],
+            "horizontal_padding": 0
+          },
+          {
+            "frame_index": 1,
+            "geometry": [
+              1280,
+              960
+            ],
+            "horizontal_padding": 0
+          },
+          {
+            "frame_index": 2,
+            "geometry": [
+              1280,
+              960
+            ],
+            "horizontal_padding": 0
+          },
+          {
+            "frame_index": 3,
+            "geometry": [
+              1280,
+              960
+            ],
+            "horizontal_padding": 0
+          }
+        ],
+        "actual_pixel_pool_capacity_measured": false
+      },
+      "crop": {
+        "mode_id": 23,
+        "class_flag_argument": 1,
+        "requested_geometry": [
+          1280,
+          960
+        ],
+        "crop_block_halfwords": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1280,
+          960,
+          0,
+          0,
+          1280,
+          720
+        ]
+      },
+      "signal_bounds": [
+        {
+          "mode_id": 13,
+          "capability_query_0x000ce0e0_stub": 0,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            960
+          ],
+          "crop_destination": [
+            1280,
+            960
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            540
+          ],
+          "source_window_offset": [
+            0,
+            90
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 13,
+          "capability_query_0x000ce0e0_stub": 1,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            960
+          ],
+          "crop_destination": [
+            1280,
+            960
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            540
+          ],
+          "source_window_offset": [
+            0,
+            90
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 14,
+          "capability_query_0x000ce0e0_stub": 0,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            960
+          ],
+          "crop_destination": [
+            1280,
+            960
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            540
+          ],
+          "source_window_offset": [
+            0,
+            90
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 14,
+          "capability_query_0x000ce0e0_stub": 1,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            960
+          ],
+          "crop_destination": [
+            1280,
+            960
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            540
+          ],
+          "source_window_offset": [
+            0,
+            90
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 23,
+          "capability_query_0x000ce0e0_stub": 0,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            960
+          ],
+          "crop_destination": [
+            1280,
+            960
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            540
+          ],
+          "source_window_offset": [
+            0,
+            90
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 23,
+          "capability_query_0x000ce0e0_stub": 1,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            960
+          ],
+          "crop_destination": [
+            1280,
+            960
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            720
+          ],
+          "source_window_offset": [
+            0,
+            0
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 24,
+          "capability_query_0x000ce0e0_stub": 0,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            960
+          ],
+          "crop_destination": [
+            1280,
+            960
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            540
+          ],
+          "source_window_offset": [
+            0,
+            90
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        },
+        {
+          "mode_id": 24,
+          "capability_query_0x000ce0e0_stub": 1,
+          "synthetic_output_status_register_0x30190004": 0,
+          "requested_output": [
+            1280,
+            960
+          ],
+          "crop_destination": [
+            1280,
+            960
+          ],
+          "source_frame": [
+            1280,
+            720
+          ],
+          "source_window": [
+            1280,
+            720
+          ],
+          "source_window_offset": [
+            0,
+            0
+          ],
+          "original_signal_bounds_prefix_passed": true,
+          "full_scaler_register_setup_emulated": false
+        }
+      ]
+    }
+  ],
+  "stock_format_profile_comparison": {
+    "original": [
+      {
+        "selection": 2,
+        "profile": 63,
+        "recorder_geometry": [
+          1280,
+          720
+        ],
+        "frame_descriptor_geometry": [
+          1280,
+          720
+        ]
+      },
+      {
+        "selection": 3,
+        "profile": 80,
+        "recorder_geometry": [
+          1920,
+          1080
+        ],
+        "frame_descriptor_geometry": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "selection": 4,
+        "profile": 80,
+        "recorder_geometry": [
+          1920,
+          1080
+        ],
+        "frame_descriptor_geometry": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "selection": 5,
+        "profile": 80,
+        "recorder_geometry": [
+          1920,
+          1080
+        ],
+        "frame_descriptor_geometry": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "selection": 6,
+        "profile": 80,
+        "recorder_geometry": [
+          1920,
+          1080
+        ],
+        "frame_descriptor_geometry": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "selection": 7,
+        "profile": 3,
+        "recorder_geometry": [
+          640,
+          480
+        ],
+        "frame_descriptor_geometry": [
+          640,
+          480
+        ]
+      },
+      {
+        "selection": 8,
+        "profile": 194,
+        "recorder_geometry": [
+          3840,
+          2160
+        ],
+        "frame_descriptor_geometry": [
+          3840,
+          2160
+        ]
+      }
+    ],
+    "proposed": [
+      {
+        "selection": 2,
+        "profile": 203,
+        "recorder_geometry": [
+          1280,
+          960
+        ],
+        "frame_descriptor_geometry": [
+          1280,
+          960
+        ]
+      },
+      {
+        "selection": 3,
+        "profile": 80,
+        "recorder_geometry": [
+          1920,
+          1080
+        ],
+        "frame_descriptor_geometry": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "selection": 4,
+        "profile": 80,
+        "recorder_geometry": [
+          1920,
+          1080
+        ],
+        "frame_descriptor_geometry": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "selection": 5,
+        "profile": 80,
+        "recorder_geometry": [
+          1920,
+          1080
+        ],
+        "frame_descriptor_geometry": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "selection": 6,
+        "profile": 80,
+        "recorder_geometry": [
+          1920,
+          1080
+        ],
+        "frame_descriptor_geometry": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "selection": 7,
+        "profile": 3,
+        "recorder_geometry": [
+          640,
+          480
+        ],
+        "frame_descriptor_geometry": [
+          640,
+          480
+        ]
+      },
+      {
+        "selection": 8,
+        "profile": 194,
+        "recorder_geometry": [
+          3840,
+          2160
+        ],
+        "frame_descriptor_geometry": [
+          3840,
+          2160
+        ]
+      }
+    ]
+  },
+  "physical_encoding_verified": false,
+  "actual_pixel_pool_capacity_measured": false,
+  "native_open_gate_or_wider_fov_verified": false
+}

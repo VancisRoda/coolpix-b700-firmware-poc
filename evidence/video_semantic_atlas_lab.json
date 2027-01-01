@@ -1,0 +1,42 @@
+{
+  "scope": "focused original B700 V1.6 video-function roles; not an exhaustive function map",
+  "main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "entries": [
+    {"address": "0x00148dc0", "role": "derive movie-format code from current format state", "evidence_level": "executed in offline ARM emulator with synthetic state", "limitations": "format code is not proven to equal sensor mode ID"},
+    {"address": "0x00148e5c", "role": "select movie geometry preset for format codes 0 through 6", "evidence_level": "instruction inspection and referenced table", "limitations": "earlier override predicates also influence this function"},
+    {"address": "0x0014a694", "role": "nominal movie-rate selector", "evidence_level": "56 differential ARM selector cases", "limitations": "scene predicate stubbed; active camera state not read"},
+    {"address": "0x0014a7ac", "role": "wrap nominal rate with a percentage-style adjustment", "evidence_level": "executed through unchanged-rate branch at field value 100", "limitations": "lower adjustment values not emulated"},
+    {"address": "0x0014a85c", "role": "select default movie-duration cap or special high-speed table cap", "evidence_level": "30 synthetic ARM selector states compared", "limitations": "complete recording stop path not emulated; HS code12 shares default"},
+    {"address": "0x0014a964", "role": "combine duration estimate with movie cap via minimum comparison", "evidence_level": "final comparison slice executed at 13 boundaries for 30 states on two images", "limitations": "earlier estimate producer not emulated"},
+    {"address": "0x0014a9cc", "role": "prepare recording configuration using duration selector and frame-count fields", "evidence_level": "instruction inspection", "limitations": "full start/stop routine not executed"},
+    {"address": "0x0014a594", "role": "update movie profile state via geometry-preset getter", "evidence_level": "setter slice at 0x0014a5e4 executed from actual pinned geometry candidate", "limitations": "seven synthetic movie-selection states tested; no camera menu observation"},
+    {"address": "0x001aabb8", "role": "prepare and pass normal recording input block", "evidence_level": "instruction inspection; rate-writing slice executed", "limitations": "full initializer not executed"},
+    {"address": "0x001cad50", "role": "call movie rate wrapper and normalize -1 result", "evidence_level": "executed in rate-writing slice", "limitations": "not a hardware observation"},
+    {"address": "0x003fbf6c", "role": "classify internal sensor/movie mode IDs", "evidence_level": "existing offline ARM video-path probe", "limitations": "no proven UI-to-sensor-mode crosswalk"},
+    {"address": "0x003fc200", "role": "prepare recording signal geometry parameters", "evidence_level": "actual candidate instructions executed to validation call for sixteen original/proposed synthetic cases", "limitations": "capability query stub and synthetic output-status register; full scaler setup not executed"},
+    {"address": "0x003fd13c", "role": "populate frame descriptor dimensions from recorder state", "evidence_level": "complete function executed for original and proposed geometry", "limitations": "pixel pool allocation not measured"},
+    {"address": "0x003f6d6c", "role": "populate four frame-layout dimensions and horizontal padding", "evidence_level": "complete function executed for original and proposed geometry", "limitations": "layout metadata does not prove live pixel capacity"},
+    {"address": "0x00402718", "role": "decode recorder geometry preset into width and height", "evidence_level": "complete decoder executed for seven stock movie-selection profiles in both images", "limitations": "internal preset 203 repurposed by the encoding-only candidate"},
+    {"address": "0x004f89d8", "role": "validate signal geometry and prepare scaler configuration", "evidence_level": "original dimension/scaling bounds prefix executed to 0x004f8aa8", "limitations": "remaining scaler setup and hardware behavior not emulated"},
+    {"address": "0x003fd254", "role": "prepare recording encoder and system parameters", "evidence_level": "instruction inspection; offset-0x30 to encoder-offset-0x08 slice executed", "limitations": "full routine not executed"},
+    {"address": "0x00402a68", "role": "set recorder buffer metadata and convert video-rate estimate to bytes per second", "evidence_level": "rate-conversion ARM slice executed", "limitations": "buffer-sizing correctness at raised rate not established"},
+    {"address": "0x00402b94", "role": "initialize recorder state from recording input block", "evidence_level": "instruction inspection; input-0xcc to state-0x30 slice executed", "limitations": "full initialization not emulated"},
+    {"address": "0x00404a00", "role": "select recorder geometry preset", "evidence_level": "ARM prefix executed for 3840x2160, 1280x720 and 1280x960", "limitations": "generic preset does not establish 1280x960 support"},
+    {"address": "0x004f6a70", "role": "select static or runtime output-configuration rows; runtime contexts identify LCD and EVF", "evidence_level": "actual relocated context initialization and selector calls executed", "limitations": "these are not established sensor readout configurations"},
+    {"address": "0x004f80dc", "role": "select internal-mode width", "evidence_level": "instruction inspection and static mode table", "limitations": "runtime override may replace table dimensions"},
+    {"address": "0x004f813c", "role": "select internal-mode height", "evidence_level": "instruction inspection and existing height callback probe", "limitations": "table dimensions do not prove sensor coverage"},
+    {"address": "0x004f4dd0", "role": "flash veneer to relocated context initializer", "evidence_level": "executed with exact main, expanded data and expanded prog images", "limitations": "full sensor startup not executed"},
+    {"address": "0x004f4dd4", "role": "flash veneer to relocated registry lookup at 0xc10e0380", "evidence_level": "executed with actual relocated program", "limitations": "recording-time context may differ from initialized context"},
+    {"address": "0x004f4dd8", "role": "obtain LCD/EVF-associated context pointer at registered-record offset 0x14", "evidence_level": "executed with registered context IDs 0 and 16 and checked record names", "limitations": "no active camera state read"},
+    {"address": "0xc10e0050", "role": "initialize and register LCD/EVF context IDs 0 and 16", "evidence_level": "executed from exact expanded prog without stubs", "limitations": "default display initialization only; not sensor startup"},
+    {"address": "0xc10e0164", "role": "find registered context index by ID", "evidence_level": "executed as part of actual registry lookup", "limitations": "only IDs 0 and 16 tested"},
+    {"address": "0xc10e0380", "role": "return registered context record by ID", "evidence_level": "executed from exact expanded prog", "limitations": "registration state created offline, not read from camera"},
+    {"address": "0x005ce6cc", "role": "process encoder rate and geometry parameters", "evidence_level": "ARM prefix executed to rate-setter handoff", "limitations": "only synthetic timebase and encoder-mode inputs tested"},
+    {"address": "0x005cea20", "role": "encoder rate setter receiving processed target", "evidence_level": "call argument captured by emulator hook", "limitations": "setter body and downstream rate controller not emulated"},
+    {"address": "0x004416f0", "role": "numeric clamp and exponent-style conversion; not established as recording-duration control", "evidence_level": "instruction inspection", "limitations": "1799 literal alone does not identify a timer"}
+  ],
+  "external_sources": [
+    {"claim": "Nikon documents stock UHD 3840x2160 at 30p and 25p and HD 1280x720 modes", "source_title": "Nikon COOLPIX B700 specifications", "source_url": "https://www.nikonusa.com/p/coolpix-b700/26510", "locator": "Movie and exposure specifications", "confidence": "manufacturer primary source"},
+    {"claim": "Movie options are grouped into normal and high-speed formats and depend on frame-rate setting", "source_title": "Nikon B700 Reference Manual", "source_url": "https://download.nikonimglib.com/archive3/f2Bcf00K5wyt03AIe7t26d88ZM52/B700RM_%28En%2906.pdf#page=164", "locator": "Movie Menu / Movie Options", "confidence": "manufacturer primary source"}
+  ]
+}

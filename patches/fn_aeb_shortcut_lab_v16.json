@@ -1,0 +1,105 @@
+{
+  "target": "COOLPIX B700 official V1.6 firmware.bin",
+  "purpose": "UNFLASHED tenth Fn assignment: native exposure bracketing picker with P/S/A availability guard",
+  "domain": "multi",
+  "input_main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "input_runtime_data_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+  "components": [
+    {
+      "domain": "main",
+      "patches": [
+        {
+          "offset": "0x1bd904",
+          "expected": "080050e3",
+          "replacement": "090050e3"
+        },
+        {
+          "offset": "0x9b5e49",
+          "expected": "00",
+          "replacement": "16"
+        },
+        {
+          "offset": "0x1bdc44",
+          "expected": "00109b05",
+          "replacement": "d40b120a"
+        },
+        {
+          "offset": "0x115530",
+          "expected": "f1b4fbea",
+          "replacement": "a0ad14ea"
+        },
+        {
+          "offset": "0x68dc30",
+          "expected": "00000000",
+          "replacement": "d80b7000"
+        },
+        {
+          "offset": "0x1bc180",
+          "expected": "2fb704eb",
+          "replacement": "a31212eb"
+        },
+        {
+          "offset": "0x9b5ae8",
+          "expected": "09000000",
+          "replacement": "0a000000"
+        },
+        {
+          "offset": "0x9b5b4c",
+          "expected": "341b00c1",
+          "replacement": "44140dc1"
+        },
+        {
+          "offset": "0x9b5b40",
+          "expected": "00000000",
+          "replacement": "05000000"
+        },
+        {
+          "offset": "0x9b5ba4",
+          "expected": "402100c1",
+          "replacement": "bc140dc1"
+        },
+        {
+          "offset": "0x1bd794",
+          "expected": "002500c1",
+          "replacement": "f8140dc1"
+        }
+      ]
+    }
+  ],
+  "extensions": [
+    {
+      "section": "text",
+      "relative_offset": "0x0",
+      "content_hex": "00109be5090051e31610a00301108112001087e5000090e257f4edea160050e30300001a20fee8eb030050e30000a0830080bde8170050e34807e7ea10402de9d00dedeb030050e30700008ae18be9eb020050e30400001a0200a0e3a52cebeb020050e30a0050130b0050131040bde898b5e70a1eff2fe1160058e389a4f21a010057e387a4f23a030057e385a4f28a0f502de983a4f2eb00300fe10f002de9140040e26210a0e3001080e5052185e0022184e00210a0e3081082e5080096e584defdeb051185e001118be0041081e20720a0e3b230d0e0b230c1e0000053e30100000a012052e2f9ffff1a0f00bde803f028e10c309de510c09de514e09de518d08de21eff2fe110402de9b18be9eb020050e30500001a0200a0e3752cebeb020050e30a0050130b0050130000a0030100a0131080bde8"
+    },
+    {
+      "section": "data",
+      "relative_offset": "0x0",
+      "fragments": [
+        {
+          "source_domain": "runtime.data",
+          "offset": "0x316334",
+          "length": 108
+        },
+        {
+          "hex": "09000300ac010000c2000000000001005a020000c300000001000200ac010000c400000002000300ac010000c500000003000400ac010000c600000004000500ac01000020030000"
+        },
+        {
+          "source_domain": "runtime.data",
+          "offset": "0x316d00",
+          "length": 352
+        },
+        {
+          "hex": "1600000000000000a40c7000000000001600000001000000a40c7000000000001600000002000000a40c7000000000001600000003000000a40c700000000000"
+        },
+        {
+          "source_domain": "runtime.data",
+          "offset": "0x316e60",
+          "length": 16
+        }
+      ]
+    }
+  ],
+  "hardware_tested": false,
+  "expected_output_sha256": "e15a1fe7190fc0a4dbdf166a94434b86b57799eb710e1587b9dc852694c416d9"
+}

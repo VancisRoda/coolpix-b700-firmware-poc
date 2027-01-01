@@ -1,0 +1,17 @@
+{
+  "target": "COOLPIX B700 official V1.6 firmware.bin",
+  "purpose": "UNFLASHED third three-shot AEB spacing replacement \u00b11.3",
+  "patches": [
+    {
+      "offset": "0x686762",
+      "expected": "00f60a",
+      "replacement": "00f30d"
+    },
+    {
+      "offset": "0x6e129c",
+      "expected": "b10031002e003000",
+      "replacement": "b10031002e003300"
+    }
+  ],
+  "expected_output_sha256": "8145b4327431bac8aadf0eb4dffc4f4d4156f534ef9877281eb04547018917e3"
+}

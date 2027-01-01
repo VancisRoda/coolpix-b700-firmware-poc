@@ -1,0 +1,24 @@
+{
+  "scope": "independent runtime-resource journal repacked into the original compressed allocation; no hardware test",
+  "journal": "patches/runtime_firmware_label_poc_v16.json",
+  "input_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6",
+  "output_sha256": "ca064df44fd3c72155dc9db53f271876e330e8d3ec7b9cb317ee875ecb018130",
+  "output_bytes": 20854528,
+  "logical_ram_changed_bytes": 7,
+  "six_record_sums_valid": true,
+  "other_five_records_identical": true,
+  "runtime_repacking": {
+    "runtime.data": {
+      "logical_changed_bytes": 7,
+      "expanded_size_unchanged": 4086852,
+      "expanded_output_sha256": "e444052ec8e897ab942668d51c4ecb08bef7d46f5b7cd8b7ba75a3e4ea5237be",
+      "source_compressed_bytes": 1605581,
+      "repacked_bytes": 1564726,
+      "fits_original_compressed_allocation": true,
+      "expanded_roundtrip_matches_all_intended_bytes": true,
+      "unused_source_slot_tail_preserved": true
+    }
+  },
+  "firmware_repack_roundtrip": true,
+  "installed_on_camera": false
+}

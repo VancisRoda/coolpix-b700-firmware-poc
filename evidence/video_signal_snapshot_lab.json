@@ -1,0 +1,423 @@
+{
+  "scope": "original passive geometry observation hook, emulator allocation only",
+  "cases": [
+    {
+      "geometry_candidate": false,
+      "mode": 13,
+      "capability_query_stub": 0,
+      "snapshot": {
+        "sequence": 2,
+        "requested_width": 1280,
+        "requested_height": 720,
+        "destination_width": 1280,
+        "destination_height": 720,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 540,
+        "source_offset_x": 0,
+        "source_offset_y": 90,
+        "active_mode": 13
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": false,
+      "mode": 13,
+      "capability_query_stub": 1,
+      "snapshot": {
+        "sequence": 4,
+        "requested_width": 1280,
+        "requested_height": 720,
+        "destination_width": 1280,
+        "destination_height": 720,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 540,
+        "source_offset_x": 0,
+        "source_offset_y": 90,
+        "active_mode": 13
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": false,
+      "mode": 14,
+      "capability_query_stub": 0,
+      "snapshot": {
+        "sequence": 6,
+        "requested_width": 1280,
+        "requested_height": 720,
+        "destination_width": 1280,
+        "destination_height": 720,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 540,
+        "source_offset_x": 0,
+        "source_offset_y": 90,
+        "active_mode": 14
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": false,
+      "mode": 14,
+      "capability_query_stub": 1,
+      "snapshot": {
+        "sequence": 8,
+        "requested_width": 1280,
+        "requested_height": 720,
+        "destination_width": 1280,
+        "destination_height": 720,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 540,
+        "source_offset_x": 0,
+        "source_offset_y": 90,
+        "active_mode": 14
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": false,
+      "mode": 23,
+      "capability_query_stub": 0,
+      "snapshot": {
+        "sequence": 10,
+        "requested_width": 1280,
+        "requested_height": 720,
+        "destination_width": 1280,
+        "destination_height": 720,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 540,
+        "source_offset_x": 0,
+        "source_offset_y": 90,
+        "active_mode": 23
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": false,
+      "mode": 23,
+      "capability_query_stub": 1,
+      "snapshot": {
+        "sequence": 12,
+        "requested_width": 1280,
+        "requested_height": 720,
+        "destination_width": 1280,
+        "destination_height": 720,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 720,
+        "source_offset_x": 0,
+        "source_offset_y": 0,
+        "active_mode": 23
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": false,
+      "mode": 24,
+      "capability_query_stub": 0,
+      "snapshot": {
+        "sequence": 14,
+        "requested_width": 1280,
+        "requested_height": 720,
+        "destination_width": 1280,
+        "destination_height": 720,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 540,
+        "source_offset_x": 0,
+        "source_offset_y": 90,
+        "active_mode": 24
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": false,
+      "mode": 24,
+      "capability_query_stub": 1,
+      "snapshot": {
+        "sequence": 16,
+        "requested_width": 1280,
+        "requested_height": 720,
+        "destination_width": 1280,
+        "destination_height": 720,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 720,
+        "source_offset_x": 0,
+        "source_offset_y": 0,
+        "active_mode": 24
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": true,
+      "mode": 13,
+      "capability_query_stub": 0,
+      "snapshot": {
+        "sequence": 2,
+        "requested_width": 1280,
+        "requested_height": 960,
+        "destination_width": 1280,
+        "destination_height": 960,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 540,
+        "source_offset_x": 0,
+        "source_offset_y": 90,
+        "active_mode": 13
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": true,
+      "mode": 13,
+      "capability_query_stub": 1,
+      "snapshot": {
+        "sequence": 4,
+        "requested_width": 1280,
+        "requested_height": 960,
+        "destination_width": 1280,
+        "destination_height": 960,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 540,
+        "source_offset_x": 0,
+        "source_offset_y": 90,
+        "active_mode": 13
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": true,
+      "mode": 14,
+      "capability_query_stub": 0,
+      "snapshot": {
+        "sequence": 6,
+        "requested_width": 1280,
+        "requested_height": 960,
+        "destination_width": 1280,
+        "destination_height": 960,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 540,
+        "source_offset_x": 0,
+        "source_offset_y": 90,
+        "active_mode": 14
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": true,
+      "mode": 14,
+      "capability_query_stub": 1,
+      "snapshot": {
+        "sequence": 8,
+        "requested_width": 1280,
+        "requested_height": 960,
+        "destination_width": 1280,
+        "destination_height": 960,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 540,
+        "source_offset_x": 0,
+        "source_offset_y": 90,
+        "active_mode": 14
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": true,
+      "mode": 23,
+      "capability_query_stub": 0,
+      "snapshot": {
+        "sequence": 10,
+        "requested_width": 1280,
+        "requested_height": 960,
+        "destination_width": 1280,
+        "destination_height": 960,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 540,
+        "source_offset_x": 0,
+        "source_offset_y": 90,
+        "active_mode": 23
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": true,
+      "mode": 23,
+      "capability_query_stub": 1,
+      "snapshot": {
+        "sequence": 12,
+        "requested_width": 1280,
+        "requested_height": 960,
+        "destination_width": 1280,
+        "destination_height": 960,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 720,
+        "source_offset_x": 0,
+        "source_offset_y": 0,
+        "active_mode": 23
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": true,
+      "mode": 24,
+      "capability_query_stub": 0,
+      "snapshot": {
+        "sequence": 14,
+        "requested_width": 1280,
+        "requested_height": 960,
+        "destination_width": 1280,
+        "destination_height": 960,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 540,
+        "source_offset_x": 0,
+        "source_offset_y": 90,
+        "active_mode": 24
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    },
+    {
+      "geometry_candidate": true,
+      "mode": 24,
+      "capability_query_stub": 1,
+      "snapshot": {
+        "sequence": 16,
+        "requested_width": 1280,
+        "requested_height": 960,
+        "destination_width": 1280,
+        "destination_height": 960,
+        "source_frame_width": 1280,
+        "source_frame_height": 720,
+        "source_window_width": 1280,
+        "source_window_height": 720,
+        "source_offset_x": 0,
+        "source_offset_y": 0,
+        "active_mode": 24
+      },
+      "all_registers_and_cpsr_preserved": true,
+      "native_descriptor_unchanged": true,
+      "snapshot_writes_bounded_to_26_bytes": true
+    }
+  ],
+  "case_count": 16,
+  "input_section_sha256": {
+    "main": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+    "data": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+    "prog": "891bec45b482b28970c689ea0e4f64bc946724e731990f2f3c732e3a5f01a145"
+  },
+  "callsite": "0x3fc384",
+  "expected_original_instruction": "93f103eb",
+  "original_target": "0x4f89d8",
+  "code_bytes": 164,
+  "emulator_code_sha256": "38298d013986b53f13505a3b54901b89bc0a1a7b3a44d8f14c9615d935e5150e",
+  "emulator_code_address": "0x2000000",
+  "emulator_snapshot_address": "0x2000b000",
+  "snapshot_allocation_bytes": 32,
+  "source_fields": [
+    {
+      "name": "requested_width",
+      "descriptor_offset": "0x64"
+    },
+    {
+      "name": "requested_height",
+      "descriptor_offset": "0x66"
+    },
+    {
+      "name": "destination_width",
+      "descriptor_offset": "0x68"
+    },
+    {
+      "name": "destination_height",
+      "descriptor_offset": "0x6a"
+    },
+    {
+      "name": "source_frame_width",
+      "descriptor_offset": "0x76"
+    },
+    {
+      "name": "source_frame_height",
+      "descriptor_offset": "0x78"
+    },
+    {
+      "name": "source_window_width",
+      "descriptor_offset": "0x7a"
+    },
+    {
+      "name": "source_window_height",
+      "descriptor_offset": "0x7c"
+    },
+    {
+      "name": "source_offset_x",
+      "descriptor_offset": "0x7e"
+    },
+    {
+      "name": "source_offset_y",
+      "descriptor_offset": "0x80"
+    }
+  ],
+  "mode_field_address": "0xc1d29604",
+  "integration_requirement": "verified executable allocation reachable by BL plus owned initialized writable RAM",
+  "camera_installation_journal_produced": false,
+  "hardware_observation_verified": false,
+  "sensor_readout_or_native_open_gate_proven": false,
+  "external_inputs": [
+    "capability getter CE0E0 stub0/1",
+    "MMIO output status30190004 set0",
+    "synthetic recorder and image-state pointers"
+  ]
+}

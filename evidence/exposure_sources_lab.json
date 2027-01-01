@@ -1,0 +1,40 @@
+[
+  {
+    "claim": "The stock B700 specifications give exposure compensation from -2.0 to +2.0 EV in one-third steps.",
+    "source_url": "https://download.nikonimglib.com/archive3/f2Bcf00K5wyt03AIe7t26d88ZM52/B700RM_%28En%2906.pdf#page=216",
+    "source_title": "Nikon COOLPIX B700 Reference Manual",
+    "locator": "PDF page 216, exposure control",
+    "evidence_quote": "exposure compensation (−2.0 – +2.0 EV in steps of 1/3 EV)",
+    "confidence": 1.0
+  },
+  {
+    "claim": "In P/S/A modes, compensation persists after power-off; this makes legacy compact-code state relevant to an endpoint-replacement candidate.",
+    "source_url": "https://download.nikonimglib.com/archive3/f2Bcf00K5wyt03AIe7t26d88ZM52/B700RM_%28En%2906.pdf#page=84",
+    "source_title": "Nikon COOLPIX B700 Reference Manual",
+    "locator": "PDF page 84, Exposure Compensation",
+    "confidence": 1.0
+  },
+  {
+    "claim": "AAPCS32 assigns caller-saved roles to r0-r3 and requires preservation of r4-r8, r10, r11, SP and platform-specific r9.",
+    "source_url": "https://github.com/ARM-software/abi-aa/blob/main/aapcs32/aapcs32.rst",
+    "source_title": "Arm Procedure Call Standard for the Arm Architecture, AAPCS32",
+    "locator": "6.1.1 Core registers",
+    "evidence_quote": "A subroutine must preserve the contents of the registers r4-r8, r10, r11 and SP",
+    "confidence": 1.0
+  },
+  {
+    "claim": "The stock B700 exposes Off, +/-0.3, +/-0.7 and +/-1.0 bracketing, uses three frames in zero/negative/positive order, and combines bracketing with ordinary compensation.",
+    "source_url": "https://download.nikonimglib.com/archive3/f2Bcf00K5wyt03AIe7t26d88ZM52/B700RM_%28En%2906.pdf#page=154",
+    "source_title": "Nikon COOLPIX B700 Reference Manual",
+    "locator": "PDF page 154, Exposure Bracketing",
+    "confidence": 1.0
+  },
+  {
+    "claim": "Local emulation accepts only the thirteen intended signed-16 inputs and preserves probed registers in the generated symmetric23 setter.",
+    "source_url": "../evidence/exposure_symmetric23_lab.json",
+    "source_title": "Reproducible local instruction-emulation evidence",
+    "locator": "exhaustive_setter_comparison",
+    "confidence": 1.0,
+    "scope_limit": "instruction slice only; not hardware behavior or a complete USB transaction"
+  }
+]

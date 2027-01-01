@@ -1,0 +1,720 @@
+{
+  "scope": "offline original ARM slices with synthetic format state; no camera write",
+  "main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "rate_literal_address": "0x14ab18",
+  "rate_literal_loads": [
+    "0x0014a7a4"
+  ],
+  "tested_selector_cases": 56,
+  "scene_mode_predicate_0x001bf9fc_stub_returns_tested": [
+    0,
+    1
+  ],
+  "selector_cases": [
+    {
+      "standard_selection_byte": 2,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 5,
+      "geometry_preset_byte": 63,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 2,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 5,
+      "geometry_preset_byte": 63,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 2,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 5,
+      "geometry_preset_byte": 63,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 2,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 5,
+      "geometry_preset_byte": 63,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 2,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 5,
+      "geometry_preset_byte": 63,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 2,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 5,
+      "geometry_preset_byte": 63,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 2,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 5,
+      "geometry_preset_byte": 63,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 2,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 5,
+      "geometry_preset_byte": 63,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 3,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 2,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 17000,
+      "proposed_rate_kbit_s": 17000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 3,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 2,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 17000,
+      "proposed_rate_kbit_s": 17000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 3,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 2,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 17000,
+      "proposed_rate_kbit_s": 17000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 3,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 2,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 17000,
+      "proposed_rate_kbit_s": 17000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 3,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 2,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 17000,
+      "proposed_rate_kbit_s": 17000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 3,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 2,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 17000,
+      "proposed_rate_kbit_s": 17000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 3,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 2,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 17000,
+      "proposed_rate_kbit_s": 17000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 3,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 2,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 17000,
+      "proposed_rate_kbit_s": 17000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 4,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 1,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 41000,
+      "proposed_rate_kbit_s": 41000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 4,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 1,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 41000,
+      "proposed_rate_kbit_s": 41000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 4,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 1,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 41000,
+      "proposed_rate_kbit_s": 41000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 4,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 1,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 41000,
+      "proposed_rate_kbit_s": 41000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 4,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 1,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 41000,
+      "proposed_rate_kbit_s": 41000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 4,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 1,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 41000,
+      "proposed_rate_kbit_s": 41000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 4,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 1,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 41000,
+      "proposed_rate_kbit_s": 41000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 4,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 1,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 41000,
+      "proposed_rate_kbit_s": 41000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 5,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 4,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 20000,
+      "proposed_rate_kbit_s": 20000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 5,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 4,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 20000,
+      "proposed_rate_kbit_s": 20000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 5,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 4,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 20000,
+      "proposed_rate_kbit_s": 20000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 5,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 4,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 20000,
+      "proposed_rate_kbit_s": 20000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 5,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 4,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 20000,
+      "proposed_rate_kbit_s": 20000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 5,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 4,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 20000,
+      "proposed_rate_kbit_s": 20000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 5,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 4,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 20000,
+      "proposed_rate_kbit_s": 20000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 5,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 4,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 20000,
+      "proposed_rate_kbit_s": 20000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 6,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 3,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 21000,
+      "proposed_rate_kbit_s": 21000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 6,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 3,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 21000,
+      "proposed_rate_kbit_s": 21000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 6,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 3,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 21000,
+      "proposed_rate_kbit_s": 21000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 6,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 3,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 21000,
+      "proposed_rate_kbit_s": 21000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 6,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 3,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 21000,
+      "proposed_rate_kbit_s": 21000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 6,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 3,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 21000,
+      "proposed_rate_kbit_s": 21000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 6,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 3,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 21000,
+      "proposed_rate_kbit_s": 21000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 6,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 3,
+      "geometry_preset_byte": 80,
+      "nominal_rate_kbit_s": 21000,
+      "proposed_rate_kbit_s": 21000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 7,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 8,
+      "geometry_preset_byte": null,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 7,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 8,
+      "geometry_preset_byte": null,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 7,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 8,
+      "geometry_preset_byte": null,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 7,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 8,
+      "geometry_preset_byte": null,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 7,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 8,
+      "geometry_preset_byte": null,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 7,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 8,
+      "geometry_preset_byte": null,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 7,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 8,
+      "geometry_preset_byte": null,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 7,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 8,
+      "geometry_preset_byte": null,
+      "nominal_rate_kbit_s": 10000,
+      "proposed_rate_kbit_s": 10000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 8,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 0,
+      "geometry_preset_byte": 194,
+      "nominal_rate_kbit_s": 76000,
+      "proposed_rate_kbit_s": 95000,
+      "changed": true
+    },
+    {
+      "standard_selection_byte": 8,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 0,
+      "geometry_preset_byte": 194,
+      "nominal_rate_kbit_s": 76000,
+      "proposed_rate_kbit_s": 95000,
+      "changed": true
+    },
+    {
+      "standard_selection_byte": 8,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 0,
+      "geometry_preset_byte": 194,
+      "nominal_rate_kbit_s": 76000,
+      "proposed_rate_kbit_s": 95000,
+      "changed": true
+    },
+    {
+      "standard_selection_byte": 8,
+      "region_flag": 0,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 0,
+      "geometry_preset_byte": 194,
+      "nominal_rate_kbit_s": 76000,
+      "proposed_rate_kbit_s": 95000,
+      "changed": true
+    },
+    {
+      "standard_selection_byte": 8,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 0,
+      "format_code": 0,
+      "geometry_preset_byte": 194,
+      "nominal_rate_kbit_s": 64000,
+      "proposed_rate_kbit_s": 64000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 8,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 0,
+      "format_code": 0,
+      "geometry_preset_byte": 194,
+      "nominal_rate_kbit_s": 76000,
+      "proposed_rate_kbit_s": 95000,
+      "changed": true
+    },
+    {
+      "standard_selection_byte": 8,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 0,
+      "quality_request_argument": 1,
+      "format_code": 0,
+      "geometry_preset_byte": 194,
+      "nominal_rate_kbit_s": 64000,
+      "proposed_rate_kbit_s": 64000,
+      "changed": false
+    },
+    {
+      "standard_selection_byte": 8,
+      "region_flag": 1,
+      "scene_predicate_stub_return": 1,
+      "quality_request_argument": 1,
+      "format_code": 0,
+      "geometry_preset_byte": 194,
+      "nominal_rate_kbit_s": 76000,
+      "proposed_rate_kbit_s": 95000,
+      "changed": true
+    }
+  ],
+  "pipeline_cases": [
+    {
+      "stock": {
+        "region_flag": 0,
+        "quality_percentage": 100,
+        "input_rate_kbit_s": 76000,
+        "recorder_rate_kbit_s": 76000,
+        "encoder_structure_rate_kbit_s": 76000,
+        "mux_video_bytes_per_s": 9500000,
+        "argument_to_encoder_rate_setter_kbit_s": 72960,
+        "encoder_width_test": 3840,
+        "frame_timebase_test": [
+          30000,
+          30000
+        ]
+      },
+      "proposed": {
+        "region_flag": 0,
+        "quality_percentage": 100,
+        "input_rate_kbit_s": 95000,
+        "recorder_rate_kbit_s": 95000,
+        "encoder_structure_rate_kbit_s": 95000,
+        "mux_video_bytes_per_s": 11875000,
+        "argument_to_encoder_rate_setter_kbit_s": 91200,
+        "encoder_width_test": 3840,
+        "frame_timebase_test": [
+          30000,
+          30000
+        ]
+      }
+    },
+    {
+      "stock": {
+        "region_flag": 1,
+        "quality_percentage": 100,
+        "input_rate_kbit_s": 64000,
+        "recorder_rate_kbit_s": 64000,
+        "encoder_structure_rate_kbit_s": 64000,
+        "mux_video_bytes_per_s": 8000000,
+        "argument_to_encoder_rate_setter_kbit_s": 61440,
+        "encoder_width_test": 3840,
+        "frame_timebase_test": [
+          30000,
+          30000
+        ]
+      },
+      "proposed": {
+        "region_flag": 1,
+        "quality_percentage": 100,
+        "input_rate_kbit_s": 64000,
+        "recorder_rate_kbit_s": 64000,
+        "encoder_structure_rate_kbit_s": 64000,
+        "mux_video_bytes_per_s": 8000000,
+        "argument_to_encoder_rate_setter_kbit_s": 61440,
+        "encoder_width_test": 3840,
+        "frame_timebase_test": [
+          30000,
+          30000
+        ]
+      }
+    }
+  ],
+  "quality_adjustment_below_100_percent_tested": false,
+  "geometry_preset_cases_at_0x00404a00": [
+    {
+      "geometry": [
+        3840,
+        2160
+      ],
+      "preset_id": 194
+    },
+    {
+      "geometry": [
+        1280,
+        720
+      ],
+      "preset_id": 63
+    },
+    {
+      "geometry": [
+        1280,
+        960
+      ],
+      "preset_id": 1
+    }
+  ],
+  "on_camera_active_format_memory_read": false,
+  "physical_recording_verified": false,
+  "open_gate_implemented": false
+}

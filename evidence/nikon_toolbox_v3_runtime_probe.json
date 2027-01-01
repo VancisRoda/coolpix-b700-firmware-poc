@@ -1,0 +1,315 @@
+{
+  "scope": "native Nikon text getter on the actual expanded bytes of the pinned combined image",
+  "profile": "nikon-toolbox-v3",
+  "candidate_sha256": "86d35e2324eba2a181f20fcb76bc28b16cbe92ee0d79af4db6ed3e12bab350ef",
+  "resources": {
+    "firmware": {
+      "resource_id": "0x217",
+      "language_index": 1,
+      "pointer": "0xc0d7df28",
+      "text": "Firmware POC v16"
+    },
+    "auto_off_title": {
+      "resource_id": "0x20f",
+      "language_index": 1,
+      "pointer": "0xc0d7de4a",
+      "text": "Auto off"
+    },
+    "auto_off_last": {
+      "resource_id": "0x256",
+      "language_index": 1,
+      "pointer": "0xc0d7e4de",
+      "text": "60 min"
+    },
+    "fn_button": {
+      "resource_id": "0x320",
+      "language_index": 1,
+      "pointer": "0xc0d7f738",
+      "text": "Fn button"
+    },
+    "peaking": {
+      "resource_id": "0x215",
+      "language_index": 1,
+      "pointer": "0xc0d7df04",
+      "text": "Peaking"
+    },
+    "bracketing": {
+      "resource_id": "0x42",
+      "language_index": 1,
+      "pointer": "0xc0d7b1fc",
+      "text": "Exposure bracketing"
+    }
+  },
+  "runtime_program_unchanged": true,
+  "external_call_stubs_used": false,
+  "declared_data_append_bytes": 612,
+  "ordinary_widget_and_formatter_routes": [
+    {
+      "compact_code": 23,
+      "menu_index": 0,
+      "selected_text": "+2.3",
+      "native_ascii_formatter_executed": true
+    },
+    {
+      "compact_code": 17,
+      "menu_index": 1,
+      "selected_text": "+1.7",
+      "native_ascii_formatter_executed": true
+    },
+    {
+      "compact_code": 13,
+      "menu_index": 2,
+      "selected_text": "+1.3",
+      "native_ascii_formatter_executed": true
+    },
+    {
+      "compact_code": 10,
+      "menu_index": 3,
+      "selected_text": "+1.0",
+      "native_ascii_formatter_executed": true
+    },
+    {
+      "compact_code": 7,
+      "menu_index": 4,
+      "selected_text": "+0.7",
+      "native_ascii_formatter_executed": true
+    },
+    {
+      "compact_code": 3,
+      "menu_index": 5,
+      "selected_text": "+0.3",
+      "native_ascii_formatter_executed": true
+    },
+    {
+      "compact_code": 0,
+      "menu_index": 6,
+      "selected_text": " 0.0",
+      "native_ascii_formatter_executed": true
+    },
+    {
+      "compact_code": -3,
+      "menu_index": 7,
+      "selected_text": "-0.3",
+      "native_ascii_formatter_executed": true
+    },
+    {
+      "compact_code": -7,
+      "menu_index": 8,
+      "selected_text": "-0.7",
+      "native_ascii_formatter_executed": true
+    },
+    {
+      "compact_code": -10,
+      "menu_index": 9,
+      "selected_text": "-1.0",
+      "native_ascii_formatter_executed": true
+    },
+    {
+      "compact_code": -13,
+      "menu_index": 10,
+      "selected_text": "-1.3",
+      "native_ascii_formatter_executed": true
+    },
+    {
+      "compact_code": -17,
+      "menu_index": 11,
+      "selected_text": "-1.7",
+      "native_ascii_formatter_executed": true
+    },
+    {
+      "compact_code": -23,
+      "menu_index": 12,
+      "selected_text": "-2.3",
+      "native_ascii_formatter_executed": true
+    }
+  ],
+  "locale_resource_checks": [
+    {
+      "language_index": 0,
+      "auto_off": "60 \u5206",
+      "aeb": "\u00b12.0"
+    },
+    {
+      "language_index": 1,
+      "auto_off": "60 min",
+      "aeb": "\u00b12.0"
+    },
+    {
+      "language_index": 2,
+      "auto_off": "60 min",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 3,
+      "auto_off": "60 min",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 4,
+      "auto_off": "60 min",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 5,
+      "auto_off": "60 min",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 6,
+      "auto_off": "60 min.",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 7,
+      "auto_off": "60 min.",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 8,
+      "auto_off": "60\u5206\u949f",
+      "aeb": "\u00b12.0"
+    },
+    {
+      "language_index": 9,
+      "auto_off": "60 \u5206\u9418",
+      "aeb": "\u00b12.0"
+    },
+    {
+      "language_index": 10,
+      "auto_off": "60\ubd84",
+      "aeb": "\u00b12.0"
+    },
+    {
+      "language_index": 11,
+      "auto_off": "60 \u043c\u0438\u043d\u0443\u0442",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 12,
+      "auto_off": "60 \u0e19\u0e32\u0e17\u0e35",
+      "aeb": "\u00b12.0"
+    },
+    {
+      "language_index": 13,
+      "auto_off": "60 menit",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 14,
+      "auto_off": "60 min.",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 15,
+      "auto_off": "60 min",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 16,
+      "auto_off": "60 min",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 17,
+      "auto_off": "60 min.",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 18,
+      "auto_off": "60 min",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 19,
+      "auto_off": "60 min",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 20,
+      "auto_off": "60 dk.",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 21,
+      "auto_off": "60 perc",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 22,
+      "auto_off": "60 min",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 23,
+      "auto_off": "60 min.",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 24,
+      "auto_off": "60 \u0445\u0432",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 25,
+      "auto_off": "60 ph\u00fat",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 26,
+      "auto_off": "60 min",
+      "aeb": "\u00b12.0"
+    },
+    {
+      "language_index": 27,
+      "auto_off": "60 \u092e\u093f\u0928\u091f",
+      "aeb": "\u00b12.0"
+    },
+    {
+      "language_index": 28,
+      "auto_off": "60 \u09ae\u09bf\u09a8\u09bf\u099f",
+      "aeb": "\u00b12.0"
+    },
+    {
+      "language_index": 29,
+      "auto_off": "60 \u0ba8\u0bbf\u0bae\u0bbf",
+      "aeb": "\u00b12.0"
+    },
+    {
+      "language_index": 30,
+      "auto_off": "60 \u092e\u093f\u0928\u093f",
+      "aeb": "\u00b12.0"
+    },
+    {
+      "language_index": 31,
+      "auto_off": "60 \u0c28\u0c3f\u0c2e\u0c3f",
+      "aeb": "\u00b12.0"
+    },
+    {
+      "language_index": 32,
+      "auto_off": "60 \u062f\u0642\u064a\u0642\u0629",
+      "aeb": "\u00b12.0"
+    },
+    {
+      "language_index": 33,
+      "auto_off": "60 \u062f\u0642\u06cc\u0642\u0647",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 34,
+      "auto_off": "60 \u043c\u0438\u043d.",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 35,
+      "auto_off": "60 min",
+      "aeb": "\u00b12,0"
+    },
+    {
+      "language_index": 36,
+      "auto_off": "60 min",
+      "aeb": "\u00b12.0"
+    }
+  ],
+  "screen_rendering_verified": false,
+  "camera_accessed": false
+}

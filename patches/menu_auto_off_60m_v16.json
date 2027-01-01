@@ -1,0 +1,22 @@
+{
+  "target": "COOLPIX B700 official V1.6 firmware.bin",
+  "purpose": "UNFLASHED Auto-off longest selection 30 min to 60 min; reselect a valid duration after update",
+  "expected_output_sha256": "82f457c1a3721a38c89dc6c838c20cc9e080b395b27289e5e8f804a950b7cc6d",
+  "patches": [
+    {
+      "offset": "0x2b7ec",
+      "expected": "08070000",
+      "replacement": "100e0000"
+    },
+    {
+      "offset": "0x28464",
+      "expected": "dc050000",
+      "replacement": "e40c0000"
+    },
+    {
+      "offset": "0x6973c4",
+      "expected": "ba9d7900",
+      "replacement": "d4df7900"
+    }
+  ]
+}

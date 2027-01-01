@@ -1,0 +1,85 @@
+{
+  "variant": "exposure-alt-commit23-lab",
+  "scope": "native selected context0x20 commit branch including real52-bytecopy",
+  "ordinary_generic_setter_may_be_overwritten_in_context0x20": true,
+  "selected_branch": [
+    "0x1d1934",
+    "0x1d195c"
+  ],
+  "context_test": "0x1d192c cmp r0,#0x20",
+  "alternate_code_table": "0x74d128",
+  "actual_retail_modes_for_context0x20_mapped": false,
+  "external_call_stubs_used": false,
+  "rows": [
+    {
+      "index": 0,
+      "stock_compact_code": 20,
+      "candidate_compact_code": 23
+    },
+    {
+      "index": 1,
+      "stock_compact_code": 17,
+      "candidate_compact_code": 17
+    },
+    {
+      "index": 2,
+      "stock_compact_code": 13,
+      "candidate_compact_code": 13
+    },
+    {
+      "index": 3,
+      "stock_compact_code": 10,
+      "candidate_compact_code": 10
+    },
+    {
+      "index": 4,
+      "stock_compact_code": 7,
+      "candidate_compact_code": 7
+    },
+    {
+      "index": 5,
+      "stock_compact_code": 3,
+      "candidate_compact_code": 3
+    },
+    {
+      "index": 6,
+      "stock_compact_code": 0,
+      "candidate_compact_code": 0
+    },
+    {
+      "index": 7,
+      "stock_compact_code": -3,
+      "candidate_compact_code": -3
+    },
+    {
+      "index": 8,
+      "stock_compact_code": -7,
+      "candidate_compact_code": -7
+    },
+    {
+      "index": 9,
+      "stock_compact_code": -10,
+      "candidate_compact_code": -10
+    },
+    {
+      "index": 10,
+      "stock_compact_code": -13,
+      "candidate_compact_code": -13
+    },
+    {
+      "index": 11,
+      "stock_compact_code": -17,
+      "candidate_compact_code": -17
+    },
+    {
+      "index": 12,
+      "stock_compact_code": -20,
+      "candidate_compact_code": -23
+    }
+  ],
+  "other_eleven_values_and_cached_indices_unchanged": true,
+  "changed_main_payload_bytes": 2,
+  "main_candidate_sha256": "561d0def5b6fe55cd72051cc328db93d0f8d9b9846ec4627b7737158f880108e",
+  "installed_on_camera": false,
+  "physical_exposure_verified": false
+}

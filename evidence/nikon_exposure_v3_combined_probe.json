@@ -1,0 +1,143 @@
+{
+  "scope": "instructions from the actual combined image; synthetic state and explicit scene-predicate stub",
+  "checks": {
+    "complete_exposure_calls": [
+      {
+        "requested": 3000,
+        "compact_code": 30,
+        "readback": 3000
+      },
+      {
+        "requested": 2500,
+        "compact_code": 25,
+        "readback": 2500
+      },
+      {
+        "requested": 2000,
+        "compact_code": 20,
+        "readback": 2000
+      },
+      {
+        "requested": 1500,
+        "compact_code": 15,
+        "readback": 1500
+      },
+      {
+        "requested": 1000,
+        "compact_code": 10,
+        "readback": 1000
+      },
+      {
+        "requested": 500,
+        "compact_code": 5,
+        "readback": 500
+      },
+      {
+        "requested": 0,
+        "compact_code": 0,
+        "readback": 0
+      },
+      {
+        "requested": -500,
+        "compact_code": -5,
+        "readback": -500
+      },
+      {
+        "requested": -1000,
+        "compact_code": -10,
+        "readback": -1000
+      },
+      {
+        "requested": -1500,
+        "compact_code": -15,
+        "readback": -1500
+      },
+      {
+        "requested": -2000,
+        "compact_code": -20,
+        "readback": -2000
+      },
+      {
+        "requested": -2500,
+        "compact_code": -25,
+        "readback": -2500
+      },
+      {
+        "requested": -3000,
+        "compact_code": -30,
+        "readback": -3000
+      }
+    ],
+    "all_256_flash_inverse_and_condition_flag_routes_preserved": true,
+    "alternate_context_commit_cases": 13,
+    "aeb_compensation_cases": 156,
+    "aeb_combined_compact_range": [
+      -40,
+      40
+    ],
+    "auto_off_routes": [
+      {
+        "index": 0,
+        "seconds": 30,
+        "timer_units": 1
+      },
+      {
+        "index": 1,
+        "seconds": 60,
+        "timer_units": 2
+      },
+      {
+        "index": 2,
+        "seconds": 300,
+        "timer_units": 10
+      },
+      {
+        "index": 3,
+        "seconds": 1800,
+        "timer_units": 60
+      }
+    ],
+    "video_selector_cases": 56,
+    "video_pipeline_cases": [
+      {
+        "region_flag": 0,
+        "quality_percentage": 100,
+        "input_rate_kbit_s": 76000,
+        "recorder_rate_kbit_s": 76000,
+        "encoder_structure_rate_kbit_s": 76000,
+        "mux_video_bytes_per_s": 9500000,
+        "argument_to_encoder_rate_setter_kbit_s": 72960,
+        "encoder_width_test": 3840,
+        "frame_timebase_test": [
+          30000,
+          30000
+        ]
+      },
+      {
+        "region_flag": 1,
+        "quality_percentage": 100,
+        "input_rate_kbit_s": 64000,
+        "recorder_rate_kbit_s": 64000,
+        "encoder_structure_rate_kbit_s": 64000,
+        "mux_video_bytes_per_s": 8000000,
+        "argument_to_encoder_rate_setter_kbit_s": 61440,
+        "encoder_width_test": 3840,
+        "frame_timebase_test": [
+          30000,
+          30000
+        ]
+      }
+    ],
+    "duration_selector_and_min_consumer_states": 30
+  },
+  "camera_accessed": false,
+  "combined_image_boot_verified": false,
+  "physical_exposure_or_video_measured": false,
+  "active_camera_menu_rendering_verified": false,
+  "profile": "nikon-exposure-v3",
+  "features": [
+    "exposure-halfstep30",
+    "nikon-firmware-label"
+  ],
+  "candidate_sha256": "4561fc05358b0d2be7875778551ebb26c42b5da8db636a5df874681e4a10eeef"
+}

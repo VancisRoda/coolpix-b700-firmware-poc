@@ -1,0 +1,103 @@
+{
+  "scope": "native ordinary exposure widget row selection and actual ASCII formatting; drawing untested",
+  "official_main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "runtime_data_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+  "widget_table": "0xc0d6be68",
+  "row_bytes": 20,
+  "row_count": 13,
+  "native_table_literal": "0x2311b8",
+  "native_row_loop": "0x230f30",
+  "native_loop_bound_helper": "0x4421d0: cmp r4,#13",
+  "ordinary_index_byte": "0xc1c00695",
+  "ordinary_index_getter_to_ui_store": "0x1dbb5c ->0x174960 ->0x1dbb60",
+  "selected_text_pointer_ready_at": "0x230f74",
+  "rows": [
+    {
+      "index": 12,
+      "stock_text": "-2.0",
+      "candidate_text": "-2.3",
+      "text_pointer": "0xc0d6be72"
+    },
+    {
+      "index": 11,
+      "stock_text": "-1.7",
+      "candidate_text": "-1.7",
+      "text_pointer": "0xc0d6be86"
+    },
+    {
+      "index": 10,
+      "stock_text": "-1.3",
+      "candidate_text": "-1.3",
+      "text_pointer": "0xc0d6be9a"
+    },
+    {
+      "index": 9,
+      "stock_text": "-1.0",
+      "candidate_text": "-1.0",
+      "text_pointer": "0xc0d6beae"
+    },
+    {
+      "index": 8,
+      "stock_text": "-0.7",
+      "candidate_text": "-0.7",
+      "text_pointer": "0xc0d6bec2"
+    },
+    {
+      "index": 7,
+      "stock_text": "-0.3",
+      "candidate_text": "-0.3",
+      "text_pointer": "0xc0d6bed6"
+    },
+    {
+      "index": 6,
+      "stock_text": " 0.0",
+      "candidate_text": " 0.0",
+      "text_pointer": "0xc0d6beea"
+    },
+    {
+      "index": 5,
+      "stock_text": "+0.3",
+      "candidate_text": "+0.3",
+      "text_pointer": "0xc0d6befe"
+    },
+    {
+      "index": 4,
+      "stock_text": "+0.7",
+      "candidate_text": "+0.7",
+      "text_pointer": "0xc0d6bf12"
+    },
+    {
+      "index": 3,
+      "stock_text": "+1.0",
+      "candidate_text": "+1.0",
+      "text_pointer": "0xc0d6bf26"
+    },
+    {
+      "index": 2,
+      "stock_text": "+1.3",
+      "candidate_text": "+1.3",
+      "text_pointer": "0xc0d6bf3a"
+    },
+    {
+      "index": 1,
+      "stock_text": "+1.7",
+      "candidate_text": "+1.7",
+      "text_pointer": "0xc0d6bf4e"
+    },
+    {
+      "index": 0,
+      "stock_text": "+2.0",
+      "candidate_text": "+2.3",
+      "text_pointer": "0xc0d6bf62"
+    }
+  ],
+  "other_eleven_text_rows_and_glyph_fields_preserved": true,
+  "new_endpoints_select_expected_actual_widget_rows": true,
+  "actual_text_formatting_executed": true,
+  "actual_drawing_executed": false,
+  "invalid_index255_has_no_matching_row": true,
+  "utf16_flash_compensation_language_resources_unchanged": true,
+  "physical_camera_ui_verified": false,
+  "changed_expanded_data_bytes": 2,
+  "installed_on_camera": false
+}

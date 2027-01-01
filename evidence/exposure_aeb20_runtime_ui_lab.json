@@ -1,0 +1,240 @@
+{
+  "variant": "aeb-20-lab-runtime-ui",
+  "scope": "complete native Nikon string getter for AEB resource0xc6",
+  "runtime_data_sha256": "bbdf8031b42c66ed15076b3f952712af36c6e315f598adcab8e9f1c8989b24d4",
+  "native_getter": "0x678674",
+  "language_getter": "0x6786b4",
+  "language_pointer_array": "0xc0d6d838",
+  "resource_id": "0xc6",
+  "language_slots_tested": 37,
+  "unique_resource_strings_patched": 37,
+  "locale_decimal_separator_preserved": true,
+  "changed_expanded_data_bytes": 37,
+  "external_call_stubs_used": false,
+  "results": [
+    {
+      "language_index": 0,
+      "resource_pointer": "0xc0d70494",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    },
+    {
+      "language_index": 1,
+      "resource_pointer": "0xc0d7bd98",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    },
+    {
+      "language_index": 2,
+      "resource_pointer": "0xc0d8cc7a",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 3,
+      "resource_pointer": "0xc0d9fec8",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 4,
+      "resource_pointer": "0xc0db4222",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 5,
+      "resource_pointer": "0xc0dc7924",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 6,
+      "resource_pointer": "0xc0ddabf6",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 7,
+      "resource_pointer": "0xc0dec41e",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 8,
+      "resource_pointer": "0xc0dfdd5c",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    },
+    {
+      "language_index": 9,
+      "resource_pointer": "0xc0e06c6e",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    },
+    {
+      "language_index": 10,
+      "resource_pointer": "0xc0e0ffac",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    },
+    {
+      "language_index": 11,
+      "resource_pointer": "0xc0e1bb6c",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 12,
+      "resource_pointer": "0xc0e2e2e8",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    },
+    {
+      "language_index": 13,
+      "resource_pointer": "0xc0e3ee54",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 14,
+      "resource_pointer": "0xc0e50b7c",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 15,
+      "resource_pointer": "0xc0e640ba",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 16,
+      "resource_pointer": "0xc0e7716e",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 17,
+      "resource_pointer": "0xc0e88faa",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 18,
+      "resource_pointer": "0xc0e9a8fc",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 19,
+      "resource_pointer": "0xc0eabbf0",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 20,
+      "resource_pointer": "0xc0ebe8ee",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 21,
+      "resource_pointer": "0xc0ed0910",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 22,
+      "resource_pointer": "0xc0ee32a8",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 23,
+      "resource_pointer": "0xc0ef716c",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 24,
+      "resource_pointer": "0xc0f0ab72",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 25,
+      "resource_pointer": "0xc0f1de12",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 26,
+      "resource_pointer": "0xc0f2f8a6",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    },
+    {
+      "language_index": 27,
+      "resource_pointer": "0xc0f42b4e",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    },
+    {
+      "language_index": 28,
+      "resource_pointer": "0xc0f53f5c",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    },
+    {
+      "language_index": 29,
+      "resource_pointer": "0xc0f65c98",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    },
+    {
+      "language_index": 30,
+      "resource_pointer": "0xc0f783e2",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    },
+    {
+      "language_index": 31,
+      "resource_pointer": "0xc0f89b1e",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    },
+    {
+      "language_index": 32,
+      "resource_pointer": "0xc0f9cf38",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    },
+    {
+      "language_index": 33,
+      "resource_pointer": "0xc0fadbfe",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 34,
+      "resource_pointer": "0xc0fbf52a",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 35,
+      "resource_pointer": "0xc0fd1d62",
+      "stock": "\u00b11,0",
+      "candidate": "\u00b12,0"
+    },
+    {
+      "language_index": 36,
+      "resource_pointer": "0xc0ff3b62",
+      "stock": "\u00b11.0",
+      "candidate": "\u00b12.0"
+    }
+  ],
+  "physical_camera_ui_verified": false,
+  "installed_on_camera": false
+}

@@ -1,0 +1,48 @@
+{
+  "scope": "offline packaging and byte audit; combined image not tested on hardware",
+  "catalog_content_sha256": "aa315f9cc6d0aac0b80bfe417ea73d273487ae41ecfac0a3c4d6aa5f7642587d",
+  "input_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6",
+  "output_sha256": "b84da4be9e04131d924bb4ed7a5e3d5644af485c8974d64366a332fef8dff035",
+  "output_bytes": 20854528,
+  "features": [
+    {
+      "id": "ui-lab-label",
+      "journal": "patches/menu_label_poc_v16.json",
+      "journal_sha256": "ee8d011a6960c35fd24479c9cefcb79e3db5057cfe12ff40857de188a895fc25",
+      "independent_output_sha256": "b9f136afface042445c358232c63d4e4b28e22d5006d200ec86fe38d12d14918",
+      "independent_changed_bytes": 7,
+      "evidence_level": "offline_audit_and_update_menu_detection_only",
+      "effect": "English Firmware version label becomes Firmware POC v16; does not add a Mods menu",
+      "preparation": null
+    },
+    {
+      "id": "video-rate95",
+      "journal": "patches/video_rate95_lab_v16.json",
+      "journal_sha256": "d0e1935cf940a7e4f62f15f60e6eb15850fe7350923572898a849a651b0f413e",
+      "independent_output_sha256": "7207391e3bbdbf68e7715081dd9743603e7087bbe6f9eceb4d501e7e4ecddc9b",
+      "independent_changed_bytes": 2,
+      "evidence_level": "offline_native_selector_and_encoder_parameter_pipeline_slices",
+      "effect": "Raises one region-dependent4K nominal rate branch; traced96percent encoder adjustment yields91200 instead of72960 kbit/s at100percent quality; recorded bitrate unmeasured",
+      "preparation": "A future camera trial needs a matched moving4K clip and video-payload measurement; encoder, buffer and write-speed limits remain unverified"
+    }
+  ],
+  "changed_main_payload_bytes": 9,
+  "changed_main_payload_offsets": [
+    "0x8ab18",
+    "0x8ab19",
+    "0x6deb72",
+    "0x6deb74",
+    "0x6deb76",
+    "0x6deb78",
+    "0x6deb7a",
+    "0x6deb7c",
+    "0x6deb7e"
+  ],
+  "shared_changed_bytes": {},
+  "six_record_sums_valid": true,
+  "other_five_records_identical": true,
+  "firmware_repack_roundtrip": true,
+  "profile_hash_verified": true,
+  "combined_image_hardware_tested": false,
+  "profile": "lab-d-video-ui"
+}

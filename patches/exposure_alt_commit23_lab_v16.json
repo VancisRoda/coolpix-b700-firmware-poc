@@ -1,0 +1,17 @@
+{
+  "target": "COOLPIX B700 official V1.6 firmware.bin",
+  "purpose": "UNFLASHED companion: context0x20 alternate ordinary-compensation table endpoints +/-23",
+  "patches": [
+    {
+      "offset": "0x68d128",
+      "expected": "14000000",
+      "replacement": "17000000"
+    },
+    {
+      "offset": "0x68d158",
+      "expected": "ecffffff",
+      "replacement": "e9ffffff"
+    }
+  ],
+  "expected_output_sha256": "900710dde45381312a179c5b6d1d7312582b78ea3ff1efa1342a4e8ace3dd0d0"
+}

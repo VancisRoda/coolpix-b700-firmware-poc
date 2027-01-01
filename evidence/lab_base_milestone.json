@@ -1,0 +1,103 @@
+{
+  "scope": "offline modular B700 firmware base; new profiles not tested on hardware",
+  "recorded_utc": "2027-01-01T00:48:01.876106+00:00",
+  "official_input_sha256": "668e1394091a9703368669711fe4aff2aab387dca97453dfd8b21dfa91cd04d6",
+  "last_physically_verified_variant": "ptp-remap",
+  "new_profiles": [
+    {
+      "profile": "nikon-ui-v1",
+      "output_sha256": "ca064df44fd3c72155dc9db53f271876e330e8d3ec7b9cb317ee875ecb018130",
+      "hardware_tested": false,
+      "features": [
+        "nikon-firmware-label"
+      ],
+      "build_audit": null
+    },
+    {
+      "profile": "nikon-exposure-v2",
+      "output_sha256": "7f6013d89c10fa395f5c992d3f333fc329cfc54a773797e8a7b993a4fc9c458e",
+      "hardware_tested": false,
+      "features": [
+        "nikon-firmware-label",
+        "nikon-exposure-widget23-v2"
+      ],
+      "build_audit": "evidence/nikon_exposure_v2_build.json"
+    },
+    {
+      "profile": "nikon-exposure-v3",
+      "output_sha256": "4561fc05358b0d2be7875778551ebb26c42b5da8db636a5df874681e4a10eeef",
+      "hardware_tested": false,
+      "features": [
+        "nikon-firmware-label",
+        "exposure-halfstep30"
+      ],
+      "build_audit": "evidence/nikon_exposure_v3_build.json"
+    },
+    {
+      "profile": "nikon-fn-aeb-v2",
+      "output_sha256": "1e32754c6337949b3d851a349a343c3af9322aadcaa2eb779f4ef814d47b869a",
+      "hardware_tested": false,
+      "features": [
+        "nikon-firmware-label",
+        "fn-aeb-shortcut-gui-v2"
+      ],
+      "build_audit": "evidence/nikon_fn_aeb_v2_build.json"
+    },
+    {
+      "profile": "nikon-toolbox-v2",
+      "output_sha256": "97c766daf41ff9627485538af15895b1d54246f6f91752cc5b479e5343a7b975",
+      "hardware_tested": false,
+      "features": [
+        "nikon-firmware-label",
+        "nikon-exposure-widget23-v2",
+        "nikon-aeb20-labels",
+        "nikon-autooff-all-labels",
+        "video-rate95"
+      ],
+      "build_audit": "evidence/nikon_toolbox_v2_build.json"
+    },
+    {
+      "profile": "nikon-toolbox-v3",
+      "output_sha256": "86d35e2324eba2a181f20fcb76bc28b16cbe92ee0d79af4db6ed3e12bab350ef",
+      "hardware_tested": false,
+      "features": [
+        "nikon-firmware-label",
+        "nikon-exposure-widget23-v2",
+        "nikon-aeb20-labels",
+        "nikon-autooff-all-labels",
+        "video-rate95",
+        "fn-aeb-shortcut-gui-v2"
+      ],
+      "build_audit": "evidence/nikon_toolbox_v3_build.json"
+    },
+    {
+      "profile": "nikon-toolbox-v4",
+      "output_sha256": "ed093fbb2d9e5dab0718305cc051cc21dec664d30c4e172ac1d5b4bfc03bbefb",
+      "hardware_tested": false,
+      "features": [
+        "nikon-firmware-label",
+        "exposure-halfstep30",
+        "nikon-aeb20-labels",
+        "nikon-autooff-all-labels",
+        "video-rate95",
+        "fn-aeb-shortcut-gui-v2"
+      ],
+      "build_audit": "evidence/nikon_toolbox_v4_build.json"
+    }
+  ],
+  "builder_tests": {
+    "executed": 23,
+    "passed": 23,
+    "official_layout_read_only_check_included": true
+  },
+  "atlas": {
+    "automatic_boundary_hypotheses": 28798,
+    "reviewed_entry_roles": 81,
+    "reviewed_slices_or_entries_not_in_snapshot": 24,
+    "complete_semantic_interpretation": false
+  },
+  "camera_accessed_for_this_milestone": false,
+  "sd_staged_for_this_milestone": false,
+  "firmware_binaries_published": false,
+  "physical_exposure_or_candidate_bitrate_measured": false
+}

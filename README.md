@@ -1,4 +1,4 @@
-# 🔬 COOLPIX B700 Firmware Lab — V1.6 Exposure Descriptor POC
+# 🔬 COOLPIX B700 Firmware Mod Lab
 
 [Leer en español](LEEME.es.md)
 
@@ -6,6 +6,14 @@
 
 > [!CAUTION]
 > **Do not try this on a camera you want to keep.** Flashing modified firmware can make it unusable, and there is no verified B700 recovery method. Be prepared to lose the entire camera. Offline checks and successful boots on one unit do not predict the outcome on another unit. There is no reliable numerical brick probability. Use this research at your own risk. See [Risks](docs/RISKS.md).
+
+## New modular research base
+
+The [modular builder](docs/MODPACK.md) now composes exact source-only journals for ordinary exposure control and its actual Nikon widget, wider AEB spacing, localized 60-minute Auto-off labels and a traced nominal 4K bitrate branch. The exposure profiles offer either ±2⅓ endpoints or a complete [±3 EV half-step scale](docs/EXPOSURE_HALFSTEP30_LAB.md). Their baseline A32 control code preserves the stock flash inverse path and is tested with an explicit ARM926 model. Actual packed files passed bounded native-code and resource probes; **the new modular profiles have not been installed on the camera**.
+
+The real Fn dispatch now supports a tenth-assignment AEB prototype with the original Nikon GUI constraints and complete native SDK-return checks, integrated in Fn v2 and Toolbox v3/v4. A complete MODS menu and 1280 × 960 / 30 fps with additional scene coverage remain development goals. The diagnostic encoder-only 960 change stretches its source and is not an open-gate implementation.
+
+See the [research report](docs/RESEARCH_REPORT.md), [runtime RAM resources](docs/RUNTIME_SECTIONS.md), [exposure lab](docs/EXPOSURE_FEATURES_LAB.md), [menu lab](docs/MENU_MODS_LAB.md), [video lab](docs/VIDEO_RESEARCH_LAB.md) and [partial function atlas](docs/FUNCTION_ATLAS.md). Historical candidates remain documented, including a shared flash-mapping regression and a `MOVW` instruction rejected by the later explicit CPU-model test. The catalog marks those revisions as superseded.
 
 ## What happened
 

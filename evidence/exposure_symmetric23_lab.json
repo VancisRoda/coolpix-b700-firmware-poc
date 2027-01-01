@@ -1,0 +1,191 @@
+{
+  "scope": "local instruction emulation only; no camera or media access",
+  "variant": "exposure-symmetric23-lab",
+  "official_main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "candidate_main_sha256": "a7c82ec59e7166b4027f1069db85448a637b182f6139f74bb5d047d6f1201711",
+  "changed_main_payload_bytes": 170,
+  "setter_replaced_block": [
+    "0x10bd38",
+    "0x10bde4"
+  ],
+  "setter_generated_code_and_literals_bytes": 76,
+  "direct_external_branches_into_replaced_block": [],
+  "indirect_entries_excluded": false,
+  "canonical_roundtrips": [
+    {
+      "ptp_input": 2333,
+      "compact_code": 23,
+      "menu_index": 0,
+      "getter_value_written": 2333,
+      "getter_route": "value"
+    },
+    {
+      "ptp_input": 1666,
+      "compact_code": 17,
+      "menu_index": 1,
+      "getter_value_written": 1666,
+      "getter_route": "value"
+    },
+    {
+      "ptp_input": 1333,
+      "compact_code": 13,
+      "menu_index": 2,
+      "getter_value_written": 1333,
+      "getter_route": "value"
+    },
+    {
+      "ptp_input": 1000,
+      "compact_code": 10,
+      "menu_index": 3,
+      "getter_value_written": 1000,
+      "getter_route": "value"
+    },
+    {
+      "ptp_input": 666,
+      "compact_code": 7,
+      "menu_index": 4,
+      "getter_value_written": 666,
+      "getter_route": "value"
+    },
+    {
+      "ptp_input": 333,
+      "compact_code": 3,
+      "menu_index": 5,
+      "getter_value_written": 333,
+      "getter_route": "value"
+    },
+    {
+      "ptp_input": 0,
+      "compact_code": 0,
+      "menu_index": 6,
+      "getter_value_written": null,
+      "getter_route": "default_zero"
+    },
+    {
+      "ptp_input": -333,
+      "compact_code": -3,
+      "menu_index": 7,
+      "getter_value_written": -333,
+      "getter_route": "value"
+    },
+    {
+      "ptp_input": -666,
+      "compact_code": -7,
+      "menu_index": 8,
+      "getter_value_written": -666,
+      "getter_route": "value"
+    },
+    {
+      "ptp_input": -1000,
+      "compact_code": -10,
+      "menu_index": 9,
+      "getter_value_written": -1000,
+      "getter_route": "value"
+    },
+    {
+      "ptp_input": -1333,
+      "compact_code": -13,
+      "menu_index": 10,
+      "getter_value_written": -1333,
+      "getter_route": "value"
+    },
+    {
+      "ptp_input": -1666,
+      "compact_code": -17,
+      "menu_index": 11,
+      "getter_value_written": -1666,
+      "getter_route": "value"
+    },
+    {
+      "ptp_input": -2333,
+      "compact_code": -23,
+      "menu_index": 12,
+      "getter_value_written": -2333,
+      "getter_route": "value"
+    }
+  ],
+  "invalid_ptp_inputs_rejected": [
+    -32768,
+    -2334,
+    -2332,
+    -2000,
+    -1999,
+    -1,
+    1,
+    500,
+    1999,
+    2000,
+    2332,
+    2334,
+    32767
+  ],
+  "menu_and_live_overlay_label_routes_match_stock_positions": true,
+  "positive_labels": "+2.3",
+  "negative_labels": "-2.3",
+  "image_state_for_base_100": [
+    123,
+    117,
+    113,
+    110,
+    107,
+    103,
+    100,
+    97,
+    93,
+    90,
+    87,
+    83,
+    77
+  ],
+  "two_parameter_builder_local_copies_preserved": true,
+  "retained_legacy_compact_codes_20_not_migrated": true,
+  "physical_exposure_measured": false,
+  "installed_on_camera": false,
+  "exhaustive_setter_comparison": {
+    "both_setters_executed_for_all_signed16_inputs": true,
+    "results": [
+      {
+        "image": "stock",
+        "signed16_inputs_executed": 65536,
+        "accepted_values": [
+          -2000,
+          -1666,
+          -1333,
+          -1000,
+          -666,
+          -333,
+          0,
+          333,
+          666,
+          1000,
+          1333,
+          1666,
+          2000
+        ],
+        "invalid_inputs_rejected": 65523,
+        "r5_through_r12_and_stack_preserved": true
+      },
+      {
+        "image": "symmetric23",
+        "signed16_inputs_executed": 65536,
+        "accepted_values": [
+          -2333,
+          -1666,
+          -1333,
+          -1000,
+          -666,
+          -333,
+          0,
+          333,
+          666,
+          1000,
+          1333,
+          1666,
+          2333
+        ],
+        "invalid_inputs_rejected": 65523,
+        "r5_through_r12_and_stack_preserved": true
+      }
+    ]
+  }
+}

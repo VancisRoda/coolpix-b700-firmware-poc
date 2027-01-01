@@ -1,0 +1,22 @@
+{
+  "target": "COOLPIX B700 official V1.6 firmware.bin",
+  "purpose": "UNFLASHED encoding-only diagnostic: format 5 requests 1280x960 using repurposed preset 203; no native open gate or wider FOV claim; pixel-pool capacity and full recording unverified",
+  "expected_output_sha256": "d703cb2b9add029746aa479cf5e0a8642c65cbf5fb4496770313b6778fa6da44",
+  "patches": [
+    {
+      "offset": "0x6869a1",
+      "expected": "3f",
+      "replacement": "cb"
+    },
+    {
+      "offset": "0x3427c8",
+      "expected": "5a7ea0e3",
+      "replacement": "057ca0e3"
+    },
+    {
+      "offset": "0x3427cc",
+      "expected": "0760a0e1",
+      "replacement": "0f6da0e3"
+    }
+  ]
+}

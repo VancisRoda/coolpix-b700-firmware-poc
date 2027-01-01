@@ -1,0 +1,181 @@
+{
+  "scope": "real complete scalar-consumer calls under synthetic neutral RAM fixture",
+  "official_main_sha256": "3f1481123333d0e442bd5371d335b5983d6028d3c0f5f50c6e54d53c37c26da7",
+  "consumer_entry": "0x43f290",
+  "helper_entry": "0x4431e0",
+  "input_field": "0xc1c97c74+0xd1",
+  "table_address": "0xc13b00",
+  "external_call_stubs_used": false,
+  "synthetic_ram_configuration": {
+    "unspecified_mapped_ram": "zero-initialized",
+    "root_plus_0xce": 0,
+    "context_pointer_redirected_to_local_emulated_buffer": true,
+    "actual_camera_runtime_branch_verified": false
+  },
+  "helper_fallback_transform": "input signed value minus one; context low byte becomes 0xff",
+  "transformed_value_bounds_before_lookup": [
+    -30,
+    30
+  ],
+  "number_of_table_entries": 61,
+  "input_cases_executed": 89,
+  "all_codes_minus43_through_plus43_executed": true,
+  "callee_saved_registers_and_stack_restored": true,
+  "selected_observations": [
+    {
+      "input_signed_byte": -128,
+      "helper_output": -129,
+      "bounded_table_index": 0,
+      "table_coefficient": 32,
+      "multiply_result_for_4096": 512,
+      "divide_result_for_4096": 32768,
+      "packed_d1_word_from_zero_base": 32768
+    },
+    {
+      "input_signed_byte": -43,
+      "helper_output": -44,
+      "bounded_table_index": 0,
+      "table_coefficient": 32,
+      "multiply_result_for_4096": 512,
+      "divide_result_for_4096": 32768,
+      "packed_d1_word_from_zero_base": 54528
+    },
+    {
+      "input_signed_byte": -31,
+      "helper_output": -32,
+      "bounded_table_index": 0,
+      "table_coefficient": 32,
+      "multiply_result_for_4096": 512,
+      "divide_result_for_4096": 32768,
+      "packed_d1_word_from_zero_base": 57600
+    },
+    {
+      "input_signed_byte": -30,
+      "helper_output": -31,
+      "bounded_table_index": 0,
+      "table_coefficient": 32,
+      "multiply_result_for_4096": 512,
+      "divide_result_for_4096": 32768,
+      "packed_d1_word_from_zero_base": 57856
+    },
+    {
+      "input_signed_byte": -29,
+      "helper_output": -30,
+      "bounded_table_index": 0,
+      "table_coefficient": 32,
+      "multiply_result_for_4096": 512,
+      "divide_result_for_4096": 32768,
+      "packed_d1_word_from_zero_base": 58112
+    },
+    {
+      "input_signed_byte": -23,
+      "helper_output": -24,
+      "bounded_table_index": 6,
+      "table_coefficient": 48,
+      "multiply_result_for_4096": 768,
+      "divide_result_for_4096": 21845,
+      "packed_d1_word_from_zero_base": 59648
+    },
+    {
+      "input_signed_byte": -20,
+      "helper_output": -21,
+      "bounded_table_index": 9,
+      "table_coefficient": 60,
+      "multiply_result_for_4096": 960,
+      "divide_result_for_4096": 17476,
+      "packed_d1_word_from_zero_base": 60416
+    },
+    {
+      "input_signed_byte": 0,
+      "helper_output": -1,
+      "bounded_table_index": 29,
+      "table_coefficient": 239,
+      "multiply_result_for_4096": 3824,
+      "divide_result_for_4096": 4387,
+      "packed_d1_word_from_zero_base": 0
+    },
+    {
+      "input_signed_byte": 1,
+      "helper_output": 0,
+      "bounded_table_index": 30,
+      "table_coefficient": 256,
+      "multiply_result_for_4096": 4096,
+      "divide_result_for_4096": 4096,
+      "packed_d1_word_from_zero_base": 256
+    },
+    {
+      "input_signed_byte": 20,
+      "helper_output": 19,
+      "bounded_table_index": 49,
+      "table_coefficient": 955,
+      "multiply_result_for_4096": 15280,
+      "divide_result_for_4096": 1097,
+      "packed_d1_word_from_zero_base": 5120
+    },
+    {
+      "input_signed_byte": 23,
+      "helper_output": 22,
+      "bounded_table_index": 52,
+      "table_coefficient": 1176,
+      "multiply_result_for_4096": 18816,
+      "divide_result_for_4096": 891,
+      "packed_d1_word_from_zero_base": 5888
+    },
+    {
+      "input_signed_byte": 29,
+      "helper_output": 28,
+      "bounded_table_index": 58,
+      "table_coefficient": 1783,
+      "multiply_result_for_4096": 28528,
+      "divide_result_for_4096": 588,
+      "packed_d1_word_from_zero_base": 7424
+    },
+    {
+      "input_signed_byte": 30,
+      "helper_output": 29,
+      "bounded_table_index": 59,
+      "table_coefficient": 1911,
+      "multiply_result_for_4096": 30576,
+      "divide_result_for_4096": 548,
+      "packed_d1_word_from_zero_base": 7680
+    },
+    {
+      "input_signed_byte": 31,
+      "helper_output": 30,
+      "bounded_table_index": 60,
+      "table_coefficient": 2048,
+      "multiply_result_for_4096": 32768,
+      "divide_result_for_4096": 512,
+      "packed_d1_word_from_zero_base": 7936
+    },
+    {
+      "input_signed_byte": 43,
+      "helper_output": 42,
+      "bounded_table_index": 60,
+      "table_coefficient": 2048,
+      "multiply_result_for_4096": 32768,
+      "divide_result_for_4096": 512,
+      "packed_d1_word_from_zero_base": 11008
+    },
+    {
+      "input_signed_byte": 127,
+      "helper_output": 126,
+      "bounded_table_index": 60,
+      "table_coefficient": 2048,
+      "multiply_result_for_4096": 32768,
+      "divide_result_for_4096": 512,
+      "packed_d1_word_from_zero_base": 32512
+    }
+  ],
+  "input_43_uses_same_table_coefficient_as_31": true,
+  "input_minus43_uses_same_table_coefficient_as_minus29": true,
+  "capture_builder_plus71_to_this_d1_route_proven": false,
+  "root_d1_packing_route": {
+    "read": "0x4e1b9c",
+    "pack": "0x4e1d80",
+    "destination_offset": "0x4f8 bits8-15",
+    "all_tested_signed_bytes_preserved_in_packet_field": true
+  },
+  "camera_accessed": false,
+  "physical_exposure_verified": false
+}
